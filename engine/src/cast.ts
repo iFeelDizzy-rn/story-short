@@ -373,6 +373,38 @@ export const bucket = (p: Pen, [x, y]: P2, u: number, rot = 0) => { const R = (q
 export const trowel = (p: Pen, [x, y]: P2, u: number) => { p.band([[x, y + 8 * u], [x, y - 10 * u]], "#8a5a34", 6 * u, 1.6 * u, "round"); p.poly([[x - 11 * u, y - 14 * u], [x + 11 * u, y - 14 * u], [x, y - 42 * u]], "#c4cad2", 2.2 * u); };
 /** rolled building plan */
 export const planRoll = (p: Pen, [x, y]: P2, u: number, rot = -20) => { const R = (q: P2[]) => rotPts(q.map(([a, b]) => [x + a * u, y + b * u] as P2), rad(rot), x, y); p.poly(R([[-34, -7], [34, -7], [34, 7], [-34, 7]]), "#f4eeda", 2.4 * u); p.ell(...R([[34, 0]])[0], 4 * u, 7 * u, "#d8cdb0", 2 * u); p.stroke(R([[-6, -7], [-6, 7]]), 3 * u, "#a8323e"); };
+// ---------------- 1938 (wrong-way pilot film) ----------------
+/** leather flying cap with goggles pushed up */
+export const flyingCap = (col: string) => (p: Pen, m: M) => {
+  const { u, H, ow } = m, cx = 300, cy = m.hc, R = (q: P2[]) => rotPts(q.map(([a, b]) => [cx + a * u, cy + b * u] as P2), H.rot, cx, cy);
+  const cap = R([...ellPts(0, -2, 51, 51, 172, 368).map(([a, b]) => [a, b] as P2), [47, 24], [38, 30], [36, 8], [31, -16], [0, -23], [-31, -16], [-36, 8], [-38, 30], [-47, 24]]);
+  p.shadedFill(cap, col, mul(col, SH_CLOTH), m.light, 52 * u, 0.4); p.poly(cap, null, ow * 0.95); p.stroke(R([[0, -52], [0, -24]]), 2 * u, shade(col, 0.6));
+  p.band(R([[-49, -24], [0, -33], [49, -24]]), "#3a3038", 8 * u, 1.4 * u);
+  for (const s of [-1, 1]) { const [x, y] = R([[s * 18, -33]])[0]; p.ell(x, y, 16 * u, 13 * u, "#d8b04a", 2.8 * u); p.ell(x, y, 11.5 * u, 8.5 * u, "#a8dbe6", 1.6 * u); p.stroke([[x - 5 * u, y + 2 * u], [x + 1 * u, y - 4 * u]], 2.4 * u, "#ffffff"); }
+};
+/** leather jacket, zip, fleece collar, cream scarf */
+export const flightJacket = (col: string) => (p: Pen, m: M) => { const { u } = m, A = at(m), a = m.Ta / u, b = (m.torsoBot - m.chin) / u; p.stroke([A(3, 14), A(3, b)], 2.6 * u); for (let y = 22; y < b - 4; y += 8) p.stroke([A(0, y), A(6, y)], 1.6 * u, "#e0c070"); for (const s of [-1, 1]) p.stroke([A(s * a * 0.78, 52), A(s * a * 0.36, 58)], 2.2 * u, shade(col, 0.55)); p.poly([A(-a * 1.05, -12), A(a * 1.05, -12), A(a * 0.8, 14), A(12, 20), A(0, 8), A(-12, 20), A(-a * 0.8, 14)], "#f2e2c0", 2.6 * u); p.poly([A(-13, -10), A(13, -10), A(8, 10), A(-8, 10)], "#fbf8ee", 2 * u); };
+/** officer's cap with a shiny peak */
+export const peakedCap = (col: string, band: string) => (p: Pen, m: M) => {
+  const { u, HH, H, ow } = m, y = m.crown + 0.14 * HH, cx = 300, R = (q: P2[]) => rotPts(q.map(([a, b]) => [cx + a * u, y + b * u] as P2), H.rot, cx, m.hc);
+  const top = R([[-44, 0], [-62, -20], [-54, -32], [0, -44], [54, -32], [62, -20], [44, 0]]); p.shadedFill(top, col, mul(col, SH_CLOTH), m.light, 56 * u, 0.4); p.poly(top, null, ow * 0.95);
+  p.poly(R([[-45, -8], [0, -13], [45, -8], [45, 6], [0, 2], [-45, 6]]), band, ow * 0.7); const [x, q] = R([[0, -16]])[0]; p.ell(x, q, 7 * u, 8 * u, "#f0c243", 2 * u); p.poly(R([[-44, 4], [0, 0], [44, 4], [36, 16], [0, 21], [-36, 16]]), "#2b2733", ow * 0.8);
+};
+/** uniform: belt, strap, buttons */
+export const uniform = (col: string) => (p: Pen, m: M) => { const { u } = m, A = at(m), a = m.Ta / u, b = (m.torsoBot - m.chin) / u; p.poly([A(-14, -8), A(14, -8), A(0, 16)], "#fbf8ee", 1.8 * u); p.poly([A(-4, -4), A(4, -4), A(5, 18), A(0, 24), A(-5, 18)], shade(col, 0.6), 1.6 * u); p.band([A(-a * 0.9, 0), A(a * 0.8, b - 24)], "#8a5530", 6 * u, 1.4 * u); p.band([A(-a * 1.3, b - 20), A(a * 1.3, b - 20)], "#8a5530", 10 * u, 1.6 * u); p.poly(rrect(...A(-7, b - 26), ...A(7, b - 14), 2 * u), "#f0c243", 1.8 * u); for (const y of [30, 44]) p.ell(...A(7, y), 2.6 * u, 2.6 * u, "#f0c243", 1.2 * u); };
+export const messyHair = (col: string) => (p: Pen, m: M) => { const { u, H, ow } = m, cx = 300, cy = m.hc, R = (q: P2[]) => rotPts(q.map(([a, b]) => [cx + a * u, cy + b * u] as P2), H.rot, cx, cy); p.poly(R([[-46, 2], [-52, -22], [-44, -36], [-42, -54], [-24, -50], [-12, -66], [2, -52], [20, -64], [28, -48], [46, -46], [44, -30], [53, -16], [46, 2], [38, -16], [24, -26], [12, -18], [0, -28], [-14, -18], [-28, -27], [-39, -14]]), col, ow * 0.9); };
+export const bun = (col: string) => (p: Pen, m: M) => { const { u, H, ow } = m, cx = 300, cy = m.hc, R = (q: P2[]) => rotPts(q.map(([a, b]) => [cx + a * u, cy + b * u] as P2), H.rot, cx, cy), [x, y] = R([[0, -58]])[0]; p.ell(x, y, 19 * u, 17 * u, col, ow * 0.9); p.poly(R([...ellPts(0, 0, 49, 49, 178, 362).map(([a, b]) => [a, b] as P2), [38, -14], [6, -34], [-38, -14]]), col, ow * 0.9); };
+export const apron = (p: Pen, m: M) => { const { u } = m, A = at(m), a = m.Ta / u, b = (m.torsoBot - m.chin) / u; for (const s of [-1, 1]) p.band([A(s * 14, -8), A(s * 15, 24)], "#fbf8ee", 5 * u, 1.4 * u); p.poly([A(-17, 20), A(17, 20), A(20, 44), A(a * 0.95, 56), A(a * 1.15, b + 80), A(-a * 1.15, b + 80), A(-a * 0.95, 56), A(-20, 44)], "#fbf8ee", 2.4 * u); };
+const crumbs = (p: Pen, m: M) => { for (const [a, b] of [[-15, 13], [-9, 23], [15, 14], [9, 24], [0, 28]]) p.ell(300 + (a + 6 * m.facing) * m.u, m.hc + b * m.u, 4 * m.u, 3.2 * m.u, "#a8672f", 1.2 * m.u); };
+export const PILOT: Outfit = { ...S06, brimmed: false, boots: "#5a3522", jacket: "#a5633a", pants: "#d3b27c", skin: "#ffd6b0", headgear: flyingCap("#7d4a2a"), wear: flightJacket("#a5633a") };
+export const PILOT_DECK: Outfit = { ...PILOT, headgear: messyHair("#5a3522"), jacket: "#f4e9cf", wear: undefined, postFace: (p, m) => { const { u } = m, x = 300 + 6 * u * m.facing, y = m.hc - 3 * u; p.stroke([[x - 44 * u, y - 4 * u], [x + 40 * u, y - 4 * u]], 3 * u); for (const s of [-1, 1]) p.poly(rrect(x + s * 17 * u - 14 * u, y - 9 * u, x + s * 17 * u + 14 * u, y + 11 * u, 7 * u), "#2b2733", 2.4 * u); } };
+export const OFFICER38: Outfit = { ...S06, brimmed: true, boots: "#4a3020", jacket: "#5f8a52", pants: "#4f7345", skin: "#ffd9c4", headgear: peakedCap("#5f8a52", "#3f5f3a"), wear: uniform("#5f8a52"), postFace: walrus("#c9602c") };
+export const COOKIE_KID: Outfit = { ...S06, brimmed: false, build: "kid", jacket: "#4fa3c9", pants: "#c94f4a", skin: "#ffd9b8", headgear: messyHair("#d9782f"), postFace: crumbs };
+export const MUM: Outfit = { ...S06, brimmed: false, dress: "#5fa88a", jacket: "#5fa88a", pants: "#5fa88a", skin: "#ffd9b8", headgear: bun("#b8602a"), wear: apron };
+export const cookie = (p: Pen, [x, y]: P2, u: number, s = 1) => { p.ell(x, y, 21 * u * s, 20 * u * s, "#d99a50", 2.8 * u); for (const [a, b] of [[-9, -7], [5, -10], [11, 3], [-2, 3], [-10, 9], [6, 12]]) p.ell(x + a * u * s, y + b * u * s, 3.3 * u * s, 3 * u * s, "#5a3522", 0); };
+export const broccoli = (p: Pen, [x, y]: P2, u: number, s = 1) => { const q = u * s; p.poly([[x - 7 * q, y - 2 * q], [x + 7 * q, y - 2 * q], [x + 6 * q, y + 24 * q], [x - 6 * q, y + 24 * q]], "#a9cf6a", 2.6 * u); for (const [a, b, r] of [[-16, -6, 12], [16, -6, 12], [-9, -18, 13], [9, -18, 13], [0, -8, 13]]) p.ell(x + a * q, y + b * q, r * q, r * q, "#4f9a3f", 2.6 * u); };
+export const compass = (p: Pen, [x, y]: P2, u: number, needle = 0, s = 1) => { const q = u * s; p.ell(x, y - 25 * q, 6 * q, 6 * q, "#e0a03a", 2.2 * u); p.ell(x, y, 23 * q, 23 * q, "#e0a03a", 2.8 * u); p.ell(x, y, 17 * q, 17 * q, "#fbf8ee", 1.8 * u); for (const [k, c] of [[0, "#d5392c"], [Math.PI, "#3a4a6a"]] as const) { const a = needle + k; p.poly([[x + Math.cos(a) * 14 * q, y + Math.sin(a) * 14 * q], [x + Math.cos(a + 1.57) * 4 * q, y + Math.sin(a + 1.57) * 4 * q], [x + Math.cos(a - 1.57) * 4 * q, y + Math.sin(a - 1.57) * 4 * q]], c, 1.2 * u); } };
+export const screwdriver = (p: Pen, [x, y]: P2, u: number, up = false) => { const s = up ? -1 : 1; p.band([[x, y + s * 6 * u], [x, y + s * 46 * u]], "#c4cad2", 5 * u, 1.6 * u); p.poly(rrect(x - 7 * u, y - 16 * u, x + 7 * u, y + 14 * u, 5 * u), "#e8b23a", 2.6 * u); };
 export { INK, taper };
 
 // ---------------- the register: every reusable character by name (npm run sheet draws them all) ----------------
@@ -381,4 +413,5 @@ export const CAST: Record<string, Outfit> = {
   miner1: MINERS[0], miner2: MINERS[1], miner3: MINERS[2], miner4: MINERS[3],
   conman: CONMAN, dealer: DEALER, dealer_night: DEALER_NIGHT, wife: WIFE, rival1: RIVALS[0], rival2: RIVALS[1], rival3: RIVALS[2], rival4: RIVALS[3], perfect: PERFECT, greedy: GREEDY, crook: CROOK,
   diver: DIVER, diver_bare: DIVER_BARE, engineer: ENGINEER, statue: STATUE, vicar: VICAR, builder1: BUILDERS[0], builder2: BUILDERS[1], builder3: BUILDERS[2], lady: LADY, daughter: FAMILY[0], son: FAMILY[1], grandkid: FAMILY[2],
+  pilot: PILOT, pilot_deck: PILOT_DECK, officer38: OFFICER38, cookie_kid: COOKIE_KID, mum: MUM,
 };

@@ -27,6 +27,10 @@ Read this instead of the source. Open a source file only at the named thing. Eve
 | `lady` | cream hat with a flower, teal dress | churchgoer, passer-by, crowd |
 | `daughter`, `son`, `grandkid` | pink dress and hat; blue suit and big moustache; yellow jacket child | any family |
 | `statue` | bronze green: diver's suit, engineer's head | copy it for any statue: one metal colour everywhere |
+| `pilot`, `pilot_deck` | leather flying cap with goggles, zipped brown jacket; second one on holiday: messy hair, white shirt | ASK FIRST (main face); any daredevil, inventor with a bad idea |
+| `officer38` | green peaked cap, green uniform with belt, ginger moustache | any policeman, border guard, deadpan official |
+| `cookie_kid` | spiky ginger hair, blue shirt, crumbs round the mouth | any cheeky child |
+| `mum` | ginger bun, green dress with apron | any mother, strict aunt |
 
 Ready-made period people in `src/look/toon.ts`: `KID`, `PARENT`, `townsfolk(v)`, `soldier(v)`, `RIFLEMAN`, `OFFICER` (1830s).
 
@@ -39,6 +43,8 @@ export const DOCTOR: Outfit = { ...base, jacket: "#f4f6f8", pants: "#5b7fa6", sk
 1920s parts: hats `bowler`, `homburg`; clothes `fineSuit(colour, tie, stripe?)`, `nightgown`, `stripedShirt`, `medal`; faces `pencilMoustache`, `muttonChops`, `curlers`, `eyeMask`.
 
 1900s parts: hats `topHat(colour, band)`, `flatCap(colour)`, `sundayHat(colour, flower)`, `divingHelmet(brass, glass)`; clothes `braces(colour)`, `cassock`, `diveSuit(canvas, brass)`; face `broomMoustache(colour)`. Hand props: `bag`, `shovel`, `bucket`, `trowel`, `planRoll`.
+
+1930s parts: hats `flyingCap(colour)`, `peakedCap(colour, band)`; clothes `flightJacket(colour)`, `uniform(colour)`, `apron`; hair `messyHair(colour)`, `bun(colour)`. Hand props: `cookie`, `broccoli`, `compass` (turning needle), `screwdriver`.
 
 Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postFace` (over the face: glasses, moustache), `wear` (clothes inside the torso), `over` (belts, bags). `build`: adult, stout, kid. Then add it to `CAST` and look at it: `node scripts/peek.mjs out/peek 1 cast`.
 
@@ -71,8 +77,18 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 | `Below` | church.ts | bottom of the pit: `count(n)` sacks, `wet(height, f, opacity)` brown water, lamps when dry |
 | `Slice` | church.ts | ground cut open under the cathedral, small flooded chamber at (0, -5.4, 8) |
 | `Plinth` | church.ts | pedestal with a cloth: `fall(0..1)` uncovers the statue standing at y 1.35 |
+| `Field` | flight.ts | green Irish field, stone wall, white cottage, hills, trees |
+| `Airfield` | flight.ts | dirt runway, hangar, New York skyline; use golden light |
+| `Hangar` | flight.ts | wooden hangar from inside, workbench; `.drip` a fuel drop, `.beam` a light ray |
+| `NightSea` | flight.ts | stars, moon, dark sea at y 0; `time(f, cam, y, speed)` moves the clouds; move the plane, not the sea |
+| `Cockpit` | flight.ts | inside the small plane seen from the nose, seat for one; `pool(y, f, cam)` floods the floor, `.hole` |
+| `Kitchen` | flight.ts | yellow kitchen, shelf, counter, cookie `.jar`; good for "think of a kid who..." analogies |
+| `Deck` | flight.ts | ship deck with rail, sea, red deck chair |
+| `Port` | flight.ts | ocean liner `.ship` coming home, bow to the left, skyline |
+| `Parade` | flight.ts | street between tall buildings, open `.car` facing us |
 
-**Big props:** `makeRig` (drilling rig), `makeBarge(i)` (6 colours, 3 cargoes), `makeTug`, `trees(parent, spots)` in kit.ts; `rowerHull`, `cart` (mine cart), `meltable(n)` (cube that dissolves), `drawFish` in places.ts.
+**Big props:** `makeRig` (drilling rig), `makeBarge(i)` (6 colours, 3 cargoes), `makeTug`, `trees(parent, spots)` in kit.ts; `rowerHull`, `cart` (mine cart), `meltable(n)` (cube that dissolves), `drawFish` in places.ts; `Plane` in flight.ts (5.6 m long, nose to +x, wheels on y 0; `spin(f, on)` propeller, `heat()` red-hot exhaust, `.door`).
+**Cards** (flight.ts): `sheep(pen, chew, up)`, `cloud(pen, colour)`, `calendar(pen, n)` (14 boxes, n crossed off).
 **Water:** `waterMat("day" or "golden" or "mud")` with `ring()` ripples and `hull()` foam round boats.
 **Textures** (`look/paint.ts`) nobody has used in a film yet, handy for towns: `facadeHD`, `brick`, `roofHD(colour)`, `cobbleHD`, `stoneHD`, `planksHD`, `beamHD`.
 **Effects:** `pop` (comic burst), `SPLASH`, `contact` (shadow under feet), `glowTex`, `kick(f, at)` (impact shake), `blinkAt(f, i)`; toon.ts `fxPuff`, `fxStars`, `fxNote`, `fxBurst`, `fxSplash`.
@@ -121,6 +137,14 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 | Leaking boat, plug | diver `S13` | 4 m | 9 |
 | Water drains, workers stroll in | diver `S15` | 7.2 m | 0 |
 | Statue uncovered, wrong face | diver `S18` | 8 m to 7.5 m | 4 |
+| Vehicle lands, bounces, locals stare | pilot `S1` | wide | 0 |
+| Paper stamped again and again | pilot `S2` second half | medium | varies |
+| Cheap thing falls apart in three close-ups | pilot `S3` | wide, then two close-ups | varies |
+| Goes into a cloud, comes out the wrong way | pilot `S5` second half | wide, arrow on top | 0 |
+| Liquid pours out of something flying | pilot `S8` second half (`stream`) | wide | 0 |
+| Prop turns into something else in the hand | pilot `S14` | medium | varies |
+| Days crossed off a calendar | pilot `S15`, `S16` | medium | varies |
+| Parade, then a newspaper rises | pilot `S17` | wide, then 4.9 m | varies |
 
 `src/people.ts` has `Who` (a character with its shadow in one line), `hold`, `talk` and `sway`: import them from there. `examples/eiffel/shots.ts` also has `Who` (a character with its shadow in one line), `hold`, `holdPaper` and `talk`.
 
@@ -140,3 +164,4 @@ studio: `knock(freq)`, `pop()`, `bell(s)`, `rumble(s)`, `horn(s)`, `gurgle(s)`, 
 | `examples/lake` | Who Pulled the Plug? (Lake Peigneur, 1980), 63 s | script, sources, shot plan, `plan.json`, all 16 shots, hand-written score |
 | `examples/eiffel` | The Man Who Sold the Eiffel Tower (Paris, 1925), 65 s | script, fact check, shot plan, `plan.json`, all 20 shots in one file, score |
 | `examples/diver` | The Diver Under the Church (Winchester, 1906), 63 s | script, fact check, shot plan, `plan.json`, all 18 shots in one file, score |
+| `examples/pilot` | The Pilot Who Went the Wrong Way (New York to Ireland, 1938), 64 s | script, fact check, shot plan, `plan.json`, all 17 shots in one file, score (`engine`, `baa`, `fly` sounds) |

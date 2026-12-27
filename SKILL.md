@@ -103,3 +103,6 @@ Post chain, light, ink and lens live in `src/Film.tsx` and `src/look/`: leave th
 - At fov 40 people must stay within about 0.2 x camera distance of the centre: at 7 m that is x = 1.1 for a whole person.
 - Two boxes whose faces share a plane flicker (grass showing through a pit wall): let one stick out 0.02 m.
 - After a longer sentence nobody may stand still for more than about a second: give the person a small job.
+- Liquid drawn as a row of drops looks like a rope: draw one widening shape with a light stripe and a few loose drops (pilot `S8`).
+- A prop held out to the side (cookie, compass) runs off the edge: move the person toward the middle first.
+- Something the viewer must read or count (calendar, headline) needs to be complete about a second before the cut.

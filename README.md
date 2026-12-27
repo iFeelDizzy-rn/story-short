@@ -14,6 +14,7 @@ A Claude Code skill that turns a short script into a vertical cartoon story vide
 | `examples/lake/` | the first film, "Who Pulled the Plug?", with its script, sources and shots |
 | `examples/eiffel/` | "The Man Who Sold the Eiffel Tower" |
 | `examples/diver/` | "The Diver Under the Church" |
+| `examples/pilot/` | "The Pilot Who Went the Wrong Way" |
 | `scripts/` | start a new film; save new characters and places to the library |
 
 ## Install
