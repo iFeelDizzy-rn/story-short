@@ -20,6 +20,13 @@ Read this instead of the source. Open a source file only at the named thing. Eve
 | `rival1` - `rival4` | 1920s businessmen: blue suit + bowler, red suit + glasses, green suit + homburg, stout grey suit + bowler | any businessmen, buyers, crowd |
 | `perfect`, `greedy` | spotless white suit, blond, medal; stout brown suit, moustache | officials, politicians |
 | `crook` | striped shirt, eye mask, bowler | any cartoon thief |
+| `diver`, `diver_bare` | brass diving helmet with his face in the window, canvas suit, big dark moustache; second one without helmet | ASK FIRST (main face); any brave worker under water |
+| `engineer` | tall black top hat, white side whiskers, glasses, blue suit | any 1900s boss, inventor, professor |
+| `builder1` - `builder3` | flat caps, braces: thin moustache; stout with ginger walrus; dark skin with yellow braces | any 1900s workers, bricklayers, deadpan trio |
+| `vicar` | grey hair, black cassock, white collar | any churchman |
+| `lady` | cream hat with a flower, teal dress | churchgoer, passer-by, crowd |
+| `daughter`, `son`, `grandkid` | pink dress and hat; blue suit and big moustache; yellow jacket child | any family |
+| `statue` | bronze green: diver's suit, engineer's head | copy it for any statue: one metal colour everywhere |
 
 Ready-made period people in `src/look/toon.ts`: `KID`, `PARENT`, `townsfolk(v)`, `soldier(v)`, `RIFLEMAN`, `OFFICER` (1830s).
 
@@ -30,6 +37,8 @@ export const DOCTOR: Outfit = { ...base, jacket: "#f4f6f8", pants: "#5b7fa6", sk
 ```
 
 1920s parts: hats `bowler`, `homburg`; clothes `fineSuit(colour, tie, stripe?)`, `nightgown`, `stripedShirt`, `medal`; faces `pencilMoustache`, `muttonChops`, `curlers`, `eyeMask`.
+
+1900s parts: hats `topHat(colour, band)`, `flatCap(colour)`, `sundayHat(colour, flower)`, `divingHelmet(brass, glass)`; clothes `braces(colour)`, `cassock`, `diveSuit(canvas, brass)`; face `broomMoustache(colour)`. Hand props: `bag`, `shovel`, `bucket`, `trowel`, `planRoll`.
 
 Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postFace` (over the face: glasses, moustache), `wear` (clothes inside the torso), `over` (belts, bags). `build`: adult, stout, kid. Then add it to `CAST` and look at it: `node scripts/peek.mjs out/peek 1 cast`.
 
@@ -57,6 +66,11 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 | `Office` | paris.ts | dark green office, desk with lamp, night window; people at z = -0.5 behind the desk, or hiding under it |
 | `Bedroom` | paris.ts | moonlit room, double bed; sleepers `mode: "sit"` at y 0.5, z -0.72 |
 | `Cinema` | paris.ts | screen, curtains, audience from behind; characters stand on the screen edge at y 1.28, z -4.02 |
+| `Close(Z, trees?, front?)` | church.ts | lawn, path and trees with a gothic cathedral; `.church` can lean (`rotation.z`) and sink (`position.y`) |
+| `Site(pit?)` | church.ts | stone wall and lawn, wooden-framed square pit; `level(y, f)` sets the muddy water; `.crack` + `crack(pen, k)` grows a crack down the wall. People behind the pit at z -1.45, x within 1.2 |
+| `Below` | church.ts | bottom of the pit: `count(n)` sacks, `wet(height, f, opacity)` brown water, lamps when dry |
+| `Slice` | church.ts | ground cut open under the cathedral, small flooded chamber at (0, -5.4, 8) |
+| `Plinth` | church.ts | pedestal with a cloth: `fall(0..1)` uncovers the statue standing at y 1.35 |
 
 **Big props:** `makeRig` (drilling rig), `makeBarge(i)` (6 colours, 3 cargoes), `makeTug`, `trees(parent, spots)` in kit.ts; `rowerHull`, `cart` (mine cart), `meltable(n)` (cube that dissolves), `drawFish` in places.ts.
 **Water:** `waterMat("day" or "golden" or "mud")` with `ring()` ripples and `hull()` foam round boats.
@@ -97,8 +111,18 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 | Fake against real, side by side | eiffel `S15` | 8.5 m | 0 |
 | Paper after paper thrown away | eiffel `S17` | 4.9 m | 11 |
 | Hiding under a desk | eiffel `S18` | 3.5 m | 6 |
+| Building sinks or leans | diver `S2`, `S3` | 47 m, fov 45, shake on the word | 0 |
+| Crack chases someone | diver `S3` first half | 5.8 m, fov 42 | 5 |
+| Pit fills, someone floats up | diver `S4` | 7.2 m, looking down | 0 |
+| Three deadpan faces, push to one | diver `S7` | 6.6 m to 4 m | 9 |
+| Only eyes in the dark | diver `S9` | 3.4 m | 0 |
+| Pull out of the ground to a huge building | diver `S10` second half | 7.5 m to 56 m | 0 |
+| Same job again and again, faster | diver `S11` | 7 m | 4 |
+| Leaking boat, plug | diver `S13` | 4 m | 9 |
+| Water drains, workers stroll in | diver `S15` | 7.2 m | 0 |
+| Statue uncovered, wrong face | diver `S18` | 8 m to 7.5 m | 4 |
 
-`examples/eiffel/shots.ts` also has `Who` (a character with its shadow in one line), `hold`, `holdPaper` and `talk`.
+`src/people.ts` has `Who` (a character with its shadow in one line), `hold`, `talk` and `sway`: import them from there. `examples/eiffel/shots.ts` also has `Who` (a character with its shadow in one line), `hold`, `holdPaper` and `talk`.
 
 ## Music moods (per shot in `plan.json`)
 
@@ -115,3 +139,4 @@ studio: `knock(freq)`, `pop()`, `bell(s)`, `rumble(s)`, `horn(s)`, `gurgle(s)`, 
 |---|---|---|
 | `examples/lake` | Who Pulled the Plug? (Lake Peigneur, 1980), 63 s | script, sources, shot plan, `plan.json`, all 16 shots, hand-written score |
 | `examples/eiffel` | The Man Who Sold the Eiffel Tower (Paris, 1925), 65 s | script, fact check, shot plan, `plan.json`, all 20 shots in one file, score |
+| `examples/diver` | The Diver Under the Church (Winchester, 1906), 63 s | script, fact check, shot plan, `plan.json`, all 18 shots in one file, score |

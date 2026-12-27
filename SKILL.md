@@ -100,3 +100,6 @@ Post chain, light, ink and lens live in `src/Film.tsx` and `src/look/`: leave th
 - Text in the picture is not wanted, so read every prop as a stranger would: a round clock, a rope loop or a red-yellow flag can say the wrong thing.
 - Keep the project path short. Remotion's own programs are already copied to a short path by `scripts/common.mjs`.
 - One `peek.mjs` and one `film.mjs` can run together (separate bundles); never two of the same.
+- At fov 40 people must stay within about 0.2 x camera distance of the centre: at 7 m that is x = 1.1 for a whole person.
+- Two boxes whose faces share a plane flicker (grass showing through a pit wall): let one stick out 0.02 m.
+- After a longer sentence nobody may stand still for more than about a second: give the person a small job.

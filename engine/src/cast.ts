@@ -299,6 +299,80 @@ export const suitcase = (p: Pen, [x, y]: P2, u: number) => {
   p.arc(x, y + 4 * u, 9 * u, 7 * u, 180, 360, 4 * u); p.poly([[x + 24 * u, y + 24 * u], [x + 46 * u, y + 30 * u], [x + 44 * u, y + 42 * u], [x + 24 * u, y + 35 * u]], "#5a4097", 2.2 * u); p.poly([[x + 44 * u, y + 29 * u], [x + 49 * u, y + 30.5 * u], [x + 47 * u, y + 43 * u], [x + 42 * u, y + 42 * u]], "#fbf8ee", 1.6 * u);
   p.poly(rrect(x - 32 * u, y + 5 * u, x + 32 * u, y + 50 * u, 5 * u), "#b5713a", 2.8 * u); for (const s of [-1, 1]) p.poly(rrect(x + s * 18 * u - 3 * u, y + 5 * u, x + s * 18 * u + 3 * u, y + 50 * u, 1 * u), "#7d4a26", 1.4 * u);
 };
+// ---------------- Winchester 1906 (diver film) ----------------
+/** tall silk hat */
+export const topHat = (col: string, band: string) => (p: Pen, m: M) => {
+  const { u, HH, H, ow } = m, y = m.crown + 0.13 * HH, cx = 300, R = (q: P2[]) => rotPts(q.map(([a, b]) => [cx + a * u, y + b * u] as P2), H.rot, cx, m.hc);
+  const top = R([[-40, 4], [-38, -30], [-43, -62], [0, -66], [43, -62], [38, -30], [40, 4]]); p.shadedFill(top, col, mul(col, SH_FELT), m.light, 46 * u, 0.4);
+  p.clip(top, () => p.band(R([[-50, -7], [0, -4], [50, -7]]), band, 12 * u, 1.4 * u)); p.poly(top, null, ow * 0.95);
+  p.poly(R([[-62, -6], [-40, 2], [0, 5], [40, 2], [62, -6], [58, 6], [30, 12], [0, 13], [-30, 12], [-58, 6]]), shade(col, 0.88), ow * 0.9);
+};
+/** workman's flat cap */
+export const flatCap = (col: string) => (p: Pen, m: M) => {
+  const { u, HH, H, ow } = m, y = m.crown + 0.15 * HH, cx = 300, R = (q: P2[]) => rotPts(q.map(([a, b]) => [cx + a * u, y + b * u] as P2), H.rot, cx, m.hc);
+  const top = R([[-50, 4], [-58, -10], [-48, -27], [-16, -36], [22, -34], [50, -22], [57, -6], [50, 4], [0, 8]]); p.shadedFill(top, col, mul(col, SH_CLOTH), m.light, 54 * u, 0.4); p.poly(top, null, ow * 0.9);
+  p.stroke(R([[-4, -34], [-8, -16], [-6, 4]]), 1.8 * u, shade(col, 0.65)); p.stroke(R([[14, -34], [24, -16], [26, 2]]), 1.8 * u, shade(col, 0.65));
+  p.poly(R([[-46, 1], [0, 5], [46, 1], [52, 9], [26, 17], [0, 19], [-26, 17], [-52, 9]]), shade(col, 0.82), ow * 0.8);
+};
+/** shirt with braces */
+export const braces = (col: string) => (p: Pen, m: M) => { const { u } = m, A = at(m), a = m.Ta / u, b = (m.torsoBot - m.chin) / u; p.stroke([A(0, 6), A(0, b - 22)], 1.6 * u); for (const s of [-1, 1]) p.band([A(s * a * 0.62, -14), A(s * a * 0.5, b - 18)], col, 8 * u, 1.8 * u); p.gradFill([A(-a * 1.5, b - 20), A(a * 1.5, b - 20), A(a * 1.5, b + 12), A(-a * 1.5, b + 12)], "#6b5a4a", mul("#6b5a4a", SH_CLOTH), m.light); p.stroke([A(-a * 1.4, b - 20), A(a * 1.4, b - 20)], 2.4 * u); };
+export const cassock = (p: Pen, m: M) => { const { u } = m, A = at(m), b = (m.torsoBot - m.chin) / u; p.poly([A(-14, -8), A(14, -8), A(11, 8), A(-11, 8)], "#fbf8ee", 1.8 * u); for (let y = 20; y < b; y += 13) p.dot(...A(0, y), 2.4 * u, "#6d6a7d"); };
+/** big bonnet with a flower, for Sunday best */
+export const sundayHat = (col: string, flower: string) => (p: Pen, m: M) => {
+  const { u, HH, H, ow } = m, y = m.crown + 0.12 * HH, cx = 300, R = (q: P2[]) => rotPts(q.map(([a, b]) => [cx + a * u, y + b * u] as P2), H.rot, cx, m.hc);
+  p.poly(R([[-72, 2], [-40, -8], [0, -11], [40, -8], [72, 2], [44, 13], [0, 17], [-44, 13]]), col, ow * 0.9); const t = R([...ellPts(0, -3, 38, 30, 180, 360).map(([a, b]) => [a, b] as P2), [38, 0], [0, 6], [-38, 0]]); p.shadedFill(t, col, mul(col, SH_CLOTH), m.light, 40 * u, 0.4); p.poly(t, null, ow * 0.9);
+  for (const [a, b] of [[20, -10], [31, -4], [22, 1]]) { const [x, q] = R([[a, b]])[0]; p.ell(x, q, 8 * u, 8 * u, flower, 2 * u); p.ell(x, q, 3 * u, 3 * u, "#fbe9a0", 0); }
+};
+/** straight thick moustache */
+export const broomMoustache = (col: string) => (p: Pen, m: M) => { const { u } = m, x = 300 + 8 * u * m.facing, y = m.hc + 12 * u; p.poly([[x - 6 * u, y - 6 * u], [x + 6 * u, y - 6 * u], [x + 21 * u, y + 1 * u], [x + 23 * u, y + 7 * u], [x, y + 5 * u], [x - 23 * u, y + 7 * u], [x - 21 * u, y + 1 * u]], col, 2.2 * u); };
+const RIM = "#8f5a1e";
+/** brass diving helmet; the face shows in the round window. lit = false: dark glass */
+export const divingHelmet = (brass = "#e0a03a", glass = "#dff0ec") => (p: Pen, m: M) => {
+  const { u, ow } = m, cx = 300, cy = m.hc - 4 * u, rim = brass === "#e0a03a" ? RIM : shade(brass, 0.6);
+  p.poly(rrect(cx - 9 * u, cy - 74 * u, cx + 9 * u, cy - 58 * u, 3 * u), shade(brass, 0.85), ow * 0.8);
+  for (const s of [-1, 1]) { p.ell(cx + s * 60 * u, cy + 2 * u, 9 * u, 15 * u, shade(brass, 0.8), ow * 0.8); }
+  const ball = ellPts(cx, cy, 60 * u, 61 * u); p.shadedFill(ball, brass, mul(brass, [0.66, 0.56, 0.5]), m.light, 60 * u, 0.4); p.poly(ball, null, ow);
+  p.poly(rrect(cx - 52 * u, cy + 46 * u, cx + 52 * u, cy + 62 * u, 7 * u), shade(brass, 0.92), ow * 0.8); for (const x of [-38, -19, 0, 19, 38]) p.ell(cx + x * u, cy + 54 * u, 3.4 * u, 3.4 * u, rim, 1.2 * u);
+  p.ell(cx, cy + 3 * u, 45 * u, 43 * u, rim, ow * 0.8); for (let i = 0; i < 10; i++) { const a = rad(i * 36 + 18); p.ell(cx + Math.cos(a) * 41 * u, cy + 3 * u + Math.sin(a) * 39.5 * u, 2.4 * u, 2.4 * u, "#f6cf6a", 0); }
+  p.ell(cx, cy + 3 * u, 36.5 * u, 35.5 * u, glass, 2.4 * u);
+};
+const glint = (p: Pen, m: M) => { const { u } = m; p.stroke(ellPts(300, m.hc - 1 * u, 31 * u, 30 * u, 200, 245), 4 * u, "#ffffff"); };
+/** canvas suit, brass collar with bolts, chest weight on straps */
+export const diveSuit = (col = "#cfa86c", brass = "#e0a03a") => (p: Pen, m: M) => {
+  const { u } = m, A = at(m), a = m.Ta / u; for (const y of [58, 74]) p.stroke([A(-a * 1.2, y), A(0, y + 4), A(a * 1.2, y)], 1.6 * u, shade(col, 0.62));
+  for (const s of [-1, 1]) p.band([A(s * a * 0.55, 10), A(s * 11, 46)], shade(col, 0.55), 5 * u, 1.4 * u); p.poly([A(-14, 42), A(14, 42), A(20, 60), A(0, 70), A(-20, 60)], "#8b929e", 2.6 * u); p.stroke([A(-9, 49), A(9, 49)], 1.8 * u, "#5f6672");
+  p.poly([A(-a * 1.1, -14), A(a * 1.1, -14), A(a * 0.86, 13), A(a * 0.4, 25), A(-a * 0.4, 25), A(-a * 0.86, 13)], brass, 2.6 * u); for (const [x, y] of [[-30, 10], [-15, 18], [0, 20], [15, 18], [30, 10]]) p.ell(...A(x, y), 3 * u, 3 * u, shade(brass, 0.6), 1.2 * u);
+};
+const S06 = { boots: "#2d2027", hat: null, brimmed: true } as const;
+const DSKIN = "#e8b083", DSUIT = { boots: "#5b626e", hat: null, jacket: "#cfa86c", pants: "#b58f56", skin: DSKIN, wear: diveSuit() } as const;
+/** the hero with his helmet on / off */
+export const DIVER: Outfit = { ...DSUIT, brimmed: false, headgear: divingHelmet("#e0a03a", DSKIN), postFace: (p, m) => { broomMoustache("#2b2230")(p, m); glint(p, m); } };
+export const DIVER_BARE: Outfit = { ...DSUIT, brimmed: false, headgear: partedHair("#2b2230"), postFace: broomMoustache("#2b2230") };
+export const ENGINEER: Outfit = { ...S06, jacket: "#5d6b86", pants: "#48546c", skin: "#ffdcc0", headgear: topHat("#39364a", "#8c3040"), wear: fineSuit("#5d6b86", "#8c3040"), preFace: muttonChops("#f1ede4"), postFace: glasses };
+const BZ = "#7fa08a", BD = "#567463";
+/** bronze statue: the diver's suit, the Engineer's head */
+export const STATUE: Outfit = { boots: BD, hat: null, brimmed: true, jacket: BZ, pants: BD, skin: BZ, headgear: topHat(BD, "#466052"), wear: diveSuit(BZ, "#91b39b"), preFace: muttonChops("#a9c6b1"), postFace: glasses };
+export const VICAR: Outfit = { ...S06, brimmed: false, jacket: "#3d3a4c", pants: "#3d3a4c", skin: "#ffe2c8", headgear: partedHair("#cfc8ba"), wear: cassock };
+export const BUILDERS: Outfit[] = [
+  { ...S06, boots: "#5a3b2a", jacket: "#e9e2d2", pants: "#6b5a4a", skin: "#f0bd94", headgear: flatCap("#8a7a5c"), wear: braces("#a8402f"), moustache: "#8a5a34" },
+  { ...S06, boots: "#5a3b2a", build: "stout", jacket: "#8fb0c4", pants: "#6b5a4a", skin: "#ffdcb8", headgear: flatCap("#5f6f86"), wear: braces("#4a3a2c"), postFace: walrus("#c9702c") },
+  { ...S06, boots: "#5a3b2a", jacket: "#c9785a", pants: "#6b5a4a", skin: "#a9714b", headgear: flatCap("#4f5a4a"), wear: braces("#e8c45a") },
+];
+export const LADY: Outfit = { ...S06, brimmed: false, dress: "#4f9aa0", jacket: "#5fb0b4", pants: "#4f9aa0", skin: "#f8cfae", preFace: sideHair, headgear: sundayHat("#f4e6c0", "#e0607a"), wear: nightgown("#fbf3e2") };
+/** the diver's family, years later */
+export const FAMILY: Outfit[] = [
+  { ...S06, brimmed: false, dress: "#c8506a", jacket: "#d9607a", pants: "#c8506a", skin: DSKIN, preFace: sideHair, headgear: sundayHat("#fbf3e2", "#5f8fd0"), wear: nightgown("#fbe9ee") },
+  { ...S06, brimmed: false, jacket: "#4f7fa6", pants: "#3f6688", skin: DSKIN, headgear: partedHair("#2b2230"), wear: fineSuit("#4f7fa6", "#f0b93a"), postFace: broomMoustache("#2b2230") },
+  { ...S06, brimmed: false, build: "kid", jacket: "#e8b23a", pants: "#4a5f8a", skin: DSKIN, headgear: partedHair("#2b2230") },
+];
+// props for the same film
+/** burlap sack held in front, ears at the corners, tied neck */
+export const bag = (p: Pen, [x, y]: P2, u: number, s = 1) => { const R = (q: P2[]) => q.map(([a, b]) => [x + a * u * s, y + b * u * s] as P2); p.poly(R([[-7, -22], [-19, -37], [-7, -33], [0, -40], [8, -33], [19, -36], [7, -22]]), "#e6c98f", 2.8 * u); const b = R([[-8, -23], [8, -23], [30, -17], [43, -4], [46, 10], [40, 23], [22, 29], [-22, 29], [-40, 23], [-46, 10], [-43, -4], [-30, -17]]); p.poly(b, "#f3dcab", 3.4 * u); p.stroke(R([[-9, -23], [0, -21], [9, -23]]), 5.5 * u, "#c23a44"); p.stroke(R([[9, -22], [18, -14], [15, -8]]), 3 * u, "#c23a44"); for (const [a, c] of [[-28, 2], [-6, 12], [14, 0], [-18, 20], [22, 16]]) p.stroke(R([[a, c], [a + 9, c + 1]]), 1.8 * u, "#b8935a"); };
+export const shovel = (p: Pen, [x, y]: P2, u: number, rot = 0) => { const R = (q: P2[]) => rotPts(q.map(([a, b]) => [x + a * u, y + b * u] as P2), rad(rot), x, y); p.band(R([[0, -34], [0, 40]]), "#c79a5c", 5 * u, 1.6 * u, "round"); p.band(R([[-9, -36], [9, -36]]), "#8a5a34", 5 * u, 1.6 * u, "round"); p.poly(R([[-13, 36], [13, 36], [13, 58], [0, 70], [-13, 58]]), "#9aa3b0", 2.4 * u); };
+export const bucket = (p: Pen, [x, y]: P2, u: number, rot = 0) => { const R = (q: P2[]) => rotPts(q.map(([a, b]) => [x + a * u, y + b * u] as P2), rad(rot), x, y); p.stroke(R([[-14, 3], [0, -8], [14, 3]]), 2.4 * u); p.poly(R([[-16, 2], [16, 2], [12, 28], [-12, 28]]), "#8fb0c4", 2.6 * u); p.stroke(R([[-14, 12], [14, 12]]), 1.6 * u, "#5f7f94"); };
+export const trowel = (p: Pen, [x, y]: P2, u: number) => { p.band([[x, y + 8 * u], [x, y - 10 * u]], "#8a5a34", 6 * u, 1.6 * u, "round"); p.poly([[x - 11 * u, y - 14 * u], [x + 11 * u, y - 14 * u], [x, y - 42 * u]], "#c4cad2", 2.2 * u); };
+/** rolled building plan */
+export const planRoll = (p: Pen, [x, y]: P2, u: number, rot = -20) => { const R = (q: P2[]) => rotPts(q.map(([a, b]) => [x + a * u, y + b * u] as P2), rad(rot), x, y); p.poly(R([[-34, -7], [34, -7], [34, 7], [-34, 7]]), "#f4eeda", 2.4 * u); p.ell(...R([[34, 0]])[0], 4 * u, 7 * u, "#d8cdb0", 2 * u); p.stroke(R([[-6, -7], [-6, 7]]), 3 * u, "#a8323e"); };
 export { INK, taper };
 
 // ---------------- the register: every reusable character by name (npm run sheet draws them all) ----------------
@@ -306,4 +380,5 @@ export const CAST: Record<string, Outfit> = {
   boss: BOSS, crew1: CREW[0], crew2: CREW[1], crew3: CREW[2], fisherman: FISHERMAN, electrician: ELECTRICIAN, investigator: INVESTIGATOR,
   miner1: MINERS[0], miner2: MINERS[1], miner3: MINERS[2], miner4: MINERS[3],
   conman: CONMAN, dealer: DEALER, dealer_night: DEALER_NIGHT, wife: WIFE, rival1: RIVALS[0], rival2: RIVALS[1], rival3: RIVALS[2], rival4: RIVALS[3], perfect: PERFECT, greedy: GREEDY, crook: CROOK,
+  diver: DIVER, diver_bare: DIVER_BARE, engineer: ENGINEER, statue: STATUE, vicar: VICAR, builder1: BUILDERS[0], builder2: BUILDERS[1], builder3: BUILDERS[2], lady: LADY, daughter: FAMILY[0], son: FAMILY[1], grandkid: FAMILY[2],
 };
