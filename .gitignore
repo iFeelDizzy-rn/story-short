@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+.bundle/
+.bundle-film/
+out/
+*.wav
+*.mp4
+.env*

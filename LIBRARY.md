@@ -1,0 +1,89 @@
+# Library index
+
+Read this instead of the source. Open a source file only at the named thing. Every new name saved to the library gets one line here.
+
+## Characters (`src/cast.ts`, by name in `CAST`)
+
+| Name | Looks like | Reuse as |
+|---|---|---|
+| `boss` | stout, red hard hat, cream shirt, orange overalls, brown walrus moustache | ASK FIRST before giving the Boss another role (recurring face) |
+| `crew1` | dark skin, yellow hard hat, cream shirt, blue overalls | any worker |
+| `crew2` | light skin, ginger moustache, yellow hat, red shirt, blue overalls | any worker |
+| `crew3` | tan skin, dark side hair, yellow hat, pale blue shirt, blue overalls | any worker |
+| `fisherman` | straw hat, big white beard, striped shirt, green waders | ASK FIRST (recurring face); any old local, farmer |
+| `electrician` | white lamp helmet, ponytail, teal coverall with yellow stripe, tool belt | ASK FIRST (recurring face); any engineer, mechanic |
+| `investigator` | grey parted hair, glasses, brown suit, red tie | official, lawyer, banker, professor |
+| `miner1` - `miner4` | grey overalls, lamp helmets, four skins and shirts | miners, tunnellers, rescue teams |
+
+Ready-made period people in `src/look/toon.ts`: `KID`, `PARENT`, `townsfolk(v)`, `soldier(v)`, `RIFLEMAN`, `OFFICER` (1830s).
+
+**Parts for a new character** (all in `cast.ts`): hats `hardHat(colour, lamp?)`, `strawHat`; clothes `overalls(colour)`, `coverall(trim)`, `suit(colour)`, `waders`, over them `toolBelt`; hair and face `partedHair(colour)`, `sideHair`, `ponytail`, `walrus(colour)`, `beard`, `glasses`. One `Outfit` is about one line:
+
+```ts
+export const DOCTOR: Outfit = { ...base, jacket: "#f4f6f8", pants: "#5b7fa6", skin: "#c98d62", headgear: partedHair("#2d2027"), wear: suit("#e9eef2"), postFace: glasses };
+```
+
+Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postFace` (over the face: glasses, moustache), `wear` (clothes inside the torso), `over` (belts, bags). `build`: adult, stout, kid. Then add it to `CAST` and look at it: `node scripts/peek.mjs out/peek 1 cast`.
+
+**Expressions:** neutral stern grin laugh whistle nervous shock relief relief_open dazed pained smile smile_closed lick.
+**Modes:** stand, stroll, march (give `phase` 0-1), sit, fall. Characters are drawn from the FRONT only (`bodySide` in toon.ts is for the 1830s soldiers).
+**Arms:** `arms: [arm(elbow, hand, inFront?), ...]` left then right on screen, x from the torso centre, y below the chin; relaxed hand about (±62, 82), shrug (±84, 30), hands up (±72, -22), hand on hip (±42, 78).
+
+**Hand props** (`cast.ts`, drawn in `front:`): `drillBit`, `pizza`, `mug`, `pole`, `paddle`, `rod`, `clipboard`, `paper`, `alarmBox`, `rowBoat` (hull over a seated body), `water`. In `places.ts`: `pick` (pickaxe).
+
+## Places
+
+| Name | File | What it is |
+|---|---|---|
+| `LakeSet("day" or "golden", clear)` | kit.ts | full lake, wobbly shore, grass, ~300 trees, dock; `clear(x, z)` keeps trees out of the view; bank for standing figures: y 1.9, z = `shoreR(PI/2) + 3.3` |
+| `Whirlpool(clear)` | whirlpool.ts | the lake draining down a hole, barges and tug circling; ~2x slower to render |
+| `CutSet` | places.ts | the earth cut open: lake on top, two floors of white tunnels; hole, flood and collapse are dials (`uHole`, `uFill`, `uPillar`, `uFold`) |
+| `Tunnel` | places.ts | white mine tunnel from inside, wood frames, hanging bulbs |
+| canal + waterfall into a pit | examples/lake/shotsC.ts `Shot12` | long canal between grass banks, sheet of falling water (`FALL_FRAG`) |
+| elevator cage at a shaft | examples/lake/shotsB.ts `Shot8` | yellow cage, red lamp, crowd boarding |
+| table with a glass of tea | examples/lake/shotsB.ts `Shot9` | close-up lab bench for "it works like this" analogies |
+| deep water | examples/lake/shotsC.ts `Shot15` | light rays, bubbles, rock shaft, sunk boats |
+
+**Big props:** `makeRig` (drilling rig), `makeBarge(i)` (6 colours, 3 cargoes), `makeTug`, `trees(parent, spots)` in kit.ts; `rowerHull`, `cart` (mine cart), `meltable(n)` (cube that dissolves), `drawFish` in places.ts.
+**Water:** `waterMat("day" or "golden" or "mud")` with `ring()` ripples and `hull()` foam round boats.
+**Textures** (`look/paint.ts`) nobody has used in a film yet, handy for towns: `facadeHD`, `brick`, `roofHD(colour)`, `cobbleHD`, `stoneHD`, `planksHD`, `beamHD`.
+**Effects:** `pop` (comic burst), `SPLASH`, `contact` (shadow under feet), `glowTex`, `kick(f, at)` (impact shake), `blinkAt(f, i)`; toon.ts `fxPuff`, `fxStars`, `fxNote`, `fxBurst`, `fxSplash`.
+
+## Shot types: copy the nearest one
+
+**Framing:** the upright picture is narrow. Get the camera distance from `distFor(width in metres, fov)` in kit.ts, never by guessing: 3 people side by side need about 3.6 m, 4 need 4.2-4.8 m. At fov 40 the picture is only 0.41 m wide per metre of distance.
+
+| Shot | Example | Camera | Lens blur |
+|---|---|---|---|
+| Hook: wide, then hold two things up | shot1.ts | wide then 2.75 m, fov 39 | 0, then 15 |
+| Sweep down from high to the place | shotsA `Shot2` | 80 m to 25 m over 110 frames, fov 47 | 0 |
+| Close-up on a machine | shotsA `Shot3` first half | 4.2 m, fov 38, slow push | 14 |
+| Three people react, floor tilts | shotsA `Shot3` second half | 4.9 m, fov 40, roll -0.1 | 12 |
+| Chase, danger behind | shotsA `Shot4` | 10 m, focus pulls from boat to rig | 9 to 4 |
+| One puzzled person, deadpan joke behind | shotsA `Shot5` | 3.7 m, fov 38, focus pull on the joke | 13 |
+| Dive through the ground | shotsB `Shot6` | 24 m to 17 m, day fades to `mineTone` | 0 |
+| Notice, feet, alarm (3 cuts in 4 s) | shotsB `Shot7` | 4.3 / 2.7 / 4.9 m | 12 / 13 / 7 |
+| Crowd squeezes in | shotsB `Shot8` | 11 m, fov 42 | 0 |
+| Analogy close-up | shotsB `Shot9` | about 3 m | 12 |
+| Diagram that grows in steps | shotsB `Shot10` | flat, 33 m, shake on each step | 0 |
+| Huge event from above | shotsC `Shot11` | 50-70 m, slow orbit, roll 0.06 | 0 |
+| Fly along, over an edge | shotsC `Shot12` | moving | 0 |
+| Everybody safe, group picture | shotsC `Shot13` | wide, sigh together | 0 |
+| Things pop up one by one | shotsC `Shot14` | 38 m, golden light | 0 |
+| Sinking into the deep | shotsC `Shot15` | falls 76 m in 44 frames | 12 to 0 |
+| Guilty look, last visual joke | shotsC `Shot16` | medium, then from above | varies |
+
+## Music moods (per shot in `plan.json`)
+
+opening, calm, chase, stop (nearly silent, for a deadpan beat), mystery, tension, waltz (analogies), climb (gets bigger), full (the big event), relief, lazy (golden evening), deep, sneaky, silence.
+
+## Sounds (`audio/studio.py`, more in `audio/sfx_gen.py`)
+
+studio: `knock(freq)`, `pop()`, `bell(s)`, `rumble(s)`, `horn(s)`, `gurgle(s)`, `slide(s)`, `lpn(s, lo, hi)` (rushing noise).
+`S.`: whoosh, splash_big, water_bed, bubbles, creak, chain_groan, clink, wood_crack, timber_tear, hammer_hit, stroll_step, column_stomp, bird_chirps, crickets, breeze, applause, hurrah, oof, whoa, babble, flag_flutter. Exact calls that worked: `examples/lake/soundtrack.py`.
+
+## Finished films
+
+| Folder | Story | Has |
+|---|---|---|
+| `examples/lake` | Who Pulled the Plug? (Lake Peigneur, 1980), 63 s | script, sources, shot plan, `plan.json`, all 16 shots, hand-written score |

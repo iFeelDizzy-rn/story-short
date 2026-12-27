@@ -1,0 +1,36 @@
+{
+ "slug": "who_pulled_the_plug",
+ "quiet": [
+  "5"
+ ],
+ "cuts": [
+  "1+66",
+  "2+111",
+  "3+47",
+  "7+35",
+  "7+85",
+  "10+65",
+  "11+105",
+  "13+64",
+  "15+75"
+ ],
+ "shots": [
+  { "id": "1", "at": "1", "mood": "opening" },
+  { "id": "2", "at": "2", "flash": true, "mood": "calm" },
+  { "id": "3", "at": "3", "mood": "tension" },
+  { "id": "4", "at": "4", "mood": "chase" },
+  { "id": "5", "at": "5", "mood": "stop" },
+  { "id": "6", "at": "6", "fade": 8, "mood": "mystery" },
+  { "id": "7", "at": "7", "mood": "tension" },
+  { "id": "8", "at": "7:and#2", "mood": "tension" },
+  { "id": "9", "at": "8", "fade": 8, "mood": "waltz" },
+  { "id": "9b", "over": "9", "overlay": true, "at": "9-25", "fade": 22 },
+  { "id": "10", "at": "9", "fade": 8, "mood": "climb" },
+  { "id": "11", "at": "10", "fade": 8, "mood": "full" },
+  { "id": "12", "at": "11", "mood": "climb" },
+  { "id": "13", "at": "12", "fade": 8, "mood": "relief" },
+  { "id": "14", "at": "13", "fade": 8, "mood": "lazy" },
+  { "id": "15", "at": "14", "fade": 8, "mood": "deep" },
+  { "id": "16", "at": "15", "fade": 8, "mood": "sneaky" }
+ ]
+}

@@ -1,0 +1,1406 @@
+[
+{
+"line": 1,
+"word": "An",
+"start": 0.03,
+"end": 0.089
+},
+{
+"line": 1,
+"word": "oil",
+"start": 0.089,
+"end": 0.339
+},
+{
+"line": 1,
+"word": "crew",
+"start": 0.339,
+"end": 0.639
+},
+{
+"line": 1,
+"word": "once",
+"start": 0.639,
+"end": 0.927
+},
+{
+"line": 1,
+"word": "drained",
+"start": 0.927,
+"end": 1.239
+},
+{
+"line": 1,
+"word": "an",
+"start": 1.239,
+"end": 1.314
+},
+{
+"line": 1,
+"word": "entire",
+"start": 1.314,
+"end": 1.802
+},
+{
+"line": 1,
+"word": "lake",
+"start": 1.802,
+"end": 2.014
+},
+{
+"line": 1,
+"word": "with",
+"start": 2.014,
+"end": 2.139
+},
+{
+"line": 1,
+"word": "a",
+"start": 2.139,
+"end": 2.214
+},
+{
+"line": 1,
+"word": "drill",
+"start": 2.214,
+"end": 2.552
+},
+{
+"line": 1,
+"word": "bit",
+"start": 2.552,
+"end": 2.739
+},
+{
+"line": 1,
+"word": "the",
+"start": 2.739,
+"end": 2.864
+},
+{
+"line": 1,
+"word": "size",
+"start": 2.864,
+"end": 3.214
+},
+{
+"line": 1,
+"word": "of",
+"start": 3.214,
+"end": 3.289
+},
+{
+"line": 1,
+"word": "a",
+"start": 3.289,
+"end": 3.352
+},
+{
+"line": 1,
+"word": "pizza",
+"start": 3.352,
+"end": 3.803
+},
+{
+"line": 2,
+"word": "It's",
+"start": 3.943,
+"end": 4.088
+},
+{
+"line": 2,
+"word": "1980",
+"start": 4.088,
+"end": 4.838
+},
+{
+"line": 2,
+"word": "in",
+"start": 4.838,
+"end": 4.988
+},
+{
+"line": 2,
+"word": "Louisiana",
+"start": 4.988,
+"end": 5.738
+},
+{
+"line": 2,
+"word": "and",
+"start": 5.813,
+"end": 5.925
+},
+{
+"line": 2,
+"word": "they're",
+"start": 5.925,
+"end": 6.063
+},
+{
+"line": 2,
+"word": "hunting",
+"start": 6.063,
+"end": 6.438
+},
+{
+"line": 2,
+"word": "for",
+"start": 6.438,
+"end": 6.6
+},
+{
+"line": 2,
+"word": "oil",
+"start": 6.6,
+"end": 6.913
+},
+{
+"line": 2,
+"word": "under",
+"start": 6.913,
+"end": 7.125
+},
+{
+"line": 2,
+"word": "a",
+"start": 7.125,
+"end": 7.188
+},
+{
+"line": 2,
+"word": "lake",
+"start": 7.188,
+"end": 7.413
+},
+{
+"line": 2,
+"word": "that's",
+"start": 7.413,
+"end": 7.663
+},
+{
+"line": 2,
+"word": "only",
+"start": 7.663,
+"end": 7.975
+},
+{
+"line": 2,
+"word": "ten",
+"start": 7.975,
+"end": 8.25
+},
+{
+"line": 2,
+"word": "feet",
+"start": 8.25,
+"end": 8.488
+},
+{
+"line": 2,
+"word": "deep",
+"start": 8.488,
+"end": 8.832
+},
+{
+"line": 3,
+"word": "One",
+"start": 8.972,
+"end": 9.11
+},
+{
+"line": 3,
+"word": "morning",
+"start": 9.11,
+"end": 9.435
+},
+{
+"line": 3,
+"word": "the",
+"start": 9.435,
+"end": 9.535
+},
+{
+"line": 3,
+"word": "drill",
+"start": 9.535,
+"end": 9.81
+},
+{
+"line": 3,
+"word": "gets",
+"start": 9.81,
+"end": 10.035
+},
+{
+"line": 3,
+"word": "stuck",
+"start": 10.035,
+"end": 10.435
+},
+{
+"line": 3,
+"word": "something",
+"start": 10.51,
+"end": 10.81
+},
+{
+"line": 3,
+"word": "goes",
+"start": 10.81,
+"end": 11.073
+},
+{
+"line": 3,
+"word": "pop",
+"start": 11.073,
+"end": 11.36
+},
+{
+"line": 3,
+"word": "and",
+"start": 11.398,
+"end": 11.498
+},
+{
+"line": 3,
+"word": "the",
+"start": 11.498,
+"end": 11.585
+},
+{
+"line": 3,
+"word": "whole",
+"start": 11.585,
+"end": 11.81
+},
+{
+"line": 3,
+"word": "rig",
+"start": 11.81,
+"end": 12.035
+},
+{
+"line": 3,
+"word": "starts",
+"start": 12.035,
+"end": 12.385
+},
+{
+"line": 3,
+"word": "to",
+"start": 12.385,
+"end": 12.51
+},
+{
+"line": 3,
+"word": "lean",
+"start": 12.51,
+"end": 12.904
+},
+{
+"line": 4,
+"word": "The",
+"start": 13.044,
+"end": 13.051
+},
+{
+"line": 4,
+"word": "crew",
+"start": 13.051,
+"end": 13.276
+},
+{
+"line": 4,
+"word": "races",
+"start": 13.276,
+"end": 13.626
+},
+{
+"line": 4,
+"word": "for",
+"start": 13.626,
+"end": 13.801
+},
+{
+"line": 4,
+"word": "shore",
+"start": 13.801,
+"end": 14.226
+},
+{
+"line": 4,
+"word": "and",
+"start": 14.301,
+"end": 14.414
+},
+{
+"line": 4,
+"word": "behind",
+"start": 14.414,
+"end": 14.789
+},
+{
+"line": 4,
+"word": "them",
+"start": 14.789,
+"end": 15.001
+},
+{
+"line": 4,
+"word": "the",
+"start": 15.001,
+"end": 15.126
+},
+{
+"line": 4,
+"word": "rig",
+"start": 15.126,
+"end": 15.364
+},
+{
+"line": 4,
+"word": "sinks",
+"start": 15.364,
+"end": 15.676
+},
+{
+"line": 4,
+"word": "completely",
+"start": 15.676,
+"end": 16.201
+},
+{
+"line": 4,
+"word": "out",
+"start": 16.201,
+"end": 16.339
+},
+{
+"line": 4,
+"word": "of",
+"start": 16.339,
+"end": 16.426
+},
+{
+"line": 4,
+"word": "sight",
+"start": 16.426,
+"end": 16.714
+},
+{
+"line": 5,
+"word": "Wait",
+"start": 16.854,
+"end": 17.013
+},
+{
+"line": 5,
+"word": "how",
+"start": 17.063,
+"end": 17.2
+},
+{
+"line": 5,
+"word": "does",
+"start": 17.2,
+"end": 17.325
+},
+{
+"line": 5,
+"word": "an",
+"start": 17.325,
+"end": 17.45
+},
+{
+"line": 5,
+"word": "oil",
+"start": 17.45,
+"end": 17.713
+},
+{
+"line": 5,
+"word": "rig",
+"start": 17.713,
+"end": 17.938
+},
+{
+"line": 5,
+"word": "vanish",
+"start": 17.938,
+"end": 18.313
+},
+{
+"line": 5,
+"word": "in",
+"start": 18.313,
+"end": 18.463
+},
+{
+"line": 5,
+"word": "ten",
+"start": 18.463,
+"end": 18.713
+},
+{
+"line": 5,
+"word": "feet",
+"start": 18.713,
+"end": 18.875
+},
+{
+"line": 5,
+"word": "of",
+"start": 18.875,
+"end": 18.963
+},
+{
+"line": 5,
+"word": "water",
+"start": 18.963,
+"end": 19.383
+},
+{
+"line": 6,
+"word": "You",
+"start": 19.523,
+"end": 19.597
+},
+{
+"line": 6,
+"word": "see",
+"start": 19.597,
+"end": 19.835
+},
+{
+"line": 6,
+"word": "there",
+"start": 19.872,
+"end": 19.997
+},
+{
+"line": 6,
+"word": "was",
+"start": 19.997,
+"end": 20.122
+},
+{
+"line": 6,
+"word": "a",
+"start": 20.122,
+"end": 20.235
+},
+{
+"line": 6,
+"word": "salt",
+"start": 20.235,
+"end": 20.56
+},
+{
+"line": 6,
+"word": "mine",
+"start": 20.56,
+"end": 20.847
+},
+{
+"line": 6,
+"word": "under",
+"start": 20.847,
+"end": 21.035
+},
+{
+"line": 6,
+"word": "that",
+"start": 21.035,
+"end": 21.26
+},
+{
+"line": 6,
+"word": "lake",
+"start": 21.26,
+"end": 21.56
+},
+{
+"line": 6,
+"word": "with",
+"start": 21.622,
+"end": 21.747
+},
+{
+"line": 6,
+"word": "about",
+"start": 21.747,
+"end": 22.047
+},
+{
+"line": 6,
+"word": "fifty",
+"start": 22.047,
+"end": 22.36
+},
+{
+"line": 6,
+"word": "people",
+"start": 22.36,
+"end": 22.71
+},
+{
+"line": 6,
+"word": "working",
+"start": 22.71,
+"end": 23.01
+},
+{
+"line": 6,
+"word": "inside",
+"start": 23.01,
+"end": 23.579
+},
+{
+"line": 7,
+"word": "An",
+"start": 23.719,
+"end": 23.75
+},
+{
+"line": 7,
+"word": "electrician",
+"start": 23.75,
+"end": 24.387
+},
+{
+"line": 7,
+"word": "spots",
+"start": 24.387,
+"end": 24.75
+},
+{
+"line": 7,
+"word": "a",
+"start": 24.75,
+"end": 24.875
+},
+{
+"line": 7,
+"word": "muddy",
+"start": 24.875,
+"end": 25.175
+},
+{
+"line": 7,
+"word": "river",
+"start": 25.175,
+"end": 25.512
+},
+{
+"line": 7,
+"word": "rushing",
+"start": 25.512,
+"end": 25.875
+},
+{
+"line": 7,
+"word": "down",
+"start": 25.875,
+"end": 26.112
+},
+{
+"line": 7,
+"word": "the",
+"start": 26.112,
+"end": 26.2
+},
+{
+"line": 7,
+"word": "tunnel",
+"start": 26.2,
+"end": 26.55
+},
+{
+"line": 7,
+"word": "and",
+"start": 26.55,
+"end": 26.687
+},
+{
+"line": 7,
+"word": "sounds",
+"start": 26.687,
+"end": 27.012
+},
+{
+"line": 7,
+"word": "the",
+"start": 27.012,
+"end": 27.15
+},
+{
+"line": 7,
+"word": "alarm",
+"start": 27.15,
+"end": 27.65
+},
+{
+"line": 7,
+"word": "and",
+"start": 27.725,
+"end": 27.862
+},
+{
+"line": 7,
+"word": "everybody",
+"start": 27.862,
+"end": 28.35
+},
+{
+"line": 7,
+"word": "heads",
+"start": 28.35,
+"end": 28.65
+},
+{
+"line": 7,
+"word": "for",
+"start": 28.65,
+"end": 28.762
+},
+{
+"line": 7,
+"word": "the",
+"start": 28.762,
+"end": 28.887
+},
+{
+"line": 7,
+"word": "only",
+"start": 28.887,
+"end": 29.2
+},
+{
+"line": 7,
+"word": "elevator",
+"start": 29.2,
+"end": 29.802
+},
+{
+"line": 8,
+"word": "Ever",
+"start": 29.942,
+"end": 30.105
+},
+{
+"line": 8,
+"word": "dropped",
+"start": 30.105,
+"end": 30.393
+},
+{
+"line": 8,
+"word": "a",
+"start": 30.393,
+"end": 30.505
+},
+{
+"line": 8,
+"word": "sugar",
+"start": 30.505,
+"end": 30.88
+},
+{
+"line": 8,
+"word": "cube",
+"start": 30.88,
+"end": 31.118
+},
+{
+"line": 8,
+"word": "in",
+"start": 31.118,
+"end": 31.193
+},
+{
+"line": 8,
+"word": "your",
+"start": 31.193,
+"end": 31.343
+},
+{
+"line": 8,
+"word": "tea",
+"start": 31.343,
+"end": 31.705
+},
+{
+"line": 8,
+"word": "Fresh",
+"start": 31.805,
+"end": 32.105
+},
+{
+"line": 8,
+"word": "water",
+"start": 32.105,
+"end": 32.48
+},
+{
+"line": 8,
+"word": "does",
+"start": 32.48,
+"end": 32.668
+},
+{
+"line": 8,
+"word": "the",
+"start": 32.668,
+"end": 32.768
+},
+{
+"line": 8,
+"word": "same",
+"start": 32.768,
+"end": 33.055
+},
+{
+"line": 8,
+"word": "thing",
+"start": 33.055,
+"end": 33.28
+},
+{
+"line": 8,
+"word": "to",
+"start": 33.28,
+"end": 33.418
+},
+{
+"line": 8,
+"word": "salt",
+"start": 33.418,
+"end": 33.814
+},
+{
+"line": 9,
+"word": "So",
+"start": 33.954,
+"end": 34.005
+},
+{
+"line": 9,
+"word": "the",
+"start": 34.005,
+"end": 34.118
+},
+{
+"line": 9,
+"word": "water",
+"start": 34.118,
+"end": 34.493
+},
+{
+"line": 9,
+"word": "makes",
+"start": 34.493,
+"end": 34.768
+},
+{
+"line": 9,
+"word": "the",
+"start": 34.768,
+"end": 34.868
+},
+{
+"line": 9,
+"word": "hole",
+"start": 34.868,
+"end": 35.093
+},
+{
+"line": 9,
+"word": "bigger",
+"start": 35.093,
+"end": 35.493
+},
+{
+"line": 9,
+"word": "and",
+"start": 35.568,
+"end": 35.68
+},
+{
+"line": 9,
+"word": "the",
+"start": 35.68,
+"end": 35.768
+},
+{
+"line": 9,
+"word": "bigger",
+"start": 35.768,
+"end": 36.093
+},
+{
+"line": 9,
+"word": "hole",
+"start": 36.093,
+"end": 36.343
+},
+{
+"line": 9,
+"word": "lets",
+"start": 36.343,
+"end": 36.618
+},
+{
+"line": 9,
+"word": "in",
+"start": 36.618,
+"end": 36.768
+},
+{
+"line": 9,
+"word": "more",
+"start": 36.768,
+"end": 36.993
+},
+{
+"line": 9,
+"word": "water",
+"start": 36.993,
+"end": 37.42
+},
+{
+"line": 10,
+"word": "Now",
+"start": 37.56,
+"end": 37.717
+},
+{
+"line": 10,
+"word": "the",
+"start": 37.717,
+"end": 37.842
+},
+{
+"line": 10,
+"word": "lake",
+"start": 37.842,
+"end": 38.117
+},
+{
+"line": 10,
+"word": "is",
+"start": 38.117,
+"end": 38.242
+},
+{
+"line": 10,
+"word": "a",
+"start": 38.242,
+"end": 38.355
+},
+{
+"line": 10,
+"word": "giant",
+"start": 38.355,
+"end": 38.742
+},
+{
+"line": 10,
+"word": "bathtub",
+"start": 38.742,
+"end": 39.217
+},
+{
+"line": 10,
+"word": "drain",
+"start": 39.217,
+"end": 39.567
+},
+{
+"line": 10,
+"word": "and",
+"start": 39.617,
+"end": 39.73
+},
+{
+"line": 10,
+"word": "down",
+"start": 39.73,
+"end": 39.942
+},
+{
+"line": 10,
+"word": "go",
+"start": 39.942,
+"end": 40.117
+},
+{
+"line": 10,
+"word": "eleven",
+"start": 40.117,
+"end": 40.542
+},
+{
+"line": 10,
+"word": "barges",
+"start": 40.542,
+"end": 41.017
+},
+{
+"line": 10,
+"word": "a",
+"start": 41.092,
+"end": 41.192
+},
+{
+"line": 10,
+"word": "tugboat",
+"start": 41.192,
+"end": 41.667
+},
+{
+"line": 10,
+"word": "and",
+"start": 41.717,
+"end": 41.855
+},
+{
+"line": 10,
+"word": "sixty-five",
+"start": 41.855,
+"end": 42.467
+},
+{
+"line": 10,
+"word": "acres",
+"start": 42.467,
+"end": 42.805
+},
+{
+"line": 10,
+"word": "of",
+"start": 42.805,
+"end": 42.892
+},
+{
+"line": 10,
+"word": "land",
+"start": 42.892,
+"end": 43.323
+},
+{
+"line": 11,
+"word": "It",
+"start": 43.463,
+"end": 43.522
+},
+{
+"line": 11,
+"word": "pulls",
+"start": 43.522,
+"end": 43.859
+},
+{
+"line": 11,
+"word": "so",
+"start": 43.859,
+"end": 44.072
+},
+{
+"line": 11,
+"word": "hard",
+"start": 44.072,
+"end": 44.372
+},
+{
+"line": 11,
+"word": "that",
+"start": 44.372,
+"end": 44.484
+},
+{
+"line": 11,
+"word": "the",
+"start": 44.484,
+"end": 44.572
+},
+{
+"line": 11,
+"word": "canal",
+"start": 44.572,
+"end": 44.972
+},
+{
+"line": 11,
+"word": "to",
+"start": 44.972,
+"end": 45.059
+},
+{
+"line": 11,
+"word": "the",
+"start": 45.059,
+"end": 45.197
+},
+{
+"line": 11,
+"word": "sea",
+"start": 45.197,
+"end": 45.497
+},
+{
+"line": 11,
+"word": "starts",
+"start": 45.497,
+"end": 45.872
+},
+{
+"line": 11,
+"word": "running",
+"start": 45.872,
+"end": 46.172
+},
+{
+"line": 11,
+"word": "backwards",
+"start": 46.172,
+"end": 46.697
+},
+{
+"line": 11,
+"word": "over",
+"start": 46.734,
+"end": 46.934
+},
+{
+"line": 11,
+"word": "a",
+"start": 46.934,
+"end": 46.997
+},
+{
+"line": 11,
+"word": "brand",
+"start": 46.997,
+"end": 47.347
+},
+{
+"line": 11,
+"word": "new",
+"start": 47.347,
+"end": 47.534
+},
+{
+"line": 11,
+"word": "waterfall",
+"start": 47.534,
+"end": 48.097
+},
+{
+"line": 11,
+"word": "the",
+"start": 48.134,
+"end": 48.222
+},
+{
+"line": 11,
+"word": "tallest",
+"start": 48.222,
+"end": 48.647
+},
+{
+"line": 11,
+"word": "in",
+"start": 48.647,
+"end": 48.772
+},
+{
+"line": 11,
+"word": "Louisiana",
+"start": 48.772,
+"end": 49.474
+},
+{
+"line": 12,
+"word": "Luckily",
+"start": 49.614,
+"end": 49.902
+},
+{
+"line": 12,
+"word": "every",
+"start": 49.976,
+"end": 50.289
+},
+{
+"line": 12,
+"word": "single",
+"start": 50.289,
+"end": 50.552
+},
+{
+"line": 12,
+"word": "person",
+"start": 50.552,
+"end": 50.902
+},
+{
+"line": 12,
+"word": "gets",
+"start": 50.902,
+"end": 51.126
+},
+{
+"line": 12,
+"word": "out",
+"start": 51.126,
+"end": 51.289
+},
+{
+"line": 12,
+"word": "alive",
+"start": 51.289,
+"end": 51.683
+},
+{
+"line": 13,
+"word": "Days",
+"start": 51.823,
+"end": 51.992
+},
+{
+"line": 13,
+"word": "later",
+"start": 51.992,
+"end": 52.292
+},
+{
+"line": 13,
+"word": "the",
+"start": 52.292,
+"end": 52.392
+},
+{
+"line": 13,
+"word": "lake",
+"start": 52.392,
+"end": 52.579
+},
+{
+"line": 13,
+"word": "is",
+"start": 52.579,
+"end": 52.717
+},
+{
+"line": 13,
+"word": "full",
+"start": 52.717,
+"end": 52.942
+},
+{
+"line": 13,
+"word": "again",
+"start": 52.942,
+"end": 53.367
+},
+{
+"line": 13,
+"word": "and",
+"start": 53.442,
+"end": 53.567
+},
+{
+"line": 13,
+"word": "nine",
+"start": 53.567,
+"end": 53.779
+},
+{
+"line": 13,
+"word": "of",
+"start": 53.779,
+"end": 53.854
+},
+{
+"line": 13,
+"word": "the",
+"start": 53.854,
+"end": 53.942
+},
+{
+"line": 13,
+"word": "barges",
+"start": 53.942,
+"end": 54.317
+},
+{
+"line": 13,
+"word": "pop",
+"start": 54.317,
+"end": 54.567
+},
+{
+"line": 13,
+"word": "back",
+"start": 54.567,
+"end": 54.829
+},
+{
+"line": 13,
+"word": "up",
+"start": 54.829,
+"end": 55.004
+},
+{
+"line": 13,
+"word": "like",
+"start": 55.004,
+"end": 55.217
+},
+{
+"line": 13,
+"word": "rubber",
+"start": 55.217,
+"end": 55.542
+},
+{
+"line": 13,
+"word": "ducks",
+"start": 55.542,
+"end": 56.039
+},
+{
+"line": 14,
+"word": "Only",
+"start": 56.179,
+"end": 56.354
+},
+{
+"line": 14,
+"word": "now",
+"start": 56.354,
+"end": 56.504
+},
+{
+"line": 14,
+"word": "it's",
+"start": 56.504,
+"end": 56.616
+},
+{
+"line": 14,
+"word": "salty",
+"start": 56.616,
+"end": 57.041
+},
+{
+"line": 14,
+"word": "and",
+"start": 57.116,
+"end": 57.241
+},
+{
+"line": 14,
+"word": "twenty",
+"start": 57.241,
+"end": 57.541
+},
+{
+"line": 14,
+"word": "times",
+"start": 57.541,
+"end": 57.866
+},
+{
+"line": 14,
+"word": "deeper",
+"start": 57.866,
+"end": 58.272
+},
+{
+"line": 15,
+"word": "So",
+"start": 58.412,
+"end": 58.523
+},
+{
+"line": 15,
+"word": "who",
+"start": 58.523,
+"end": 58.673
+},
+{
+"line": 15,
+"word": "pulled",
+"start": 58.673,
+"end": 58.936
+},
+{
+"line": 15,
+"word": "the",
+"start": 58.936,
+"end": 59.023
+},
+{
+"line": 15,
+"word": "plug",
+"start": 59.023,
+"end": 59.348
+},
+{
+"line": 15,
+"word": "Officially",
+"start": 59.423,
+"end": 59.948
+},
+{
+"line": 15,
+"word": "nobody",
+"start": 59.998,
+"end": 60.348
+},
+{
+"line": 15,
+"word": "knows",
+"start": 60.348,
+"end": 60.798
+},
+{
+"line": 15,
+"word": "The",
+"start": 60.873,
+"end": 61.023
+},
+{
+"line": 15,
+"word": "evidence",
+"start": 61.023,
+"end": 61.473
+},
+{
+"line": 15,
+"word": "went",
+"start": 61.473,
+"end": 61.648
+},
+{
+"line": 15,
+"word": "down",
+"start": 61.648,
+"end": 61.861
+},
+{
+"line": 15,
+"word": "the",
+"start": 61.861,
+"end": 61.948
+},
+{
+"line": 15,
+"word": "drain",
+"start": 61.948,
+"end": 62.412
+}
+]
