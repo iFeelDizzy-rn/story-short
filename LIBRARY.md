@@ -14,6 +14,12 @@ Read this instead of the source. Open a source file only at the named thing. Eve
 | `electrician` | white lamp helmet, ponytail, teal coverall with yellow stripe, tool belt | ASK FIRST (recurring face); any engineer, mechanic |
 | `investigator` | grey parted hair, glasses, brown suit, red tie | official, lawyer, banker, professor |
 | `miner1` - `miner4` | grey overalls, lamp helmets, four skins and shirts | miners, tunnellers, rescue teams |
+| `conman` | purple pinstripe suit, gold tie, grey homburg, curled moustache | ASK FIRST (main face); any charmer, salesman. "whistle" with the right hand at the chin = finger on the lips |
+| `dealer`, `dealer_night` | stout, ginger whiskers, brown bowler, green suit; pyjamas version | ASK FIRST (main face); any rich or gullible man |
+| `wife` | hair curlers, pink nightgown | any doubting partner, neighbour at night |
+| `rival1` - `rival4` | 1920s businessmen: blue suit + bowler, red suit + glasses, green suit + homburg, stout grey suit + bowler | any businessmen, buyers, crowd |
+| `perfect`, `greedy` | spotless white suit, blond, medal; stout brown suit, moustache | officials, politicians |
+| `crook` | striped shirt, eye mask, bowler | any cartoon thief |
 
 Ready-made period people in `src/look/toon.ts`: `KID`, `PARENT`, `townsfolk(v)`, `soldier(v)`, `RIFLEMAN`, `OFFICER` (1830s).
 
@@ -23,13 +29,15 @@ Ready-made period people in `src/look/toon.ts`: `KID`, `PARENT`, `townsfolk(v)`,
 export const DOCTOR: Outfit = { ...base, jacket: "#f4f6f8", pants: "#5b7fa6", skin: "#c98d62", headgear: partedHair("#2d2027"), wear: suit("#e9eef2"), postFace: glasses };
 ```
 
+1920s parts: hats `bowler`, `homburg`; clothes `fineSuit(colour, tie, stripe?)`, `nightgown`, `stripedShirt`, `medal`; faces `pencilMoustache`, `muttonChops`, `curlers`, `eyeMask`.
+
 Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postFace` (over the face: glasses, moustache), `wear` (clothes inside the torso), `over` (belts, bags). `build`: adult, stout, kid. Then add it to `CAST` and look at it: `node scripts/peek.mjs out/peek 1 cast`.
 
 **Expressions:** neutral stern grin laugh whistle nervous shock relief relief_open dazed pained smile smile_closed lick.
 **Modes:** stand, stroll, march (give `phase` 0-1), sit, fall. Characters are drawn from the FRONT only (`bodySide` in toon.ts is for the 1830s soldiers).
 **Arms:** `arms: [arm(elbow, hand, inFront?), ...]` left then right on screen, x from the torso centre, y below the chin; relaxed hand about (±62, 82), shrug (±84, 30), hands up (±72, -22), hand on hip (±42, 78).
 
-**Hand props** (`cast.ts`, drawn in `front:`): `drillBit`, `pizza`, `mug`, `pole`, `paddle`, `rod`, `clipboard`, `paper`, `alarmBox`, `rowBoat` (hull over a seated body), `water`. In `places.ts`: `pick` (pickaxe).
+**Hand props** (`cast.ts`, drawn in `front:`): `drillBit`, `pizza`, `mug`, `pole`, `paddle`, `rod`, `clipboard`, `paper`, `alarmBox`, `rowBoat` (hull over a seated body), `water`. In `places.ts`: `pick` (pickaxe). 1920s: `newspaper`, `decree` (paper, the seal can fall), `cash`, `envelope`, `suitcase`. In `paris.ts`: `makeTower(H, colour, detail)` (any size, toy to 100 m), `houses`, `drape` (curtain), `priceTag`, `tone(lit, shade, lift)` (indoor light).
 
 ## Places
 
@@ -43,6 +51,12 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 | elevator cage at a shaft | examples/lake/shotsB.ts `Shot8` | yellow cage, red lamp, crowd boarding |
 | table with a glass of tea | examples/lake/shotsB.ts `Shot9` | close-up lab bench for "it works like this" analogies |
 | deep water | examples/lake/shotsC.ts `Shot15` | light rays, bubbles, rock shaft, sunk boats |
+| `Paris(H, Z, colour)` | paris.ts | park path to the Eiffel Tower, trees, cream houses; people stand near z = 0; `.tower` can be hidden |
+| `Cafe(abroad?)` | paris.ts | pavement cafe with table and cup; Paris street, or mountains and domes; person stands at z = 0 behind the table |
+| `Hotel` | paris.ts | gold room, chandelier, red curtain: `open(0..1)` shows the tower; 5 people need camera z 8.3 or more |
+| `Office` | paris.ts | dark green office, desk with lamp, night window; people at z = -0.5 behind the desk, or hiding under it |
+| `Bedroom` | paris.ts | moonlit room, double bed; sleepers `mode: "sit"` at y 0.5, z -0.72 |
+| `Cinema` | paris.ts | screen, curtains, audience from behind; characters stand on the screen edge at y 1.28, z -4.02 |
 
 **Big props:** `makeRig` (drilling rig), `makeBarge(i)` (6 colours, 3 cargoes), `makeTug`, `trees(parent, spots)` in kit.ts; `rowerHull`, `cart` (mine cart), `meltable(n)` (cube that dissolves), `drawFish` in places.ts.
 **Water:** `waterMat("day" or "golden" or "mud")` with `ring()` ripples and `hull()` foam round boats.
@@ -72,6 +86,19 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 | Things pop up one by one | shotsC `Shot14` | 38 m, golden light | 0 |
 | Sinking into the deep | shotsC `Shot15` | falls 76 m in 44 frames | 12 to 0 |
 | Guilty look, last visual joke | shotsC `Shot16` | medium, then from above | varies |
+| Handshake with a giant thing behind | eiffel `S1` | 5.1 m, fov 40 | 3 |
+| Tiny worker, pull back to something huge | eiffel `S5` | 4.4 m to 118 m | 5 to 0 |
+| Curtain reveal in front of a group | eiffel `S7`, `S20` | 9.5 m | 0 |
+| Huge object dropped on a giant scale | eiffel `S8` | 33 m, shake on impact | 0 |
+| Mob panicking | eiffel `S9` second half | 8.6 m | 0 |
+| Two people argue in bed | eiffel `S11` | 6 m to 4.75 m | 3 |
+| Speech bubble with a picture | eiffel `S13` | 4.4 m | 9 |
+| Character peels off like a sticker | eiffel `S14` (`curl`) | 10 m to 6.6 m | 0 |
+| Fake against real, side by side | eiffel `S15` | 8.5 m | 0 |
+| Paper after paper thrown away | eiffel `S17` | 4.9 m | 11 |
+| Hiding under a desk | eiffel `S18` | 3.5 m | 6 |
+
+`examples/eiffel/shots.ts` also has `Who` (a character with its shadow in one line), `hold`, `holdPaper` and `talk`.
 
 ## Music moods (per shot in `plan.json`)
 
@@ -87,3 +114,4 @@ studio: `knock(freq)`, `pop()`, `bell(s)`, `rumble(s)`, `horn(s)`, `gurgle(s)`, 
 | Folder | Story | Has |
 |---|---|---|
 | `examples/lake` | Who Pulled the Plug? (Lake Peigneur, 1980), 63 s | script, sources, shot plan, `plan.json`, all 16 shots, hand-written score |
+| `examples/eiffel` | The Man Who Sold the Eiffel Tower (Paris, 1925), 65 s | script, fact check, shot plan, `plan.json`, all 20 shots in one file, score |

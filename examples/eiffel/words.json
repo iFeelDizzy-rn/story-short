@@ -1,0 +1,1466 @@
+[
+{
+"line": 1,
+"word": "He",
+"start": 0.03,
+"end": 0.098
+},
+{
+"line": 1,
+"word": "sold",
+"start": 0.098,
+"end": 0.423
+},
+{
+"line": 1,
+"word": "the",
+"start": 0.423,
+"end": 0.573
+},
+{
+"line": 1,
+"word": "Eiffel",
+"start": 0.573,
+"end": 0.935
+},
+{
+"line": 1,
+"word": "Tower",
+"start": 0.935,
+"end": 1.335
+},
+{
+"line": 1,
+"word": "to",
+"start": 1.335,
+"end": 1.435
+},
+{
+"line": 1,
+"word": "a",
+"start": 1.435,
+"end": 1.51
+},
+{
+"line": 1,
+"word": "stranger,",
+"start": 1.51,
+"end": 2.185
+},
+{
+"line": 1,
+"word": "and",
+"start": 2.26,
+"end": 2.373
+},
+{
+"line": 1,
+"word": "the",
+"start": 2.373,
+"end": 2.46
+},
+{
+"line": 1,
+"word": "stranger",
+"start": 2.46,
+"end": 2.998
+},
+{
+"line": 1,
+"word": "never",
+"start": 2.998,
+"end": 3.31
+},
+{
+"line": 1,
+"word": "called",
+"start": 3.31,
+"end": 3.573
+},
+{
+"line": 1,
+"word": "the",
+"start": 3.573,
+"end": 3.66
+},
+{
+"line": 1,
+"word": "police.",
+"start": 3.66,
+"end": 4.242
+},
+{
+"line": 2,
+"word": "You",
+"start": 4.382,
+"end": 4.417
+},
+{
+"line": 2,
+"word": "see,",
+"start": 4.417,
+"end": 4.592
+},
+{
+"line": 2,
+"word": "he",
+"start": 4.642,
+"end": 4.742
+},
+{
+"line": 2,
+"word": "doesn't",
+"start": 4.742,
+"end": 5.029
+},
+{
+"line": 2,
+"word": "own",
+"start": 5.029,
+"end": 5.154
+},
+{
+"line": 2,
+"word": "the",
+"start": 5.154,
+"end": 5.267
+},
+{
+"line": 2,
+"word": "Eiffel",
+"start": 5.267,
+"end": 5.592
+},
+{
+"line": 2,
+"word": "Tower.",
+"start": 5.592,
+"end": 6.08
+},
+{
+"line": 3,
+"word": "He's",
+"start": 6.22,
+"end": 6.288
+},
+{
+"line": 3,
+"word": "a",
+"start": 6.288,
+"end": 6.351
+},
+{
+"line": 3,
+"word": "con",
+"start": 6.351,
+"end": 6.626
+},
+{
+"line": 3,
+"word": "man",
+"start": 6.626,
+"end": 6.913
+},
+{
+"line": 3,
+"word": "with",
+"start": 6.913,
+"end": 7.038
+},
+{
+"line": 3,
+"word": "a",
+"start": 7.038,
+"end": 7.138
+},
+{
+"line": 3,
+"word": "nice",
+"start": 7.138,
+"end": 7.463
+},
+{
+"line": 3,
+"word": "suit",
+"start": 7.463,
+"end": 7.776
+},
+{
+"line": 3,
+"word": "and",
+"start": 7.776,
+"end": 7.913
+},
+{
+"line": 3,
+"word": "fake",
+"start": 7.913,
+"end": 8.201
+},
+{
+"line": 3,
+"word": "government",
+"start": 8.201,
+"end": 8.576
+},
+{
+"line": 3,
+"word": "papers.",
+"start": 8.576,
+"end": 9.2
+},
+{
+"line": 4,
+"word": "But",
+"start": 9.34,
+"end": 9.398
+},
+{
+"line": 4,
+"word": "he",
+"start": 9.398,
+"end": 9.586
+},
+{
+"line": 4,
+"word": "read",
+"start": 9.586,
+"end": 9.923
+},
+{
+"line": 4,
+"word": "in",
+"start": 9.923,
+"end": 10.036
+},
+{
+"line": 4,
+"word": "the",
+"start": 10.036,
+"end": 10.161
+},
+{
+"line": 4,
+"word": "newspaper",
+"start": 10.161,
+"end": 10.848
+},
+{
+"line": 4,
+"word": "that",
+"start": 10.848,
+"end": 10.998
+},
+{
+"line": 4,
+"word": "the",
+"start": 10.998,
+"end": 11.111
+},
+{
+"line": 4,
+"word": "tower",
+"start": 11.111,
+"end": 11.523
+},
+{
+"line": 4,
+"word": "is",
+"start": 11.523,
+"end": 11.686
+},
+{
+"line": 4,
+"word": "rusting,",
+"start": 11.686,
+"end": 12.298
+},
+{
+"line": 4,
+"word": "and",
+"start": 12.373,
+"end": 12.486
+},
+{
+"line": 4,
+"word": "the",
+"start": 12.486,
+"end": 12.598
+},
+{
+"line": 4,
+"word": "city",
+"start": 12.598,
+"end": 12.923
+},
+{
+"line": 4,
+"word": "can",
+"start": 12.923,
+"end": 13.136
+},
+{
+"line": 4,
+"word": "barely",
+"start": 13.136,
+"end": 13.523
+},
+{
+"line": 4,
+"word": "afford",
+"start": 13.523,
+"end": 13.923
+},
+{
+"line": 4,
+"word": "to",
+"start": 13.923,
+"end": 14.023
+},
+{
+"line": 4,
+"word": "paint",
+"start": 14.023,
+"end": 14.323
+},
+{
+"line": 4,
+"word": "it.",
+"start": 14.323,
+"end": 14.545
+},
+{
+"line": 5,
+"word": "So",
+"start": 14.685,
+"end": 14.848
+},
+{
+"line": 5,
+"word": "he",
+"start": 14.848,
+"end": 14.998
+},
+{
+"line": 5,
+"word": "invites",
+"start": 14.998,
+"end": 15.473
+},
+{
+"line": 5,
+"word": "the",
+"start": 15.473,
+"end": 15.611
+},
+{
+"line": 5,
+"word": "biggest",
+"start": 15.611,
+"end": 15.973
+},
+{
+"line": 5,
+"word": "scrap",
+"start": 15.973,
+"end": 16.361
+},
+{
+"line": 5,
+"word": "dealers",
+"start": 16.361,
+"end": 16.773
+},
+{
+"line": 5,
+"word": "in",
+"start": 16.773,
+"end": 16.936
+},
+{
+"line": 5,
+"word": "Paris",
+"start": 16.936,
+"end": 17.323
+},
+{
+"line": 5,
+"word": "to",
+"start": 17.323,
+"end": 17.411
+},
+{
+"line": 5,
+"word": "a",
+"start": 17.411,
+"end": 17.511
+},
+{
+"line": 5,
+"word": "fancy",
+"start": 17.511,
+"end": 17.948
+},
+{
+"line": 5,
+"word": "hotel,",
+"start": 17.948,
+"end": 18.548
+},
+{
+"line": 5,
+"word": "and",
+"start": 18.648,
+"end": 18.773
+},
+{
+"line": 5,
+"word": "tells",
+"start": 18.773,
+"end": 19.086
+},
+{
+"line": 5,
+"word": "them",
+"start": 19.086,
+"end": 19.223
+},
+{
+"line": 5,
+"word": "a",
+"start": 19.223,
+"end": 19.336
+},
+{
+"line": 5,
+"word": "secret.",
+"start": 19.336,
+"end": 19.887
+},
+{
+"line": 6,
+"word": "The",
+"start": 20.027,
+"end": 20.046
+},
+{
+"line": 6,
+"word": "tower's",
+"start": 20.046,
+"end": 20.496
+},
+{
+"line": 6,
+"word": "coming",
+"start": 20.496,
+"end": 20.771
+},
+{
+"line": 6,
+"word": "down,",
+"start": 20.771,
+"end": 21.146
+},
+{
+"line": 6,
+"word": "and",
+"start": 21.221,
+"end": 21.346
+},
+{
+"line": 6,
+"word": "one",
+"start": 21.346,
+"end": 21.483
+},
+{
+"line": 6,
+"word": "of",
+"start": 21.483,
+"end": 21.558
+},
+{
+"line": 6,
+"word": "them",
+"start": 21.558,
+"end": 21.746
+},
+{
+"line": 6,
+"word": "gets",
+"start": 21.746,
+"end": 21.996
+},
+{
+"line": 6,
+"word": "to",
+"start": 21.996,
+"end": 22.096
+},
+{
+"line": 6,
+"word": "buy",
+"start": 22.096,
+"end": 22.346
+},
+{
+"line": 6,
+"word": "it.",
+"start": 22.346,
+"end": 22.487
+},
+{
+"line": 7,
+"word": "Seven",
+"start": 22.627,
+"end": 22.884
+},
+{
+"line": 7,
+"word": "thousand",
+"start": 22.884,
+"end": 23.234
+},
+{
+"line": 7,
+"word": "tons",
+"start": 23.234,
+"end": 23.497
+},
+{
+"line": 7,
+"word": "of",
+"start": 23.497,
+"end": 23.622
+},
+{
+"line": 7,
+"word": "iron.",
+"start": 23.622,
+"end": 24.073
+},
+{
+"line": 8,
+"word": "But",
+"start": 24.213,
+"end": 24.275
+},
+{
+"line": 8,
+"word": "not",
+"start": 24.275,
+"end": 24.463
+},
+{
+"line": 8,
+"word": "a",
+"start": 24.463,
+"end": 24.55
+},
+{
+"line": 8,
+"word": "word,",
+"start": 24.55,
+"end": 24.925
+},
+{
+"line": 8,
+"word": "or",
+"start": 25.0,
+"end": 25.113
+},
+{
+"line": 8,
+"word": "the",
+"start": 25.113,
+"end": 25.2
+},
+{
+"line": 8,
+"word": "public",
+"start": 25.2,
+"end": 25.563
+},
+{
+"line": 8,
+"word": "will",
+"start": 25.563,
+"end": 25.675
+},
+{
+"line": 8,
+"word": "go",
+"start": 25.675,
+"end": 25.85
+},
+{
+"line": 8,
+"word": "crazy.",
+"start": 25.85,
+"end": 26.394
+},
+{
+"line": 9,
+"word": "One",
+"start": 26.534,
+"end": 26.712
+},
+{
+"line": 9,
+"word": "dealer",
+"start": 26.712,
+"end": 27.012
+},
+{
+"line": 9,
+"word": "wants",
+"start": 27.012,
+"end": 27.224
+},
+{
+"line": 9,
+"word": "it",
+"start": 27.224,
+"end": 27.312
+},
+{
+"line": 9,
+"word": "badly.",
+"start": 27.312,
+"end": 27.869
+},
+{
+"line": 10,
+"word": "But",
+"start": 28.009,
+"end": 28.072
+},
+{
+"line": 10,
+"word": "that",
+"start": 28.072,
+"end": 28.322
+},
+{
+"line": 10,
+"word": "night,",
+"start": 28.322,
+"end": 28.547
+},
+{
+"line": 10,
+"word": "his",
+"start": 28.585,
+"end": 28.747
+},
+{
+"line": 10,
+"word": "wife",
+"start": 28.747,
+"end": 29.06
+},
+{
+"line": 10,
+"word": "asks,",
+"start": 29.06,
+"end": 29.547
+},
+{
+"line": 10,
+"word": "\"Why",
+"start": 29.697,
+"end": 29.947
+},
+{
+"line": 10,
+"word": "is",
+"start": 29.947,
+"end": 30.122
+},
+{
+"line": 10,
+"word": "the",
+"start": 30.122,
+"end": 30.26
+},
+{
+"line": 10,
+"word": "government",
+"start": 30.26,
+"end": 30.772
+},
+{
+"line": 10,
+"word": "meeting",
+"start": 30.772,
+"end": 31.097
+},
+{
+"line": 10,
+"word": "you",
+"start": 31.097,
+"end": 31.247
+},
+{
+"line": 10,
+"word": "in",
+"start": 31.247,
+"end": 31.347
+},
+{
+"line": 10,
+"word": "a",
+"start": 31.347,
+"end": 31.422
+},
+{
+"line": 10,
+"word": "hotel?\"",
+"start": 31.422,
+"end": 32.072
+},
+{
+"line": 10,
+"word": "And",
+"start": 32.172,
+"end": 32.322
+},
+{
+"line": 10,
+"word": "now",
+"start": 32.322,
+"end": 32.597
+},
+{
+"line": 10,
+"word": "he's",
+"start": 32.597,
+"end": 32.822
+},
+{
+"line": 10,
+"word": "nervous.",
+"start": 32.822,
+"end": 33.397
+},
+{
+"line": 11,
+"word": "So",
+"start": 33.537,
+"end": 33.601
+},
+{
+"line": 11,
+"word": "the",
+"start": 33.601,
+"end": 33.689
+},
+{
+"line": 11,
+"word": "con",
+"start": 33.689,
+"end": 33.964
+},
+{
+"line": 11,
+"word": "man",
+"start": 33.964,
+"end": 34.239
+},
+{
+"line": 11,
+"word": "meets",
+"start": 34.239,
+"end": 34.451
+},
+{
+"line": 11,
+"word": "him",
+"start": 34.451,
+"end": 34.589
+},
+{
+"line": 11,
+"word": "again,",
+"start": 34.589,
+"end": 34.989
+},
+{
+"line": 11,
+"word": "and",
+"start": 35.064,
+"end": 35.176
+},
+{
+"line": 11,
+"word": "does",
+"start": 35.176,
+"end": 35.339
+},
+{
+"line": 11,
+"word": "something",
+"start": 35.339,
+"end": 35.664
+},
+{
+"line": 11,
+"word": "insane.",
+"start": 35.664,
+"end": 36.278
+},
+{
+"line": 12,
+"word": "He",
+"start": 36.418,
+"end": 36.477
+},
+{
+"line": 12,
+"word": "asks",
+"start": 36.477,
+"end": 36.802
+},
+{
+"line": 12,
+"word": "for",
+"start": 36.802,
+"end": 36.915
+},
+{
+"line": 12,
+"word": "a",
+"start": 36.915,
+"end": 36.977
+},
+{
+"line": 12,
+"word": "bribe.",
+"start": 36.977,
+"end": 37.461
+},
+{
+"line": 13,
+"word": "And",
+"start": 37.601,
+"end": 37.697
+},
+{
+"line": 13,
+"word": "suddenly,",
+"start": 37.697,
+"end": 38.085
+},
+{
+"line": 13,
+"word": "the",
+"start": 38.122,
+"end": 38.21
+},
+{
+"line": 13,
+"word": "dealer",
+"start": 38.21,
+"end": 38.535
+},
+{
+"line": 13,
+"word": "relaxes.",
+"start": 38.535,
+"end": 39.26
+},
+{
+"line": 13,
+"word": "But",
+"start": 39.335,
+"end": 39.485
+},
+{
+"line": 13,
+"word": "why",
+"start": 39.485,
+"end": 39.71
+},
+{
+"line": 13,
+"word": "would",
+"start": 39.71,
+"end": 39.885
+},
+{
+"line": 13,
+"word": "that",
+"start": 39.885,
+"end": 40.135
+},
+{
+"line": 13,
+"word": "work?",
+"start": 40.135,
+"end": 40.52
+},
+{
+"line": 14,
+"word": "Well,",
+"start": 40.66,
+"end": 40.77
+},
+{
+"line": 14,
+"word": "think",
+"start": 40.82,
+"end": 40.983
+},
+{
+"line": 14,
+"word": "of",
+"start": 40.983,
+"end": 41.058
+},
+{
+"line": 14,
+"word": "a",
+"start": 41.058,
+"end": 41.12
+},
+{
+"line": 14,
+"word": "spy",
+"start": 41.12,
+"end": 41.395
+},
+{
+"line": 14,
+"word": "movie.",
+"start": 41.395,
+"end": 41.82
+},
+{
+"line": 15,
+"word": "The",
+"start": 41.96,
+"end": 41.977
+},
+{
+"line": 15,
+"word": "guy",
+"start": 41.977,
+"end": 42.189
+},
+{
+"line": 15,
+"word": "who",
+"start": 42.189,
+"end": 42.327
+},
+{
+"line": 15,
+"word": "acts",
+"start": 42.327,
+"end": 42.602
+},
+{
+"line": 15,
+"word": "too",
+"start": 42.602,
+"end": 42.802
+},
+{
+"line": 15,
+"word": "perfect",
+"start": 42.802,
+"end": 43.302
+},
+{
+"line": 15,
+"word": "is",
+"start": 43.302,
+"end": 43.452
+},
+{
+"line": 15,
+"word": "always",
+"start": 43.452,
+"end": 43.814
+},
+{
+"line": 15,
+"word": "the",
+"start": 43.814,
+"end": 43.914
+},
+{
+"line": 15,
+"word": "fake",
+"start": 43.914,
+"end": 44.227
+},
+{
+"line": 15,
+"word": "one.",
+"start": 44.227,
+"end": 44.516
+},
+{
+"line": 16,
+"word": "A",
+"start": 44.656,
+"end": 44.685
+},
+{
+"line": 16,
+"word": "crook",
+"start": 44.685,
+"end": 44.948
+},
+{
+"line": 16,
+"word": "would",
+"start": 44.948,
+"end": 45.06
+},
+{
+"line": 16,
+"word": "pretend",
+"start": 45.06,
+"end": 45.398
+},
+{
+"line": 16,
+"word": "to",
+"start": 45.398,
+"end": 45.473
+},
+{
+"line": 16,
+"word": "be",
+"start": 45.473,
+"end": 45.623
+},
+{
+"line": 16,
+"word": "honest.",
+"start": 45.623,
+"end": 46.142
+},
+{
+"line": 17,
+"word": "Only",
+"start": 46.282,
+"end": 46.479
+},
+{
+"line": 17,
+"word": "a",
+"start": 46.479,
+"end": 46.567
+},
+{
+"line": 17,
+"word": "real",
+"start": 46.567,
+"end": 46.779
+},
+{
+"line": 17,
+"word": "official",
+"start": 46.779,
+"end": 47.217
+},
+{
+"line": 17,
+"word": "would",
+"start": 47.217,
+"end": 47.329
+},
+{
+"line": 17,
+"word": "be",
+"start": 47.329,
+"end": 47.467
+},
+{
+"line": 17,
+"word": "this",
+"start": 47.467,
+"end": 47.667
+},
+{
+"line": 17,
+"word": "crooked.",
+"start": 47.667,
+"end": 48.139
+},
+{
+"line": 18,
+"word": "So",
+"start": 48.279,
+"end": 48.349
+},
+{
+"line": 18,
+"word": "the",
+"start": 48.349,
+"end": 48.436
+},
+{
+"line": 18,
+"word": "dealer",
+"start": 48.436,
+"end": 48.736
+},
+{
+"line": 18,
+"word": "pays",
+"start": 48.736,
+"end": 49.061
+},
+{
+"line": 18,
+"word": "for",
+"start": 49.061,
+"end": 49.174
+},
+{
+"line": 18,
+"word": "the",
+"start": 49.174,
+"end": 49.261
+},
+{
+"line": 18,
+"word": "tower,",
+"start": 49.261,
+"end": 49.686
+},
+{
+"line": 18,
+"word": "and",
+"start": 49.761,
+"end": 49.886
+},
+{
+"line": 18,
+"word": "pays",
+"start": 49.886,
+"end": 50.174
+},
+{
+"line": 18,
+"word": "the",
+"start": 50.174,
+"end": 50.261
+},
+{
+"line": 18,
+"word": "bribe",
+"start": 50.261,
+"end": 50.549
+},
+{
+"line": 18,
+"word": "on",
+"start": 50.549,
+"end": 50.736
+},
+{
+"line": 18,
+"word": "top.",
+"start": 50.736,
+"end": 51.131
+},
+{
+"line": 19,
+"word": "By",
+"start": 51.271,
+"end": 51.341
+},
+{
+"line": 19,
+"word": "the",
+"start": 51.341,
+"end": 51.429
+},
+{
+"line": 19,
+"word": "time",
+"start": 51.429,
+"end": 51.691
+},
+{
+"line": 19,
+"word": "he",
+"start": 51.691,
+"end": 51.816
+},
+{
+"line": 19,
+"word": "figures",
+"start": 51.816,
+"end": 52.204
+},
+{
+"line": 19,
+"word": "it",
+"start": 52.204,
+"end": 52.329
+},
+{
+"line": 19,
+"word": "out,",
+"start": 52.329,
+"end": 52.554
+},
+{
+"line": 19,
+"word": "the",
+"start": 52.629,
+"end": 52.766
+},
+{
+"line": 19,
+"word": "con",
+"start": 52.766,
+"end": 53.129
+},
+{
+"line": 19,
+"word": "man's",
+"start": 53.129,
+"end": 53.554
+},
+{
+"line": 19,
+"word": "in",
+"start": 53.554,
+"end": 53.654
+},
+{
+"line": 19,
+"word": "another",
+"start": 53.654,
+"end": 54.029
+},
+{
+"line": 19,
+"word": "country,",
+"start": 54.029,
+"end": 54.579
+},
+{
+"line": 19,
+"word": "checking",
+"start": 54.691,
+"end": 55.066
+},
+{
+"line": 19,
+"word": "the",
+"start": 55.066,
+"end": 55.179
+},
+{
+"line": 19,
+"word": "newspaper",
+"start": 55.179,
+"end": 55.791
+},
+{
+"line": 19,
+"word": "every",
+"start": 55.791,
+"end": 56.129
+},
+{
+"line": 19,
+"word": "morning.",
+"start": 56.129,
+"end": 56.593
+},
+{
+"line": 20,
+"word": "But",
+"start": 56.733,
+"end": 56.782
+},
+{
+"line": 20,
+"word": "there's",
+"start": 56.782,
+"end": 56.995
+},
+{
+"line": 20,
+"word": "no",
+"start": 56.995,
+"end": 57.182
+},
+{
+"line": 20,
+"word": "story.",
+"start": 57.182,
+"end": 57.67
+},
+{
+"line": 20,
+"word": "The",
+"start": 57.745,
+"end": 57.845
+},
+{
+"line": 20,
+"word": "dealer's",
+"start": 57.845,
+"end": 58.257
+},
+{
+"line": 20,
+"word": "too",
+"start": 58.257,
+"end": 58.47
+},
+{
+"line": 20,
+"word": "embarrassed",
+"start": 58.47,
+"end": 58.932
+},
+{
+"line": 20,
+"word": "to",
+"start": 58.932,
+"end": 59.02
+},
+{
+"line": 20,
+"word": "tell",
+"start": 59.02,
+"end": 59.232
+},
+{
+"line": 20,
+"word": "a",
+"start": 59.232,
+"end": 59.332
+},
+{
+"line": 20,
+"word": "soul.",
+"start": 59.332,
+"end": 59.754
+},
+{
+"line": 21,
+"word": "So",
+"start": 59.894,
+"end": 59.958
+},
+{
+"line": 21,
+"word": "the",
+"start": 59.958,
+"end": 60.083
+},
+{
+"line": 21,
+"word": "con",
+"start": 60.083,
+"end": 60.395
+},
+{
+"line": 21,
+"word": "man",
+"start": 60.395,
+"end": 60.708
+},
+{
+"line": 21,
+"word": "packs",
+"start": 60.708,
+"end": 61.008
+},
+{
+"line": 21,
+"word": "his",
+"start": 61.008,
+"end": 61.17
+},
+{
+"line": 21,
+"word": "nice",
+"start": 61.17,
+"end": 61.483
+},
+{
+"line": 21,
+"word": "suit,",
+"start": 61.483,
+"end": 61.895
+},
+{
+"line": 21,
+"word": "goes",
+"start": 61.995,
+"end": 62.295
+},
+{
+"line": 21,
+"word": "back",
+"start": 62.295,
+"end": 62.57
+},
+{
+"line": 21,
+"word": "to",
+"start": 62.57,
+"end": 62.695
+},
+{
+"line": 21,
+"word": "Paris,",
+"start": 62.695,
+"end": 63.095
+},
+{
+"line": 21,
+"word": "and",
+"start": 63.133,
+"end": 63.245
+},
+{
+"line": 21,
+"word": "puts",
+"start": 63.245,
+"end": 63.458
+},
+{
+"line": 21,
+"word": "it",
+"start": 63.458,
+"end": 63.533
+},
+{
+"line": 21,
+"word": "up",
+"start": 63.533,
+"end": 63.72
+},
+{
+"line": 21,
+"word": "for",
+"start": 63.72,
+"end": 63.883
+},
+{
+"line": 21,
+"word": "sale",
+"start": 63.883,
+"end": 64.195
+},
+{
+"line": 21,
+"word": "again.",
+"start": 64.195,
+"end": 64.625
+}
+]

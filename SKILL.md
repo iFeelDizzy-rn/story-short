@@ -93,6 +93,9 @@ Post chain, light, ink and lens live in `src/Film.tsx` and `src/look/`: leave th
 - Keep `cam.near = 0.2` in every half of a shot: the lens blur remembers the first value.
 - `trees()` with nothing to draw is fine, but a `Whirlpool` cleared of every tree crashes: clear only where the camera looks.
 - A colour on screen is darker than its hex in `mine` mood; sugar and salt need near-white.
+- Cue words keep the "s": "tower's" is written `6:towers`. Run `python scripts/cues.py` before the first render.
+- An indoor shot (`sky` false) that cuts outdoors shows a black sky: add `this.sky = new Sky("day")` and reset `tone`.
+- A hand drawn at the face goes behind the head; draw it in the outfit's `postFace` (see `conFace` in cast.ts).
 - Boats and crowds clump: place them by hand and count them against the script.
 - Text in the picture is not wanted, so read every prop as a stranger would: a round clock, a rope loop or a red-yellow flag can say the wrong thing.
 - Keep the project path short. Remotion's own programs are already copied to a short path by `scripts/common.mjs`.
