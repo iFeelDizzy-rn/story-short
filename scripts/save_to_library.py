@@ -5,7 +5,7 @@ Refuses to drop anything the library already has, or to overwrite changes anothe
 import hashlib, json, os, re, shutil, sys, time
 K = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D = os.path.abspath(sys.argv[1]); APPLY = "--apply" in sys.argv; E = os.path.join(K, "engine")
 base = json.load(open(os.path.join(D, ".library-base.json"))); sha = lambda p: hashlib.sha256(open(p, "rb").read()).hexdigest(); text = lambda p: open(p, encoding="utf-8-sig").read()
-LIB = [f for f in base if re.match(r"src/(look/.+|cast\.ts|kit\.ts|places\.ts|paris\.ts|church\.ts|flight\.ts|people\.ts|stagecraft\.ts|whirlpool\.ts)$|audio/(studio|sfx_gen|instruments|dsp)\.py$", f)]
+LIB = [f for f in base if re.match(r"src/(look/.+|cast\.ts|kit\.ts|places\.ts|paris\.ts|church\.ts|flight\.ts|people\.ts|stagecraft\.ts|stages\.ts|whirlpool\.ts)$|audio/(studio|fxkit|sfx_gen|instruments|dsp)\.py$", f)]
 def names(f):
     s = text(f); n = set(re.findall(r"^export (?:abstract )?(?:const|class|type|function) (\w+)", s, re.M)) | set(re.findall(r"^def (\w+)", s, re.M)); c = re.search(r"export const CAST.*?= \{(.*?)\n\};", s, re.S)
     return n | ({"CAST." + k for k in re.findall(r"(\w+):", c[1])} if c else set())

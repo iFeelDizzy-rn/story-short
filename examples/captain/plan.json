@@ -1,0 +1,98 @@
+{
+ "slug": "the_fake_captain",
+ "quiet": [
+  "7"
+ ],
+ "cuts": [
+  "2:spent",
+  "3:walks",
+  "4:marches",
+  "4:and",
+  "5:And",
+  "6:and",
+  "8:Well",
+  "12:changes",
+  "14:and",
+  "14:lets"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "calm"
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "sneaky"
+  },
+  {
+   "id": "4",
+   "at": "4",
+   "mood": "chase"
+  },
+  {
+   "id": "5",
+   "at": "5",
+   "mood": "tension"
+  },
+  {
+   "id": "6",
+   "at": "6",
+   "mood": "sneaky"
+  },
+  {
+   "id": "7",
+   "at": "7",
+   "mood": "stop"
+  },
+  {
+   "id": "8",
+   "at": "8",
+   "mood": "waltz"
+  },
+  {
+   "id": "9",
+   "at": "9",
+   "mood": "waltz"
+  },
+  {
+   "id": "10",
+   "at": "10",
+   "fade": 8,
+   "mood": "waltz"
+  },
+  {
+   "id": "11",
+   "at": "11",
+   "mood": "sneaky"
+  },
+  {
+   "id": "12",
+   "at": "12",
+   "fade": 8,
+   "mood": "calm"
+  },
+  {
+   "id": "13",
+   "at": "13",
+   "mood": "tension"
+  },
+  {
+   "id": "14",
+   "at": "14",
+   "mood": "relief"
+  },
+  {
+   "id": "15",
+   "at": "15",
+   "mood": "full"
+  }
+ ]
+}

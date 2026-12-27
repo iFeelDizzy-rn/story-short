@@ -15,6 +15,11 @@ A Claude Code skill that turns a short script into a vertical cartoon story vide
 | `examples/eiffel/` | "The Man Who Sold the Eiffel Tower" |
 | `examples/diver/` | "The Diver Under the Church" |
 | `examples/pilot/` | "The Pilot Who Went the Wrong Way" |
+| `examples/tower/` | "The Skyscraper with a Secret" |
+| `examples/race/` | "The Worst Race Ever Run" |
+| `examples/giant/` | "The Giant Who Went to Court" |
+| `examples/rats/` | "The City That Paid for Rat Tails" |
+| `examples/captain/` | "The Fake Captain" |
 | `scripts/` | start a new film; save new characters and places to the library |
 
 ## Install

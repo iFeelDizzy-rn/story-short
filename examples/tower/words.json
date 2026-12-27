@@ -1,0 +1,1322 @@
+[
+{
+"line": 1,
+"word": "Every",
+"start": 0.03,
+"end": 0.244
+},
+{
+"line": 1,
+"word": "night,",
+"start": 0.244,
+"end": 0.519
+},
+{
+"line": 1,
+"word": "welders",
+"start": 0.569,
+"end": 1.019
+},
+{
+"line": 1,
+"word": "snuck",
+"start": 1.019,
+"end": 1.356
+},
+{
+"line": 1,
+"word": "into",
+"start": 1.356,
+"end": 1.569
+},
+{
+"line": 1,
+"word": "this",
+"start": 1.569,
+"end": 1.744
+},
+{
+"line": 1,
+"word": "skyscraper,",
+"start": 1.744,
+"end": 2.544
+},
+{
+"line": 1,
+"word": "and",
+"start": 2.619,
+"end": 2.744
+},
+{
+"line": 1,
+"word": "nobody",
+"start": 2.744,
+"end": 3.094
+},
+{
+"line": 1,
+"word": "told",
+"start": 3.094,
+"end": 3.331
+},
+{
+"line": 1,
+"word": "the",
+"start": 3.331,
+"end": 3.419
+},
+{
+"line": 1,
+"word": "public",
+"start": 3.419,
+"end": 3.819
+},
+{
+"line": 1,
+"word": "why.",
+"start": 3.819,
+"end": 4.193
+},
+{
+"line": 2,
+"word": "You",
+"start": 4.333,
+"end": 4.407
+},
+{
+"line": 2,
+"word": "see,",
+"start": 4.407,
+"end": 4.645
+},
+{
+"line": 2,
+"word": "there's",
+"start": 4.682,
+"end": 4.857
+},
+{
+"line": 2,
+"word": "a",
+"start": 4.857,
+"end": 4.957
+},
+{
+"line": 2,
+"word": "church",
+"start": 4.957,
+"end": 5.282
+},
+{
+"line": 2,
+"word": "on",
+"start": 5.282,
+"end": 5.382
+},
+{
+"line": 2,
+"word": "the",
+"start": 5.382,
+"end": 5.47
+},
+{
+"line": 2,
+"word": "corner,",
+"start": 5.47,
+"end": 5.895
+},
+{
+"line": 2,
+"word": "so",
+"start": 5.97,
+"end": 6.132
+},
+{
+"line": 2,
+"word": "they",
+"start": 6.132,
+"end": 6.282
+},
+{
+"line": 2,
+"word": "built",
+"start": 6.282,
+"end": 6.532
+},
+{
+"line": 2,
+"word": "the",
+"start": 6.532,
+"end": 6.632
+},
+{
+"line": 2,
+"word": "tower",
+"start": 6.632,
+"end": 7.045
+},
+{
+"line": 2,
+"word": "on",
+"start": 7.045,
+"end": 7.257
+},
+{
+"line": 2,
+"word": "giant",
+"start": 7.257,
+"end": 7.62
+},
+{
+"line": 2,
+"word": "stilts.",
+"start": 7.62,
+"end": 8.131
+},
+{
+"line": 3,
+"word": "But",
+"start": 8.271,
+"end": 8.314
+},
+{
+"line": 3,
+"word": "the",
+"start": 8.314,
+"end": 8.439
+},
+{
+"line": 3,
+"word": "legs",
+"start": 8.439,
+"end": 8.814
+},
+{
+"line": 3,
+"word": "aren't",
+"start": 8.814,
+"end": 9.064
+},
+{
+"line": 3,
+"word": "at",
+"start": 9.064,
+"end": 9.139
+},
+{
+"line": 3,
+"word": "the",
+"start": 9.139,
+"end": 9.226
+},
+{
+"line": 3,
+"word": "corners.",
+"start": 9.226,
+"end": 9.801
+},
+{
+"line": 3,
+"word": "They're",
+"start": 9.876,
+"end": 10.101
+},
+{
+"line": 3,
+"word": "in",
+"start": 10.101,
+"end": 10.189
+},
+{
+"line": 3,
+"word": "the",
+"start": 10.189,
+"end": 10.276
+},
+{
+"line": 3,
+"word": "middle",
+"start": 10.276,
+"end": 10.514
+},
+{
+"line": 3,
+"word": "of",
+"start": 10.514,
+"end": 10.601
+},
+{
+"line": 3,
+"word": "each",
+"start": 10.601,
+"end": 10.839
+},
+{
+"line": 3,
+"word": "side.",
+"start": 10.839,
+"end": 11.301
+},
+{
+"line": 4,
+"word": "Then",
+"start": 11.441,
+"end": 11.567
+},
+{
+"line": 4,
+"word": "a",
+"start": 11.567,
+"end": 11.68
+},
+{
+"line": 4,
+"word": "student",
+"start": 11.68,
+"end": 12.067
+},
+{
+"line": 4,
+"word": "starts",
+"start": 12.067,
+"end": 12.442
+},
+{
+"line": 4,
+"word": "asking",
+"start": 12.442,
+"end": 12.842
+},
+{
+"line": 4,
+"word": "questions,",
+"start": 12.842,
+"end": 13.492
+},
+{
+"line": 4,
+"word": "so",
+"start": 13.567,
+"end": 13.73
+},
+{
+"line": 4,
+"word": "the",
+"start": 13.73,
+"end": 13.867
+},
+{
+"line": 4,
+"word": "engineer",
+"start": 13.867,
+"end": 14.455
+},
+{
+"line": 4,
+"word": "checks",
+"start": 14.455,
+"end": 14.73
+},
+{
+"line": 4,
+"word": "his",
+"start": 14.73,
+"end": 14.905
+},
+{
+"line": 4,
+"word": "math",
+"start": 14.905,
+"end": 15.217
+},
+{
+"line": 4,
+"word": "again,",
+"start": 15.217,
+"end": 15.542
+},
+{
+"line": 4,
+"word": "and",
+"start": 15.592,
+"end": 15.705
+},
+{
+"line": 4,
+"word": "his",
+"start": 15.705,
+"end": 15.855
+},
+{
+"line": 4,
+"word": "stomach",
+"start": 15.855,
+"end": 16.267
+},
+{
+"line": 4,
+"word": "drops.",
+"start": 16.267,
+"end": 16.809
+},
+{
+"line": 5,
+"word": "The",
+"start": 16.949,
+"end": 17.005
+},
+{
+"line": 5,
+"word": "joints",
+"start": 17.005,
+"end": 17.33
+},
+{
+"line": 5,
+"word": "were",
+"start": 17.33,
+"end": 17.442
+},
+{
+"line": 5,
+"word": "supposed",
+"start": 17.442,
+"end": 17.88
+},
+{
+"line": 5,
+"word": "to",
+"start": 17.88,
+"end": 17.955
+},
+{
+"line": 5,
+"word": "be",
+"start": 17.955,
+"end": 18.105
+},
+{
+"line": 5,
+"word": "welded.",
+"start": 18.105,
+"end": 18.642
+},
+{
+"line": 5,
+"word": "But",
+"start": 18.717,
+"end": 18.867
+},
+{
+"line": 5,
+"word": "to",
+"start": 18.867,
+"end": 19.005
+},
+{
+"line": 5,
+"word": "save",
+"start": 19.005,
+"end": 19.317
+},
+{
+"line": 5,
+"word": "money,",
+"start": 19.317,
+"end": 19.617
+},
+{
+"line": 5,
+"word": "they",
+"start": 19.667,
+"end": 19.83
+},
+{
+"line": 5,
+"word": "used",
+"start": 19.83,
+"end": 20.167
+},
+{
+"line": 5,
+"word": "bolts.",
+"start": 20.167,
+"end": 20.641
+},
+{
+"line": 6,
+"word": "So",
+"start": 20.781,
+"end": 20.934
+},
+{
+"line": 6,
+"word": "why",
+"start": 20.934,
+"end": 21.134
+},
+{
+"line": 6,
+"word": "is",
+"start": 21.134,
+"end": 21.284
+},
+{
+"line": 6,
+"word": "that",
+"start": 21.284,
+"end": 21.534
+},
+{
+"line": 6,
+"word": "so",
+"start": 21.534,
+"end": 21.734
+},
+{
+"line": 6,
+"word": "bad?",
+"start": 21.734,
+"end": 22.184
+},
+{
+"line": 6,
+"word": "Well,",
+"start": 22.297,
+"end": 22.634
+},
+{
+"line": 6,
+"word": "think",
+"start": 22.709,
+"end": 22.897
+},
+{
+"line": 6,
+"word": "of",
+"start": 22.897,
+"end": 22.972
+},
+{
+"line": 6,
+"word": "a",
+"start": 22.972,
+"end": 23.072
+},
+{
+"line": 6,
+"word": "table",
+"start": 23.072,
+"end": 23.509
+},
+{
+"line": 6,
+"word": "with",
+"start": 23.509,
+"end": 23.647
+},
+{
+"line": 6,
+"word": "its",
+"start": 23.647,
+"end": 23.847
+},
+{
+"line": 6,
+"word": "legs",
+"start": 23.847,
+"end": 24.234
+},
+{
+"line": 6,
+"word": "in",
+"start": 24.234,
+"end": 24.322
+},
+{
+"line": 6,
+"word": "the",
+"start": 24.322,
+"end": 24.409
+},
+{
+"line": 6,
+"word": "middle",
+"start": 24.409,
+"end": 24.622
+},
+{
+"line": 6,
+"word": "of",
+"start": 24.622,
+"end": 24.709
+},
+{
+"line": 6,
+"word": "each",
+"start": 24.709,
+"end": 24.947
+},
+{
+"line": 6,
+"word": "side.",
+"start": 24.947,
+"end": 25.413
+},
+{
+"line": 7,
+"word": "Push",
+"start": 25.553,
+"end": 25.71
+},
+{
+"line": 7,
+"word": "it",
+"start": 25.71,
+"end": 25.798
+},
+{
+"line": 7,
+"word": "straight",
+"start": 25.798,
+"end": 26.098
+},
+{
+"line": 7,
+"word": "on,",
+"start": 26.098,
+"end": 26.348
+},
+{
+"line": 7,
+"word": "and",
+"start": 26.385,
+"end": 26.485
+},
+{
+"line": 7,
+"word": "it's",
+"start": 26.485,
+"end": 26.685
+},
+{
+"line": 7,
+"word": "fine.",
+"start": 26.685,
+"end": 27.173
+},
+{
+"line": 7,
+"word": "But",
+"start": 27.248,
+"end": 27.435
+},
+{
+"line": 7,
+"word": "lean",
+"start": 27.435,
+"end": 27.735
+},
+{
+"line": 7,
+"word": "on",
+"start": 27.735,
+"end": 27.86
+},
+{
+"line": 7,
+"word": "a",
+"start": 27.86,
+"end": 27.935
+},
+{
+"line": 7,
+"word": "corner,",
+"start": 27.935,
+"end": 28.348
+},
+{
+"line": 7,
+"word": "and",
+"start": 28.398,
+"end": 28.51
+},
+{
+"line": 7,
+"word": "it",
+"start": 28.51,
+"end": 28.598
+},
+{
+"line": 7,
+"word": "wants",
+"start": 28.598,
+"end": 28.848
+},
+{
+"line": 7,
+"word": "to",
+"start": 28.848,
+"end": 28.973
+},
+{
+"line": 7,
+"word": "tip.",
+"start": 28.973,
+"end": 29.323
+},
+{
+"line": 8,
+"word": "And",
+"start": 29.463,
+"end": 29.517
+},
+{
+"line": 8,
+"word": "wind",
+"start": 29.517,
+"end": 29.792
+},
+{
+"line": 8,
+"word": "can",
+"start": 29.792,
+"end": 29.917
+},
+{
+"line": 8,
+"word": "hit",
+"start": 29.917,
+"end": 30.054
+},
+{
+"line": 8,
+"word": "a",
+"start": 30.054,
+"end": 30.117
+},
+{
+"line": 8,
+"word": "corner.",
+"start": 30.117,
+"end": 30.63
+},
+{
+"line": 9,
+"word": "By",
+"start": 30.77,
+"end": 30.901
+},
+{
+"line": 9,
+"word": "his",
+"start": 30.901,
+"end": 31.101
+},
+{
+"line": 9,
+"word": "numbers,",
+"start": 31.101,
+"end": 31.551
+},
+{
+"line": 9,
+"word": "a",
+"start": 31.601,
+"end": 31.714
+},
+{
+"line": 9,
+"word": "storm",
+"start": 31.714,
+"end": 32.126
+},
+{
+"line": 9,
+"word": "that",
+"start": 32.126,
+"end": 32.251
+},
+{
+"line": 9,
+"word": "could",
+"start": 32.251,
+"end": 32.426
+},
+{
+"line": 9,
+"word": "knock",
+"start": 32.426,
+"end": 32.664
+},
+{
+"line": 9,
+"word": "it",
+"start": 32.664,
+"end": 32.751
+},
+{
+"line": 9,
+"word": "down",
+"start": 32.751,
+"end": 33.076
+},
+{
+"line": 9,
+"word": "might",
+"start": 33.076,
+"end": 33.276
+},
+{
+"line": 9,
+"word": "come",
+"start": 33.276,
+"end": 33.526
+},
+{
+"line": 9,
+"word": "once",
+"start": 33.526,
+"end": 33.801
+},
+{
+"line": 9,
+"word": "every",
+"start": 33.801,
+"end": 34.126
+},
+{
+"line": 9,
+"word": "sixteen",
+"start": 34.126,
+"end": 34.701
+},
+{
+"line": 9,
+"word": "years.",
+"start": 34.701,
+"end": 35.139
+},
+{
+"line": 10,
+"word": "So",
+"start": 35.279,
+"end": 35.448
+},
+{
+"line": 10,
+"word": "every",
+"start": 35.448,
+"end": 35.786
+},
+{
+"line": 10,
+"word": "evening,",
+"start": 35.786,
+"end": 36.186
+},
+{
+"line": 10,
+"word": "the",
+"start": 36.223,
+"end": 36.373
+},
+{
+"line": 10,
+"word": "office",
+"start": 36.373,
+"end": 36.761
+},
+{
+"line": 10,
+"word": "workers",
+"start": 36.761,
+"end": 37.186
+},
+{
+"line": 10,
+"word": "go",
+"start": 37.186,
+"end": 37.386
+},
+{
+"line": 10,
+"word": "home,",
+"start": 37.386,
+"end": 37.861
+},
+{
+"line": 10,
+"word": "and",
+"start": 37.936,
+"end": 38.048
+},
+{
+"line": 10,
+"word": "the",
+"start": 38.048,
+"end": 38.136
+},
+{
+"line": 10,
+"word": "welders",
+"start": 38.136,
+"end": 38.561
+},
+{
+"line": 10,
+"word": "come",
+"start": 38.561,
+"end": 38.811
+},
+{
+"line": 10,
+"word": "in",
+"start": 38.811,
+"end": 39.023
+},
+{
+"line": 10,
+"word": "and",
+"start": 39.023,
+"end": 39.136
+},
+{
+"line": 10,
+"word": "cover",
+"start": 39.136,
+"end": 39.398
+},
+{
+"line": 10,
+"word": "the",
+"start": 39.398,
+"end": 39.486
+},
+{
+"line": 10,
+"word": "bolts",
+"start": 39.486,
+"end": 39.811
+},
+{
+"line": 10,
+"word": "with",
+"start": 39.811,
+"end": 39.998
+},
+{
+"line": 10,
+"word": "steel.",
+"start": 39.998,
+"end": 40.452
+},
+{
+"line": 11,
+"word": "But",
+"start": 40.592,
+"end": 40.631
+},
+{
+"line": 11,
+"word": "they're",
+"start": 40.631,
+"end": 40.793
+},
+{
+"line": 11,
+"word": "only",
+"start": 40.793,
+"end": 41.106
+},
+{
+"line": 11,
+"word": "half",
+"start": 41.106,
+"end": 41.393
+},
+{
+"line": 11,
+"word": "done",
+"start": 41.393,
+"end": 41.693
+},
+{
+"line": 11,
+"word": "when",
+"start": 41.693,
+"end": 41.831
+},
+{
+"line": 11,
+"word": "a",
+"start": 41.831,
+"end": 41.893
+},
+{
+"line": 11,
+"word": "hurricane",
+"start": 41.893,
+"end": 42.443
+},
+{
+"line": 11,
+"word": "heads",
+"start": 42.443,
+"end": 42.718
+},
+{
+"line": 11,
+"word": "for",
+"start": 42.718,
+"end": 42.843
+},
+{
+"line": 11,
+"word": "New",
+"start": 42.843,
+"end": 42.993
+},
+{
+"line": 11,
+"word": "York.",
+"start": 42.993,
+"end": 43.419
+},
+{
+"line": 12,
+"word": "So",
+"start": 43.559,
+"end": 43.584
+},
+{
+"line": 12,
+"word": "the",
+"start": 43.584,
+"end": 43.709
+},
+{
+"line": 12,
+"word": "city",
+"start": 43.709,
+"end": 43.972
+},
+{
+"line": 12,
+"word": "makes",
+"start": 43.972,
+"end": 44.209
+},
+{
+"line": 12,
+"word": "a",
+"start": 44.209,
+"end": 44.322
+},
+{
+"line": 12,
+"word": "secret",
+"start": 44.322,
+"end": 44.722
+},
+{
+"line": 12,
+"word": "plan",
+"start": 44.722,
+"end": 45.047
+},
+{
+"line": 12,
+"word": "to",
+"start": 45.047,
+"end": 45.172
+},
+{
+"line": 12,
+"word": "empty",
+"start": 45.172,
+"end": 45.484
+},
+{
+"line": 12,
+"word": "the",
+"start": 45.484,
+"end": 45.572
+},
+{
+"line": 12,
+"word": "neighborhood.",
+"start": 45.572,
+"end": 46.119
+},
+{
+"line": 13,
+"word": "And",
+"start": 46.259,
+"end": 46.292
+},
+{
+"line": 13,
+"word": "then",
+"start": 46.292,
+"end": 46.417
+},
+{
+"line": 13,
+"word": "the",
+"start": 46.417,
+"end": 46.505
+},
+{
+"line": 13,
+"word": "storm",
+"start": 46.505,
+"end": 46.88
+},
+{
+"line": 13,
+"word": "turns",
+"start": 46.88,
+"end": 47.18
+},
+{
+"line": 13,
+"word": "around,",
+"start": 47.18,
+"end": 47.655
+},
+{
+"line": 13,
+"word": "and",
+"start": 47.73,
+"end": 47.855
+},
+{
+"line": 13,
+"word": "goes",
+"start": 47.855,
+"end": 48.13
+},
+{
+"line": 13,
+"word": "back",
+"start": 48.13,
+"end": 48.367
+},
+{
+"line": 13,
+"word": "out",
+"start": 48.367,
+"end": 48.555
+},
+{
+"line": 13,
+"word": "to",
+"start": 48.555,
+"end": 48.692
+},
+{
+"line": 13,
+"word": "sea.",
+"start": 48.692,
+"end": 49.029
+},
+{
+"line": 14,
+"word": "And",
+"start": 49.169,
+"end": 49.229
+},
+{
+"line": 14,
+"word": "the",
+"start": 49.229,
+"end": 49.317
+},
+{
+"line": 14,
+"word": "newspapers?",
+"start": 49.317,
+"end": 49.917
+},
+{
+"line": 14,
+"word": "They're",
+"start": 49.954,
+"end": 50.079
+},
+{
+"line": 14,
+"word": "all",
+"start": 50.079,
+"end": 50.229
+},
+{
+"line": 14,
+"word": "on",
+"start": 50.229,
+"end": 50.417
+},
+{
+"line": 14,
+"word": "strike.",
+"start": 50.417,
+"end": 50.876
+},
+{
+"line": 15,
+"word": "So",
+"start": 51.016,
+"end": 51.054
+},
+{
+"line": 15,
+"word": "nobody",
+"start": 51.054,
+"end": 51.404
+},
+{
+"line": 15,
+"word": "finds",
+"start": 51.404,
+"end": 51.692
+},
+{
+"line": 15,
+"word": "out",
+"start": 51.692,
+"end": 51.879
+},
+{
+"line": 15,
+"word": "for",
+"start": 51.879,
+"end": 52.004
+},
+{
+"line": 15,
+"word": "seventeen",
+"start": 52.004,
+"end": 52.479
+},
+{
+"line": 15,
+"word": "years.",
+"start": 52.479,
+"end": 52.922
+},
+{
+"line": 16,
+"word": "And",
+"start": 53.062,
+"end": 53.133
+},
+{
+"line": 16,
+"word": "when",
+"start": 53.133,
+"end": 53.308
+},
+{
+"line": 16,
+"word": "experts",
+"start": 53.308,
+"end": 53.883
+},
+{
+"line": 16,
+"word": "finally",
+"start": 53.883,
+"end": 54.333
+},
+{
+"line": 16,
+"word": "check",
+"start": 54.333,
+"end": 54.595
+},
+{
+"line": 16,
+"word": "the",
+"start": 54.595,
+"end": 54.72
+},
+{
+"line": 16,
+"word": "math",
+"start": 54.72,
+"end": 55.02
+},
+{
+"line": 16,
+"word": "again,",
+"start": 55.02,
+"end": 55.47
+},
+{
+"line": 16,
+"word": "they",
+"start": 55.545,
+"end": 55.708
+},
+{
+"line": 16,
+"word": "say",
+"start": 55.708,
+"end": 55.945
+},
+{
+"line": 16,
+"word": "the",
+"start": 55.945,
+"end": 56.083
+},
+{
+"line": 16,
+"word": "wind",
+"start": 56.083,
+"end": 56.47
+},
+{
+"line": 16,
+"word": "was",
+"start": 56.47,
+"end": 56.658
+},
+{
+"line": 16,
+"word": "never",
+"start": 56.658,
+"end": 56.995
+},
+{
+"line": 16,
+"word": "as",
+"start": 56.995,
+"end": 57.158
+},
+{
+"line": 16,
+"word": "dangerous",
+"start": 57.158,
+"end": 57.695
+},
+{
+"line": 16,
+"word": "as",
+"start": 57.695,
+"end": 57.808
+},
+{
+"line": 16,
+"word": "he",
+"start": 57.808,
+"end": 57.958
+},
+{
+"line": 16,
+"word": "thought.",
+"start": 57.958,
+"end": 58.36
+}
+]

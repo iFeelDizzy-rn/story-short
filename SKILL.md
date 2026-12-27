@@ -106,3 +106,8 @@ Post chain, light, ink and lens live in `src/Film.tsx` and `src/look/`: leave th
 - Liquid drawn as a row of drops looks like a rope: draw one widening shape with a light stripe and a few loose drops (pilot `S8`).
 - A prop held out to the side (cookie, compass) runs off the edge: move the person toward the middle first.
 - Something the viewer must read or count (calendar, headline) needs to be complete about a second before the cut.
+- Good stills do not prove the movement: something left over from the frame before (a rotation after lying down, a half-open door) only shows in the motion sheet. Look at it for every film.
+- A flat card at the same depth as a wall or tent cuts through it: move the wall back or the card forward (`z` nearer the camera), then check that it still lands on its target.
+- Flying coins, sparks and papers start at the hand and pass between the faces, never across them.
+- A prop held as its own card needs the hand drawn over it: put the card just behind the person, or it floats.
+- Several films at once: share one `cast.ts` and `stages.ts`, render at most two films side by side, and check each one separately.

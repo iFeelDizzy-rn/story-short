@@ -407,6 +407,72 @@ export const compass = (p: Pen, [x, y]: P2, u: number, needle = 0, s = 1) => { c
 export const screwdriver = (p: Pen, [x, y]: P2, u: number, up = false) => { const s = up ? -1 : 1; p.band([[x, y + s * 6 * u], [x, y + s * 46 * u]], "#c4cad2", 5 * u, 1.6 * u); p.poly(rrect(x - 7 * u, y - 16 * u, x + 7 * u, y + 14 * u, 5 * u), "#e8b23a", 2.6 * u); };
 export { INK, taper };
 
+// ---------------- five-film batch: 1978 tower, 1904 race, 1869 giant, 1902 rats, 1906 captain ----------------
+const hd = (m: M) => (q: P2[]) => rotPts(q.map(([a, b]) => [300 + a * m.u, m.hc + b * m.u] as P2), m.H.rot, 300, m.hc);
+/** shirt with collar and tie */
+export const shirtTie = (tie: string) => (p: Pen, m: M) => { const { u } = m, A = at(m), b = (m.torsoBot - m.chin) / u; p.poly([A(-15, -8), A(0, 9), A(-9, 16), A(-19, 0)], "#ffffff", 1.6 * u); p.poly([A(15, -8), A(0, 9), A(9, 16), A(19, 0)], "#ffffff", 1.6 * u); p.poly([A(-5, 8), A(5, 8), A(7, b * 0.62), A(0, b * 0.72), A(-7, b * 0.62)], tie, 1.8 * u); };
+/** open waistcoat or work vest, two reflective stripes if bright */
+export const vest = (col: string, stripe: string | null = null) => (p: Pen, m: M) => { const { u } = m, A = at(m), a = m.Ta / u, b = (m.torsoBot - m.chin) / u; for (const s of [-1, 1]) { p.poly([A(s * 14, -10), A(s * a * 1.4, -10), A(s * a * 1.4, b - 6), A(s * 5, b - 6), A(s * 7, 26)], col, 2.2 * u); if (stripe) for (const y of [b * 0.42, b * 0.68]) p.stroke([A(s * 9, y), A(s * a * 1.3, y)], 6 * u, stripe); } };
+export const satchel = (col: string) => (p: Pen, m: M) => { const { u } = m, A = at(m), a = m.Ta / u, b = (m.torsoBot - m.chin) / u; p.band([A(-a * 0.8, -4), A(a * 0.85, b - 26)], col, 6 * u, 1.5 * u); p.poly([A(a * 0.35, b - 36), A(a * 1.25, b - 36), A(a * 1.25, b - 4), A(a * 0.35, b - 4)], col, 2.4 * u); p.stroke([A(a * 0.35, b - 24), A(a * 1.25, b - 24)], 2 * u); };
+/** welder's mask over the whole face; open = pushed up on the forehead */
+export const weldMask = (open = false) => (p: Pen, m: M) => { const { u, ow } = m, R = hd(m), d = open ? -46 : 0; p.poly(R([[-44, -40 + d * 0.6], [-30, -52 + d * 0.6], [30, -52 + d * 0.6], [44, -40 + d * 0.6], [42, 20 + d], [22, 44 + d], [-22, 44 + d], [-42, 20 + d]]), "#5a6474", ow * 0.95); p.poly(R([[-26, -16 + d], [26, -16 + d], [26, 6 + d], [-26, 6 + d]]), "#23303c", 2.4 * u); p.stroke(R([[-20, 1 + d], [-8, -11 + d]]), 3 * u, "#8fd0dc"); };
+/** running shirt with a coloured band across */
+export const singlet = (band: string) => (p: Pen, m: M) => { const { u } = m, A = at(m), a = m.Ta / u; p.stroke([A(-14, -8), A(0, 7), A(14, -8)], 2.4 * u); p.band([A(-a * 1.3, 30), A(a * 1.3, 30)], band, 13 * u, 1.6 * u); };
+/** round brass-badge postman's cap */
+export const postCap = (col: string) => (p: Pen, m: M) => { const { u, ow } = m, R = hd(m), f = 6 * m.facing; p.poly(R([[-46, -26], [-45, -54], [-30, -60], [30, -60], [45, -54], [46, -26]]), col, ow * 0.9); p.poly(R([[-44, -27], [44, -27], [50 + f, -18], [f, -13], [-50 + f, -18]]), "#2f2a38", ow * 0.8); p.ell(...R([[f, -42]])[0], 7 * u, 7 * u, "#f0c243", 2 * u); };
+export const boater = (band: string) => (p: Pen, m: M) => { const { ow } = m, R = hd(m); p.poly(R([[-37, -34], [-36, -58], [36, -58], [37, -34]]), "#f0d58a", ow * 0.9); p.poly(R([[-37, -34], [-36.5, -45], [36.5, -45], [37, -34]]), band, ow * 0.6); p.poly(R(ellPts(0, -33, 66, 7) as P2[]), "#f0d58a", ow * 0.9); };
+/** judge's or preacher's black gown with white bands */
+export const gown = (p: Pen, m: M) => { const { u } = m, A = at(m), b = (m.torsoBot - m.chin) / u; for (const s of [-1, 1]) { p.poly([A(s * 1, -4), A(s * 11, -4), A(s * 13, 24), A(s * 3, 24)], "#fbf8ee", 1.8 * u); p.stroke([A(s * 24, 4), A(s * 27, b - 4)], 2 * u, "#6d6a7d"); } };
+export const goatee = (col: string) => (p: Pen, m: M) => { const { u } = m, x = 300 + 7 * u * m.facing, y = m.hc; p.poly([[x - 9 * u, y + 32 * u], [x + 9 * u, y + 32 * u], [x + 6 * u, y + 47 * u], [x, y + 56 * u], [x - 6 * u, y + 47 * u]], col, 2.2 * u); for (const s of [-1, 1]) p.poly([[x, y + 8 * u], [x + s * 18 * u, y + 13 * u], [x + s * 24 * u, y + 8 * u], [x + s * 10 * u, y + 5 * u]], col, 1.8 * u); };
+/** moustache with ends turned up to the eyes */
+export const kaiserMoustache = (col: string) => (p: Pen, m: M) => { const { u } = m, x = 300 + 8 * u * m.facing, y = m.hc + 10 * u; for (const s of [-1, 1]) p.poly([[x, y - 3 * u], [x + s * 15 * u, y], [x + s * 25 * u, y - 18 * u], [x + s * 30 * u, y - 16 * u], [x + s * 24 * u, y + 8 * u], [x + s * 9 * u, y + 9 * u], [x, y + 4 * u]], col, 2 * u); };
+/** cone hat of palm leaf, as worn by farmers in Vietnam */
+export const coneHat = (p: Pen, m: M) => { const { u, ow } = m, R = hd(m), c = "#e8cf8f"; const q = R([[-74, -12], [0, -74], [74, -12], [40, -5], [0, -3], [-40, -5]]); p.shadedFill(q, c, mul(c, [0.74, 0.66, 0.6]), m.light, 74 * u, 0.3); p.poly(q, null, ow * 0.9); for (const a of [-0.55, 0, 0.55]) p.stroke(R([[a * 14, -60], [a * 66, -10]]), 1.8 * u, "#b8975a"); };
+export const pithHelmet = (p: Pen, m: M) => { const { u, ow } = m, R = hd(m), c = "#f6efdc"; p.poly(R([...(ellPts(0, -24, 48, 40, 180, 360) as P2[]), [66, -14], [50, -8], [0, -14], [-50, -8], [-66, -14]]), c, ow * 0.9); p.stroke(R([[-48, -25], [0, -30], [48, -25]]), 6 * u, "#c9a04a"); p.ell(...R([[0, -65]])[0], 5 * u, 4 * u, c, 2 * u); };
+/** dark helmet with a brass spike and front plate */
+export const spikeHelmet = (col: string) => (p: Pen, m: M) => { const { u, ow } = m, R = hd(m), f = 6 * m.facing; p.poly(R([[-4, -62], [4, -62], [0, -92]]), "#f0c243", ow * 0.6); p.poly(R([...(ellPts(0, -20, 50, 44, 180, 360) as P2[]), [52, -14], [f + 30, -8], [f - 30, -8], [-52, -14]]), col, ow * 0.95); p.poly(R([[f - 13, -46], [f, -52], [f + 13, -46], [f + 9, -26], [f, -20], [f - 9, -26]]), "#f0c243", ow * 0.6); p.stroke(R([[-49, -18], [0, -13], [49, -18]]), 4 * u, "#f0c243"); };
+/** buttoned army coat: red collar, brass buttons, belt */
+export const armyCoat = (col: string, collar = "#c23a3a", shoulder = false) => (p: Pen, m: M) => { const { u } = m, A = at(m), a = m.Ta / u, b = (m.torsoBot - m.chin) / u; p.poly([A(-22, -10), A(22, -10), A(20, 6), A(-20, 6)], collar, 2 * u); p.stroke([A(0, 6), A(0, b)], 1.8 * u, shade(col, 0.55)); for (const y of [16, 30, 44, 58]) if (y < b - 24) p.ell(...A(7, y), 3 * u, 3 * u, "#f0c243", 1.2 * u); p.band([A(-a * 1.3, b - 18), A(a * 1.3, b - 18)], "#3a3038", 9 * u, 1.4 * u); p.poly(rrect(...A(-7, b - 24), ...A(7, b - 12), 2 * u), "#f0c243", 1.8 * u); if (shoulder) for (const s of [-1, 1]) p.poly([A(s * 24, -2), A(s * a * 1.02, 0), A(s * a * 1.05, 9), A(s * 26, 8)], "#f0c243", 1.8 * u); };
+const eyebrowsUp = (col: string) => (p: Pen, m: M) => { for (const s of [-1, 1]) p.stroke([[300 + (s * 10 + 6 * m.facing) * m.u, m.hc - 20 * m.u], [300 + (s * 26 + 6 * m.facing) * m.u, m.hc - 24 * m.u]], 5 * m.u, col); };
+const both = (...h: ((p: Pen, m: M) => void)[]) => (p: Pen, m: M) => h.forEach((x) => x(p, m));
+const TAN = "#ffdcc0", VN = "#e8b88a";
+// 1978
+export const BRIDGEMAN: Outfit = { ...S06, brimmed: false, jacket: "#e6edf4", pants: "#5a6478", skin: TAN, preFace: sideHair, headgear: partedHair("#b8b4b0"), wear: shirtTie("#8c3040"), postFace: glasses };
+export const STUDENT: Outfit = { ...S06, brimmed: false, jacket: "#e0903a", pants: "#4a6a9a", skin: "#e8b48a", headgear: messyHair("#3a2a26"), wear: satchel("#7d4a2a") };
+export const WELDER: Outfit = { ...S06, brimmed: false, boots: "#4a3426", jacket: "#4a6f9a", pants: "#3f5f86", skin: TAN, headgear: weldMask(true), wear: apron };
+export const WELDER_ON: Outfit = { ...WELDER, headgear: undefined, postFace: weldMask(false) };
+export const CLERKS: Outfit[] = [{ ...S06, brimmed: false, jacket: "#7a5a8a", pants: "#4a3f5a", skin: "#f0c49a", headgear: messyHair("#6a3f2a"), wear: fineSuit("#7a5a8a", "#e8b23a") }, { ...S06, brimmed: false, dress: "#d9694a", jacket: "#d9694a", pants: "#d9694a", skin: "#9a6640", headgear: bun("#2d2027") }];
+export const REPORTER: Outfit = { ...S06, jacket: "#c9a86a", pants: "#6b5a4a", skin: "#ffd9b8", headgear: homburg("#a5804a", "#4a3426"), wear: fineSuit("#c9a86a", "#3f74c4") };
+// 1904
+export const CHEAT: Outfit = { ...S06, brimmed: false, boots: "#f4e9cf", jacket: "#fbf6ea", pants: "#3f5f9a", skin: "#ffd2a8", headgear: partedHair("#7a3f22"), wear: singlet("#3f74c4") };
+export const MAILMAN: Outfit = { ...S06, brimmed: true, boots: "#6b3a22", jacket: "#5f93c4", pants: "#d8c9a0", skin: "#d9a06a", headgear: postCap("#3f6688"), wear: shirtTie("#2f2a38"), postFace: broomMoustache("#2b2230") };
+export const WINNER: Outfit = { ...S06, brimmed: false, boots: "#f4e9cf", jacket: "#fbf6ea", pants: "#c23a3a", skin: "#f8dfc4", headgear: messyHair("#4a3a34"), wear: singlet("#c23a3a") };
+export const DOGRUNNER: Outfit = { ...S06, brimmed: false, boots: "#8a5638", jacket: "#f0b93a", pants: "#4f8a5a", skin: "#7d4e30", headgear: partedHair("#1f1a20"), wear: singlet("#4f8a5a") };
+export const ORGANIZER: Outfit = { ...S06, build: "stout", jacket: "#f0e6cc", pants: "#d8caa6", skin: "#ffc9a4", headgear: boater("#c23a3a"), wear: fineSuit("#f0e6cc", "#4f8a5a"), postFace: walrus("#6a4a34") };
+export const TRAINERS: Outfit[] = [{ ...S06, jacket: "#fbf3e2", pants: "#6b5a4a", skin: TAN, headgear: flatCap("#6f8a5a"), wear: braces("#4f8a5a"), postFace: pencilMoustache("#4a3426") }, { ...S06, build: "stout", jacket: "#e4ecf2", pants: "#4a5a72", skin: "#f0bd94", headgear: flatCap("#8a5f3f"), wear: braces("#c23a3a") }];
+// 1869
+export const HOAXER: Outfit = { ...S06, jacket: "#4a5a4a", pants: "#3a4638", skin: TAN, headgear: homburg("#2f3a34", "#8a5f3f"), wear: fineSuit("#4a5a4a", "#c9802c"), postFace: goatee("#2f2630") };
+export const COUSIN: Outfit = { ...S06, boots: "#5a3b2a", jacket: "#c96a4a", pants: "#4f7fa6", skin: "#f0bd94", headgear: strawHat, wear: overalls("#4f7fa6"), postFace: broomMoustache("#b8803a") };
+export const SHOWMAN: Outfit = { ...S06, build: "stout", jacket: "#b8303a", pants: "#f0e6cc", skin: "#ffd0b0", preFace: sideHair, headgear: topHat("#2f2a38", "#f0c243"), wear: fineSuit("#b8303a", "#f0c243") };
+export const JUDGE: Outfit = { ...S06, brimmed: false, jacket: "#3a3644", pants: "#3a3644", skin: "#ffd9c4", preFace: muttonChops("#f1ede4"), headgear: partedHair("#f1ede4"), wear: gown, postFace: both(glasses, eyebrowsUp("#f1ede4")) };
+export const SELLERS: Outfit[] = [{ ...S06, jacket: "#b8975a", pants: "#6b5a4a", skin: "#f0bd94", headgear: flatCap("#5a4a40"), wear: fineSuit("#b8975a", "#4f8a5a") }, { ...S06, jacket: "#4f6f8a", pants: "#3a4a5a", skin: "#c98a5c", headgear: bowler("#3a3446"), wear: fineSuit("#4f6f8a", "#e8b23a"), postFace: pencilMoustache("#2b2230") }];
+const ST = "#b9b3a8";
+/** stone giant: no clothes, one colour, cracks on the chest; use size k 1.5 or more */
+export const GIANT: Outfit = { boots: ST, hat: null, brimmed: false, jacket: ST, pants: ST, skin: "#c4beb2", headgear: (p, m) => { const R = hd(m); p.stroke(R([[-30, -34], [-22, -26], [-26, -16]]), 2.4 * m.u, "#7f7a72"); }, wear: (p, m) => { const A = at(m); p.stroke([A(-16, 8), A(-6, 20), A(-12, 34), A(2, 48)], 2.6 * m.u, "#7f7a72"); p.stroke([A(14, 24), A(22, 34)], 2.2 * m.u, "#7f7a72"); p.dot(...A(0, 62), 3 * m.u, "#7f7a72"); } };
+// 1902
+export const GOVERNOR: Outfit = { ...S06, build: "stout", boots: "#6b4a30", jacket: "#fbf6ea", pants: "#f0e6cc", skin: "#ffc9a4", headgear: pithHelmet, wear: fineSuit("#fbf6ea", "#3f74c4"), postFace: walrus("#8a5a34") };
+export const CLERK: Outfit = { ...S06, brimmed: false, jacket: "#a9c0a0", pants: "#6b7a5a", skin: "#ffe2c8", headgear: partedHair("#a8602c"), wear: shirtTie("#4a5a72"), postFace: glasses };
+export const HUNTERS: Outfit[] = [{ ...S06, boots: "#8a5f3f", jacket: "#8a5a44", pants: "#5a4a48", skin: VN, headgear: coneHat }, { ...S06, boots: "#8a5f3f", jacket: "#4f7a72", pants: "#3f4f58", skin: "#d9a273", headgear: coneHat, postFace: pencilMoustache("#2b2230") }];
+// 1906
+export const SHOEMAKER: Outfit = { ...S06, brimmed: false, jacket: "#a89a84", pants: "#6b5a4a", skin: "#f8dfc4", preFace: sideHair, wear: braces("#6a4a34"), postFace: broomMoustache("#cfc8ba") };
+export const CAPTAIN: Outfit = { ...S06, jacket: "#5f7288", pants: "#4a5a6e", skin: "#f8dfc4", preFace: sideHair, headgear: peakedCap("#5f7288", "#c23a3a"), wear: armyCoat("#5f7288", "#c23a3a", true), postFace: broomMoustache("#cfc8ba") };
+export const SOLDIER06: Outfit = { ...S06, jacket: "#3f5f9a", pants: "#4a4a58", skin: "#ffd2b0", headgear: spikeHelmet("#2f2a38"), wear: armyCoat("#3f5f9a") };
+export const MAYOR: Outfit = { ...S06, brimmed: false, build: "stout", jacket: "#5a4a58", pants: "#4a3f4a", skin: "#ffc9b0", preFace: sideHair, wear: both(fineSuit("#5a4a58", "#4f8a5a"), (p, m) => { const A = at(m); p.stroke([A(-26, 2), A(-14, 34), A(0, 44), A(14, 34), A(26, 2)], 5 * m.u, "#f0c243"); p.ell(...A(0, 50), 9 * m.u, 9 * m.u, "#f0c243", 2 * m.u); }), postFace: walrus("#8a8088") };
+export const VESTMAN: Outfit = { ...S06, brimmed: false, jacket: "#7d8a9a", pants: "#4a5a72", skin: "#c98a5c", headgear: hardHat("#fbf6ea"), wear: vest("#f4e02c", "#dfe8ee") };
+export const GUARD: Outfit = { ...S06, build: "stout", jacket: "#2f3f5a", pants: "#2a3246", skin: "#ffd9b8", headgear: peakedCap("#2f3f5a", "#1f2a3a"), wear: shirtTie("#1f2a3a") };
+export const WARDEN: Outfit = { ...S06, build: "stout", jacket: "#4f5a4a", pants: "#3f463a", skin: "#ffc4a4", headgear: peakedCap("#4f5a4a", "#2f3a2f"), wear: uniform("#4f5a4a"), postFace: walrus("#4a3a34") };
+export const EMPEROR: Outfit = { ...S06, jacket: "#fbf3e2", pants: "#e0d8c4", skin: "#ffd2b0", headgear: spikeHelmet("#c9ccd4"), wear: both(armyCoat("#fbf3e2", "#c23a3a", true), medal), postFace: kaiserMoustache("#8a5a34") };
+
 // ---------------- the register: every reusable character by name (npm run sheet draws them all) ----------------
 export const CAST: Record<string, Outfit> = {
   boss: BOSS, crew1: CREW[0], crew2: CREW[1], crew3: CREW[2], fisherman: FISHERMAN, electrician: ELECTRICIAN, investigator: INVESTIGATOR,
@@ -414,4 +480,9 @@ export const CAST: Record<string, Outfit> = {
   conman: CONMAN, dealer: DEALER, dealer_night: DEALER_NIGHT, wife: WIFE, rival1: RIVALS[0], rival2: RIVALS[1], rival3: RIVALS[2], rival4: RIVALS[3], perfect: PERFECT, greedy: GREEDY, crook: CROOK,
   diver: DIVER, diver_bare: DIVER_BARE, engineer: ENGINEER, statue: STATUE, vicar: VICAR, builder1: BUILDERS[0], builder2: BUILDERS[1], builder3: BUILDERS[2], lady: LADY, daughter: FAMILY[0], son: FAMILY[1], grandkid: FAMILY[2],
   pilot: PILOT, pilot_deck: PILOT_DECK, officer38: OFFICER38, cookie_kid: COOKIE_KID, mum: MUM,
+  bridgeman: BRIDGEMAN, student: STUDENT, welder: WELDER, welder_on: WELDER_ON, clerk1: CLERKS[0], clerk2: CLERKS[1], reporter: REPORTER,
+  cheat: CHEAT, mailman: MAILMAN, winner: WINNER, dogrunner: DOGRUNNER, organizer: ORGANIZER, trainer1: TRAINERS[0], trainer2: TRAINERS[1],
+  hoaxer: HOAXER, cousin: COUSIN, showman: SHOWMAN, judge: JUDGE, seller1: SELLERS[0], seller2: SELLERS[1], giant: GIANT,
+  governor: GOVERNOR, clerk: CLERK, hunter1: HUNTERS[0], hunter2: HUNTERS[1],
+  shoemaker: SHOEMAKER, captain: CAPTAIN, soldier06: SOLDIER06, mayor: MAYOR, vestman: VESTMAN, guard: GUARD, warden: WARDEN, emperor: EMPEROR,
 };

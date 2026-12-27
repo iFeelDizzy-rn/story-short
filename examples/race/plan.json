@@ -1,0 +1,101 @@
+{
+ "slug": "the_worst_race_ever_run",
+ "quiet": [
+  "9"
+ ],
+ "cuts": [
+  "2:and",
+  "4:so#2",
+  "5:so",
+  "8:jogs",
+  "12:Well",
+  "15:and",
+  "16:and#2"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "calm"
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "sneaky"
+  },
+  {
+   "id": "4",
+   "at": "4",
+   "mood": "waltz"
+  },
+  {
+   "id": "5",
+   "at": "5",
+   "mood": "calm"
+  },
+  {
+   "id": "6",
+   "at": "6",
+   "mood": "chase"
+  },
+  {
+   "id": "7",
+   "at": "7",
+   "mood": "sneaky"
+  },
+  {
+   "id": "8",
+   "at": "8",
+   "mood": "chase"
+  },
+  {
+   "id": "9",
+   "at": "9",
+   "mood": "stop"
+  },
+  {
+   "id": "10",
+   "at": "10",
+   "mood": "mystery"
+  },
+  {
+   "id": "11",
+   "at": "11",
+   "mood": "tension"
+  },
+  {
+   "id": "12",
+   "at": "12",
+   "fade": 8,
+   "mood": "waltz"
+  },
+  {
+   "id": "13",
+   "at": "13",
+   "mood": "waltz"
+  },
+  {
+   "id": "14",
+   "at": "14",
+   "fade": 8,
+   "mood": "mystery"
+  },
+  {
+   "id": "15",
+   "at": "15",
+   "mood": "full"
+  },
+  {
+   "id": "16",
+   "at": "16",
+   "fade": 8,
+   "mood": "lazy"
+  }
+ ]
+}

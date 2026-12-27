@@ -1,0 +1,100 @@
+{
+ "slug": "the_city_that_paid_for_rat_tails",
+ "quiet": [
+  "15"
+ ],
+ "cuts": [
+  "5:But",
+  "8:and#2",
+  "9:Its",
+  "10:Well",
+  "11:Keep",
+  "12:But",
+  "14:and#2"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "calm"
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "lazy"
+  },
+  {
+   "id": "4",
+   "at": "4",
+   "mood": "climb"
+  },
+  {
+   "id": "5",
+   "at": "5",
+   "mood": "chase"
+  },
+  {
+   "id": "6",
+   "at": "6",
+   "mood": "calm"
+  },
+  {
+   "id": "7",
+   "at": "7",
+   "mood": "sneaky"
+  },
+  {
+   "id": "8",
+   "at": "8",
+   "mood": "relief"
+  },
+  {
+   "id": "9",
+   "at": "9",
+   "mood": "mystery"
+  },
+  {
+   "id": "10",
+   "at": "10",
+   "mood": "waltz"
+  },
+  {
+   "id": "11",
+   "at": "11",
+   "mood": "waltz"
+  },
+  {
+   "id": "12",
+   "at": "12",
+   "mood": "waltz"
+  },
+  {
+   "id": "13",
+   "at": "13",
+   "fade": 8,
+   "mood": "sneaky"
+  },
+  {
+   "id": "14",
+   "at": "14",
+   "mood": "tension"
+  },
+  {
+   "id": "15",
+   "at": "15",
+   "mood": "stop"
+  },
+  {
+   "id": "16",
+   "at": "16",
+   "fade": 8,
+   "mood": "lazy"
+  }
+ ]
+}

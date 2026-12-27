@@ -31,6 +31,32 @@ Read this instead of the source. Open a source file only at the named thing. Eve
 | `officer38` | green peaked cap, green uniform with belt, ginger moustache | any policeman, border guard, deadpan official |
 | `cookie_kid` | spiky ginger hair, blue shirt, crumbs round the mouth | any cheeky child |
 | `mum` | ginger bun, green dress with apron | any mother, strict aunt |
+| `bridgeman` | tan, grey hair, glasses, pale shirt, dark red tie | ASK FIRST (main face); any engineer, scientist |
+| `student` | messy dark hair, orange shirt, satchel | any student, visitor |
+| `welder`, `welder_on` | blue shirt, apron, mask up; second one with the mask down | any night worker |
+| `clerk1`, `clerk2` | purple suit, messy hair; dark skin, bun, orange dress | office workers, crowd |
+| `reporter` | tan suit, brown homburg, blue tie | any journalist, detective |
+| `cheat` | white running shirt with blue band, parted brown hair | ASK FIRST (main face); any cheeky sportsman |
+| `mailman` | blue cap, blue shirt and tie, big dark moustache | ASK FIRST (main face); any postman, small man against the odds |
+| `winner` | messy hair, white running shirt with red band | any exhausted runner |
+| `dogrunner` | dark skin, yellow running shirt with green band | any runner |
+| `organizer` | stout, cream suit, straw boater, walrus moustache | any careless boss, host |
+| `trainer1`, `trainer2` | flat caps, braces: green, thin moustache; stout, red | any 1900s helpers |
+| `hoaxer` | dark green suit, dark homburg, black goatee | ASK FIRST (main face); any schemer |
+| `cousin` | straw hat, blue overalls, fair moustache | any farmer |
+| `showman` | stout, red suit, black top hat with gold band | ASK FIRST (main face); any circus boss, seller |
+| `judge` | white hair and whiskers, glasses, black gown | any judge |
+| `seller1`, `seller2` | tan suit and flat cap; blue suit, bowler, thin moustache | any two street sellers |
+| `giant` | grey stone man with cracks; use size k 1.5 or so | any stone figure |
+| `governor` | stout, white suit, pith helmet, brown walrus | ASK FIRST (main face); any 1900s official abroad |
+| `clerk` | red-brown hair, glasses, green shirt and tie | any careful assistant |
+| `hunter1`, `hunter2` | cone hats: brown shirt; green shirt and thin moustache | 1900s Hanoi workers; keep them clever, never a joke about looks |
+| `shoemaker`, `captain` | the same bald man with a grey moustache: braces; grey-blue uniform with red band | ASK FIRST (main face) |
+| `soldier06` | blue coat, spiked helmet | 1900s soldiers, deadpan group |
+| `mayor` | stout, bald on top, gold chain, grey walrus | any mayor |
+| `vestman` | white hard hat, bright yellow vest | any workman of today |
+| `guard`, `warden` | dark blue uniform and cap; stout, green uniform, brown walrus | guards, police, prison staff |
+| `emperor` | white uniform, silver spiked helmet, turned-up moustache | any king or emperor (no real likeness) |
 
 Ready-made period people in `src/look/toon.ts`: `KID`, `PARENT`, `townsfolk(v)`, `soldier(v)`, `RIFLEMAN`, `OFFICER` (1830s).
 
@@ -45,6 +71,7 @@ export const DOCTOR: Outfit = { ...base, jacket: "#f4f6f8", pants: "#5b7fa6", sk
 1900s parts: hats `topHat(colour, band)`, `flatCap(colour)`, `sundayHat(colour, flower)`, `divingHelmet(brass, glass)`; clothes `braces(colour)`, `cassock`, `diveSuit(canvas, brass)`; face `broomMoustache(colour)`. Hand props: `bag`, `shovel`, `bucket`, `trowel`, `planRoll`.
 
 1930s parts: hats `flyingCap(colour)`, `peakedCap(colour, band)`; clothes `flightJacket(colour)`, `uniform(colour)`, `apron`; hair `messyHair(colour)`, `bun(colour)`. Hand props: `cookie`, `broccoli`, `compass` (turning needle), `screwdriver`.
+Parts from the five-film batch: hats `postCap(colour)`, `boater(band)`, `coneHat`, `pithHelmet`, `spikeHelmet(colour)`, `weldMask(open?)`; clothes `shirtTie(tie)`, `vest(colour, stripe?)`, `singlet(band)`, `gown`, `armyCoat(colour, trim?, epaulettes?)`, `satchel(colour)`; faces `goatee(colour)`, `kaiserMoustache(colour)`.
 
 Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postFace` (over the face: glasses, moustache), `wear` (clothes inside the torso), `over` (belts, bags). `build`: adult, stout, kid. Then add it to `CAST` and look at it: `node scripts/peek.mjs out/peek 1 cast`.
 
@@ -86,9 +113,25 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 | `Deck` | flight.ts | ship deck with rail, sea, red deck chair |
 | `Port` | flight.ts | ocean liner `.ship` coming home, bow to the left, skyline |
 | `Parade` | flight.ts | street between tall buildings, open `.car` facing us |
+| `Room({wall, floor, trim, tile, win, pane})` | stages.ts | any indoor room; `win` = x of tall windows; back wall z -2.6. The cheapest way to a new interior |
+| `Land({ground, road, hill, fence, barn, wood})` | stages.ts | open country with hills and trees; `road` = dirt strip |
+| `Street(tint)` | stages.ts | cobbles with town houses behind |
+| `City(lit)` | stages.ts | modern blocks, day or night windows |
+| `Skyscraper(night)` | stages.ts | office tower on four middle legs with a little church; `hot(on)` legs glow, `weld(f, n)` sparks |
+| `Table(mid, w, colour)` | stages.ts | square table, legs in the middle or corners; `tip(a)` topples it |
+| `Tent(a, b, r)` | stages.ts | striped show tent |
+| `OldCar(colour)` | stages.ts | open 1904 car, nose to -x, `drive(f)` |
+| `Stage(back)` | stages.ts | wooden stage, `open(0..1)` red curtain, floor y 0.5, people at z -0.6 |
+| `bigTree(colour)`, `desk(w, colour)` | stages.ts | tree near the camera; desk to stand behind |
+| `Stadium`, television room | examples/race/shots.ts | cinder track with crowd; old TV |
+| `Court`, dug hole, night shop street | examples/giant/shots.ts | courtroom with high bench; open pit; coloured windows |
+| `Tunnel` (sewer), `Barn` | examples/rats/shots.ts | brick sewer with water; barn wall with double doors |
+| `Hall`, mayor's office | examples/captain/shots.ts | town hall front with steps; green office |
 
 **Big props:** `makeRig` (drilling rig), `makeBarge(i)` (6 colours, 3 cargoes), `makeTug`, `trees(parent, spots)` in kit.ts; `rowerHull`, `cart` (mine cart), `meltable(n)` (cube that dissolves), `drawFish` in places.ts; `Plane` in flight.ts (5.6 m long, nose to +x, wheels on y 0; `spin(f, on)` propeller, `heat()` red-hot exhaust, `.door`).
 **Cards** (flight.ts): `sheep(pen, chew, up)`, `cloud(pen, colour)`, `calendar(pen, n)` (14 boxes, n crossed off).
+**Cards** (stages.ts): `rat(pen, {tail, run, stand, bag, col, baby})` faces left, `dog(pen, run)`, `coin`, `arrow`, `redX`, `stormMap(pen, x, y, spin)`, `bubble(pen, side, draw)`, `gust` (wind), `curve(points)` smooths a line.
+**Shortest way to write a shot:** `class S1 extends Act` (stages.ts): `this.w(OUTFIT)` person, `this.c(w, h, size)` card, `this.g(place)`; in `play(f, cam)`: `this.light("day|golden|warm|night|storm|red|cool")`, `this.v(place)`, `this.a(f, cam, person, x, z, {...})`, `this.lie(...)`, arm poses in `ARMS`. Everything not placed in a frame is hidden, so hard cuts inside a shot are free.
 **Water:** `waterMat("day" or "golden" or "mud")` with `ring()` ripples and `hull()` foam round boats.
 **Textures** (`look/paint.ts`) nobody has used in a film yet, handy for towns: `facadeHD`, `brick`, `roofHD(colour)`, `cobbleHD`, `stoneHD`, `planksHD`, `beamHD`.
 **Effects:** `pop` (comic burst), `SPLASH`, `contact` (shadow under feet), `glowTex`, `kick(f, at)` (impact shake), `blinkAt(f, i)`; toon.ts `fxPuff`, `fxStars`, `fxNote`, `fxBurst`, `fxSplash`.
@@ -145,6 +188,19 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 | Prop turns into something else in the hand | pilot `S14` | medium | varies |
 | Days crossed off a calendar | pilot `S15`, `S16` | medium | varies |
 | Parade, then a newspaper rises | pilot `S17` | wide, then 4.9 m | varies |
+| Building lands on top of something | tower `S2` | 40 m, fov 48, shake | 0 |
+| Push test: fine, then it tips | tower `S7` | medium, two halves | varies |
+| Storm nears and turns away on a map | tower `S13` | flat map | 0 |
+| Chase across and back | race `S6` | wide | 0 |
+| Hitting an old television | race `S13` | medium, shake | varies |
+| Four seasons in two seconds | giant `S4` | tree colour changes | varies |
+| Queue pays into a bucket | giant `S6` | wide | 0 |
+| Two things fall apart at once | giant `S11` | medium | varies |
+| Heap grows on a table until faces vanish | rats `S8` | medium | varies |
+| One becomes many, a coin each | rats `S12` | flat wall | 0 |
+| Line-up drawn out to a point of power | captain `S4` | three cuts | varies |
+| Only one thing glows | captain `S9` | 3 people | varies |
+| Walk behind a booth, vanish | captain `S12` | medium | varies |
 
 `src/people.ts` has `Who` (a character with its shadow in one line), `hold`, `talk` and `sway`: import them from there. `examples/eiffel/shots.ts` also has `Who` (a character with its shadow in one line), `hold`, `holdPaper` and `talk`.
 
@@ -155,6 +211,7 @@ opening, calm, chase, stop (nearly silent, for a deadpan beat), mystery, tension
 ## Sounds (`audio/studio.py`, more in `audio/sfx_gen.py`)
 
 studio: `knock(freq)`, `pop()`, `bell(s)`, `rumble(s)`, `horn(s)`, `gurgle(s)`, `slide(s)`, `lpn(s, lo, hi)` (rushing noise).
+fxkit (`from fxkit import *`, includes studio): `ding`, `rustle`, `thud`, `crowd`, `laugh`, `engine`, `motor`, `coins`, `steps`, `march`, `squeak`, `squeaks`, `bark`, `sizzle`, `wind`, `day` (birds and breeze), `swish`, `scratch`. Shot lines are short with these: copy the style of `examples/race/soundtrack.py`.
 `S.`: whoosh, splash_big, water_bed, bubbles, creak, chain_groan, clink, wood_crack, timber_tear, hammer_hit, stroll_step, column_stomp, bird_chirps, crickets, breeze, applause, hurrah, oof, whoa, babble, flag_flutter. Exact calls that worked: `examples/lake/soundtrack.py`.
 
 ## Finished films
@@ -165,3 +222,8 @@ studio: `knock(freq)`, `pop()`, `bell(s)`, `rumble(s)`, `horn(s)`, `gurgle(s)`, 
 | `examples/eiffel` | The Man Who Sold the Eiffel Tower (Paris, 1925), 65 s | script, fact check, shot plan, `plan.json`, all 20 shots in one file, score |
 | `examples/diver` | The Diver Under the Church (Winchester, 1906), 63 s | script, fact check, shot plan, `plan.json`, all 18 shots in one file, score |
 | `examples/pilot` | The Pilot Who Went the Wrong Way (New York to Ireland, 1938), 64 s | script, fact check, shot plan, `plan.json`, all 17 shots in one file, score (`engine`, `baa`, `fly` sounds) |
+| `examples/tower` | The Skyscraper with a Secret (New York, 1978), 59 s | script, fact check, shot plan, `plan.json`, 16 shots, score |
+| `examples/race` | The Worst Race Ever Run (St. Louis, 1904), 59 s | same, 16 shots |
+| `examples/giant` | The Giant Who Went to Court (Cardiff Giant, 1869), 60 s | same, 15 shots |
+| `examples/rats` | The City That Paid for Rat Tails (Hanoi, 1902), 62 s | same, 16 shots |
+| `examples/captain` | The Fake Captain (Köpenick, 1906), 58 s | same, 15 shots |

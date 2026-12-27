@@ -1,0 +1,1412 @@
+[
+{
+"line": 1,
+"word": "This",
+"start": 0.03,
+"end": 0.195
+},
+{
+"line": 1,
+"word": "city",
+"start": 0.195,
+"end": 0.52
+},
+{
+"line": 1,
+"word": "paid",
+"start": 0.52,
+"end": 0.858
+},
+{
+"line": 1,
+"word": "people",
+"start": 0.858,
+"end": 1.233
+},
+{
+"line": 1,
+"word": "to",
+"start": 1.233,
+"end": 1.333
+},
+{
+"line": 1,
+"word": "get",
+"start": 1.333,
+"end": 1.508
+},
+{
+"line": 1,
+"word": "rid",
+"start": 1.508,
+"end": 1.645
+},
+{
+"line": 1,
+"word": "of",
+"start": 1.645,
+"end": 1.77
+},
+{
+"line": 1,
+"word": "rats,",
+"start": 1.77,
+"end": 2.183
+},
+{
+"line": 1,
+"word": "and",
+"start": 2.258,
+"end": 2.42
+},
+{
+"line": 1,
+"word": "ended",
+"start": 2.42,
+"end": 2.72
+},
+{
+"line": 1,
+"word": "up",
+"start": 2.72,
+"end": 2.895
+},
+{
+"line": 1,
+"word": "with",
+"start": 2.895,
+"end": 3.07
+},
+{
+"line": 1,
+"word": "rat",
+"start": 3.07,
+"end": 3.358
+},
+{
+"line": 1,
+"word": "farms.",
+"start": 3.358,
+"end": 3.929
+},
+{
+"line": 2,
+"word": "You",
+"start": 4.069,
+"end": 4.162
+},
+{
+"line": 2,
+"word": "see,",
+"start": 4.162,
+"end": 4.425
+},
+{
+"line": 2,
+"word": "the",
+"start": 4.5,
+"end": 4.6
+},
+{
+"line": 2,
+"word": "government",
+"start": 4.6,
+"end": 5.037
+},
+{
+"line": 2,
+"word": "just",
+"start": 5.037,
+"end": 5.3
+},
+{
+"line": 2,
+"word": "built",
+"start": 5.3,
+"end": 5.537
+},
+{
+"line": 2,
+"word": "a",
+"start": 5.537,
+"end": 5.637
+},
+{
+"line": 2,
+"word": "fancy",
+"start": 5.637,
+"end": 6.112
+},
+{
+"line": 2,
+"word": "new",
+"start": 6.112,
+"end": 6.412
+},
+{
+"line": 2,
+"word": "sewer,",
+"start": 6.412,
+"end": 6.825
+},
+{
+"line": 2,
+"word": "to",
+"start": 6.9,
+"end": 7.0
+},
+{
+"line": 2,
+"word": "make",
+"start": 7.0,
+"end": 7.225
+},
+{
+"line": 2,
+"word": "this",
+"start": 7.225,
+"end": 7.425
+},
+{
+"line": 2,
+"word": "the",
+"start": 7.425,
+"end": 7.562
+},
+{
+"line": 2,
+"word": "cleanest",
+"start": 7.562,
+"end": 8.062
+},
+{
+"line": 2,
+"word": "city",
+"start": 8.062,
+"end": 8.375
+},
+{
+"line": 2,
+"word": "around.",
+"start": 8.375,
+"end": 8.881
+},
+{
+"line": 3,
+"word": "But",
+"start": 9.021,
+"end": 9.085
+},
+{
+"line": 3,
+"word": "to",
+"start": 9.085,
+"end": 9.21
+},
+{
+"line": 3,
+"word": "a",
+"start": 9.21,
+"end": 9.322
+},
+{
+"line": 3,
+"word": "rat,",
+"start": 9.322,
+"end": 9.635
+},
+{
+"line": 3,
+"word": "it's",
+"start": 9.685,
+"end": 9.847
+},
+{
+"line": 3,
+"word": "a",
+"start": 9.847,
+"end": 9.922
+},
+{
+"line": 3,
+"word": "palace.",
+"start": 9.922,
+"end": 10.535
+},
+{
+"line": 3,
+"word": "It's",
+"start": 10.61,
+"end": 10.872
+},
+{
+"line": 3,
+"word": "dark,",
+"start": 10.872,
+"end": 11.235
+},
+{
+"line": 3,
+"word": "it's",
+"start": 11.285,
+"end": 11.497
+},
+{
+"line": 3,
+"word": "cool,",
+"start": 11.497,
+"end": 11.86
+},
+{
+"line": 3,
+"word": "and",
+"start": 11.91,
+"end": 12.035
+},
+{
+"line": 3,
+"word": "nothing",
+"start": 12.035,
+"end": 12.41
+},
+{
+"line": 3,
+"word": "down",
+"start": 12.41,
+"end": 12.647
+},
+{
+"line": 3,
+"word": "there",
+"start": 12.647,
+"end": 12.76
+},
+{
+"line": 3,
+"word": "wants",
+"start": 12.76,
+"end": 13.01
+},
+{
+"line": 3,
+"word": "to",
+"start": 13.01,
+"end": 13.135
+},
+{
+"line": 3,
+"word": "eat",
+"start": 13.135,
+"end": 13.322
+},
+{
+"line": 3,
+"word": "him.",
+"start": 13.322,
+"end": 13.615
+},
+{
+"line": 4,
+"word": "So",
+"start": 13.755,
+"end": 13.834
+},
+{
+"line": 4,
+"word": "one",
+"start": 13.834,
+"end": 14.034
+},
+{
+"line": 4,
+"word": "rat",
+"start": 14.034,
+"end": 14.272
+},
+{
+"line": 4,
+"word": "becomes",
+"start": 14.272,
+"end": 14.547
+},
+{
+"line": 4,
+"word": "a",
+"start": 14.547,
+"end": 14.647
+},
+{
+"line": 4,
+"word": "thousand.",
+"start": 14.647,
+"end": 15.216
+},
+{
+"line": 5,
+"word": "So",
+"start": 15.356,
+"end": 15.463
+},
+{
+"line": 5,
+"word": "they",
+"start": 15.463,
+"end": 15.613
+},
+{
+"line": 5,
+"word": "send",
+"start": 15.613,
+"end": 15.913
+},
+{
+"line": 5,
+"word": "in",
+"start": 15.913,
+"end": 16.076
+},
+{
+"line": 5,
+"word": "hunters,",
+"start": 16.076,
+"end": 16.576
+},
+{
+"line": 5,
+"word": "and",
+"start": 16.626,
+"end": 16.751
+},
+{
+"line": 5,
+"word": "in",
+"start": 16.751,
+"end": 16.838
+},
+{
+"line": 5,
+"word": "a",
+"start": 16.838,
+"end": 16.951
+},
+{
+"line": 5,
+"word": "single",
+"start": 16.951,
+"end": 17.351
+},
+{
+"line": 5,
+"word": "day,",
+"start": 17.351,
+"end": 17.676
+},
+{
+"line": 5,
+"word": "they",
+"start": 17.726,
+"end": 17.888
+},
+{
+"line": 5,
+"word": "kill",
+"start": 17.888,
+"end": 18.213
+},
+{
+"line": 5,
+"word": "twenty",
+"start": 18.213,
+"end": 18.588
+},
+{
+"line": 5,
+"word": "thousand",
+"start": 18.588,
+"end": 19.026
+},
+{
+"line": 5,
+"word": "rats.",
+"start": 19.026,
+"end": 19.576
+},
+{
+"line": 5,
+"word": "But",
+"start": 19.651,
+"end": 19.788
+},
+{
+"line": 5,
+"word": "the",
+"start": 19.788,
+"end": 19.913
+},
+{
+"line": 5,
+"word": "rats",
+"start": 19.913,
+"end": 20.276
+},
+{
+"line": 5,
+"word": "keep",
+"start": 20.276,
+"end": 20.526
+},
+{
+"line": 5,
+"word": "coming.",
+"start": 20.526,
+"end": 20.978
+},
+{
+"line": 6,
+"word": "So",
+"start": 21.118,
+"end": 21.185
+},
+{
+"line": 6,
+"word": "the",
+"start": 21.185,
+"end": 21.272
+},
+{
+"line": 6,
+"word": "government",
+"start": 21.272,
+"end": 21.672
+},
+{
+"line": 6,
+"word": "says,",
+"start": 21.672,
+"end": 21.947
+},
+{
+"line": 6,
+"word": "\"Fine.",
+"start": 22.072,
+"end": 22.447
+},
+{
+"line": 6,
+"word": "A",
+"start": 22.522,
+"end": 22.622
+},
+{
+"line": 6,
+"word": "penny",
+"start": 22.622,
+"end": 22.922
+},
+{
+"line": 6,
+"word": "for",
+"start": 22.922,
+"end": 23.072
+},
+{
+"line": 6,
+"word": "every",
+"start": 23.072,
+"end": 23.397
+},
+{
+"line": 6,
+"word": "rat.\"",
+"start": 23.397,
+"end": 23.794
+},
+{
+"line": 7,
+"word": "\"But",
+"start": 23.934,
+"end": 24.041
+},
+{
+"line": 7,
+"word": "sir,",
+"start": 24.041,
+"end": 24.304
+},
+{
+"line": 7,
+"word": "where",
+"start": 24.354,
+"end": 24.491
+},
+{
+"line": 7,
+"word": "do",
+"start": 24.491,
+"end": 24.591
+},
+{
+"line": 7,
+"word": "we",
+"start": 24.591,
+"end": 24.704
+},
+{
+"line": 7,
+"word": "put",
+"start": 24.704,
+"end": 24.879
+},
+{
+"line": 7,
+"word": "all",
+"start": 24.879,
+"end": 25.041
+},
+{
+"line": 7,
+"word": "the",
+"start": 25.041,
+"end": 25.129
+},
+{
+"line": 7,
+"word": "bodies?\"",
+"start": 25.129,
+"end": 25.679
+},
+{
+"line": 7,
+"word": "\"Just",
+"start": 25.854,
+"end": 26.079
+},
+{
+"line": 7,
+"word": "bring",
+"start": 26.079,
+"end": 26.241
+},
+{
+"line": 7,
+"word": "me",
+"start": 26.241,
+"end": 26.366
+},
+{
+"line": 7,
+"word": "the",
+"start": 26.366,
+"end": 26.454
+},
+{
+"line": 7,
+"word": "tail.\"",
+"start": 26.454,
+"end": 26.905
+},
+{
+"line": 8,
+"word": "And",
+"start": 27.045,
+"end": 27.117
+},
+{
+"line": 8,
+"word": "it",
+"start": 27.117,
+"end": 27.205
+},
+{
+"line": 8,
+"word": "works.",
+"start": 27.205,
+"end": 27.53
+},
+{
+"line": 8,
+"word": "Tails",
+"start": 27.58,
+"end": 27.942
+},
+{
+"line": 8,
+"word": "pour",
+"start": 27.942,
+"end": 28.192
+},
+{
+"line": 8,
+"word": "in,",
+"start": 28.192,
+"end": 28.355
+},
+{
+"line": 8,
+"word": "and",
+"start": 28.392,
+"end": 28.492
+},
+{
+"line": 8,
+"word": "the",
+"start": 28.492,
+"end": 28.58
+},
+{
+"line": 8,
+"word": "officials",
+"start": 28.58,
+"end": 29.055
+},
+{
+"line": 8,
+"word": "are",
+"start": 29.055,
+"end": 29.192
+},
+{
+"line": 8,
+"word": "thrilled.",
+"start": 29.192,
+"end": 29.668
+},
+{
+"line": 9,
+"word": "Until",
+"start": 29.808,
+"end": 30.072
+},
+{
+"line": 9,
+"word": "one",
+"start": 30.072,
+"end": 30.209
+},
+{
+"line": 9,
+"word": "of",
+"start": 30.209,
+"end": 30.284
+},
+{
+"line": 9,
+"word": "them",
+"start": 30.284,
+"end": 30.509
+},
+{
+"line": 9,
+"word": "sees",
+"start": 30.509,
+"end": 30.797
+},
+{
+"line": 9,
+"word": "a",
+"start": 30.797,
+"end": 30.909
+},
+{
+"line": 9,
+"word": "rat",
+"start": 30.909,
+"end": 31.222
+},
+{
+"line": 9,
+"word": "run",
+"start": 31.222,
+"end": 31.534
+},
+{
+"line": 9,
+"word": "past",
+"start": 31.534,
+"end": 31.859
+},
+{
+"line": 9,
+"word": "his",
+"start": 31.859,
+"end": 32.034
+},
+{
+"line": 9,
+"word": "foot.",
+"start": 32.034,
+"end": 32.472
+},
+{
+"line": 9,
+"word": "It's",
+"start": 32.547,
+"end": 32.809
+},
+{
+"line": 9,
+"word": "fat,",
+"start": 32.809,
+"end": 33.147
+},
+{
+"line": 9,
+"word": "it's",
+"start": 33.197,
+"end": 33.372
+},
+{
+"line": 9,
+"word": "healthy,",
+"start": 33.372,
+"end": 33.772
+},
+{
+"line": 9,
+"word": "and",
+"start": 33.822,
+"end": 33.934
+},
+{
+"line": 9,
+"word": "it's",
+"start": 33.934,
+"end": 34.072
+},
+{
+"line": 9,
+"word": "got",
+"start": 34.072,
+"end": 34.297
+},
+{
+"line": 9,
+"word": "no",
+"start": 34.297,
+"end": 34.509
+},
+{
+"line": 9,
+"word": "tail.",
+"start": 34.509,
+"end": 35.016
+},
+{
+"line": 10,
+"word": "So",
+"start": 35.156,
+"end": 35.318
+},
+{
+"line": 10,
+"word": "why",
+"start": 35.318,
+"end": 35.493
+},
+{
+"line": 10,
+"word": "would",
+"start": 35.493,
+"end": 35.618
+},
+{
+"line": 10,
+"word": "you",
+"start": 35.618,
+"end": 35.718
+},
+{
+"line": 10,
+"word": "let",
+"start": 35.718,
+"end": 35.855
+},
+{
+"line": 10,
+"word": "a",
+"start": 35.855,
+"end": 35.918
+},
+{
+"line": 10,
+"word": "rat",
+"start": 35.918,
+"end": 36.193
+},
+{
+"line": 10,
+"word": "go?",
+"start": 36.193,
+"end": 36.518
+},
+{
+"line": 10,
+"word": "Well,",
+"start": 36.643,
+"end": 36.918
+},
+{
+"line": 10,
+"word": "think",
+"start": 36.968,
+"end": 37.155
+},
+{
+"line": 10,
+"word": "of",
+"start": 37.155,
+"end": 37.23
+},
+{
+"line": 10,
+"word": "an",
+"start": 37.23,
+"end": 37.355
+},
+{
+"line": 10,
+"word": "apple",
+"start": 37.355,
+"end": 37.705
+},
+{
+"line": 10,
+"word": "tree.",
+"start": 37.705,
+"end": 38.136
+},
+{
+"line": 11,
+"word": "Chop",
+"start": 38.276,
+"end": 38.477
+},
+{
+"line": 11,
+"word": "it",
+"start": 38.477,
+"end": 38.589
+},
+{
+"line": 11,
+"word": "down",
+"start": 38.589,
+"end": 38.902
+},
+{
+"line": 11,
+"word": "and",
+"start": 38.902,
+"end": 39.027
+},
+{
+"line": 11,
+"word": "sell",
+"start": 39.027,
+"end": 39.289
+},
+{
+"line": 11,
+"word": "the",
+"start": 39.289,
+"end": 39.427
+},
+{
+"line": 11,
+"word": "wood,",
+"start": 39.427,
+"end": 39.714
+},
+{
+"line": 11,
+"word": "and",
+"start": 39.764,
+"end": 39.889
+},
+{
+"line": 11,
+"word": "you",
+"start": 39.889,
+"end": 40.014
+},
+{
+"line": 11,
+"word": "get",
+"start": 40.014,
+"end": 40.227
+},
+{
+"line": 11,
+"word": "paid",
+"start": 40.227,
+"end": 40.589
+},
+{
+"line": 11,
+"word": "once.",
+"start": 40.589,
+"end": 41.039
+},
+{
+"line": 11,
+"word": "Keep",
+"start": 41.152,
+"end": 41.439
+},
+{
+"line": 11,
+"word": "it,",
+"start": 41.439,
+"end": 41.564
+},
+{
+"line": 11,
+"word": "and",
+"start": 41.614,
+"end": 41.739
+},
+{
+"line": 11,
+"word": "you",
+"start": 41.739,
+"end": 41.864
+},
+{
+"line": 11,
+"word": "get",
+"start": 41.864,
+"end": 42.077
+},
+{
+"line": 11,
+"word": "paid",
+"start": 42.077,
+"end": 42.452
+},
+{
+"line": 11,
+"word": "every",
+"start": 42.452,
+"end": 42.789
+},
+{
+"line": 11,
+"word": "year.",
+"start": 42.789,
+"end": 43.191
+},
+{
+"line": 12,
+"word": "A",
+"start": 43.331,
+"end": 43.381
+},
+{
+"line": 12,
+"word": "dead",
+"start": 43.381,
+"end": 43.669
+},
+{
+"line": 12,
+"word": "rat",
+"start": 43.669,
+"end": 43.969
+},
+{
+"line": 12,
+"word": "is",
+"start": 43.969,
+"end": 44.131
+},
+{
+"line": 12,
+"word": "one",
+"start": 44.131,
+"end": 44.406
+},
+{
+"line": 12,
+"word": "penny.",
+"start": 44.406,
+"end": 44.894
+},
+{
+"line": 12,
+"word": "But",
+"start": 44.994,
+"end": 45.144
+},
+{
+"line": 12,
+"word": "a",
+"start": 45.144,
+"end": 45.256
+},
+{
+"line": 12,
+"word": "live",
+"start": 45.256,
+"end": 45.619
+},
+{
+"line": 12,
+"word": "rat",
+"start": 45.619,
+"end": 45.869
+},
+{
+"line": 12,
+"word": "has",
+"start": 45.869,
+"end": 46.081
+},
+{
+"line": 12,
+"word": "babies,",
+"start": 46.081,
+"end": 46.544
+},
+{
+"line": 12,
+"word": "and",
+"start": 46.594,
+"end": 46.756
+},
+{
+"line": 12,
+"word": "every",
+"start": 46.756,
+"end": 47.069
+},
+{
+"line": 12,
+"word": "baby",
+"start": 47.069,
+"end": 47.444
+},
+{
+"line": 12,
+"word": "comes",
+"start": 47.444,
+"end": 47.731
+},
+{
+"line": 12,
+"word": "with",
+"start": 47.731,
+"end": 47.856
+},
+{
+"line": 12,
+"word": "a",
+"start": 47.856,
+"end": 47.919
+},
+{
+"line": 12,
+"word": "tail.",
+"start": 47.919,
+"end": 48.398
+},
+{
+"line": 13,
+"word": "So",
+"start": 48.538,
+"end": 48.642
+},
+{
+"line": 13,
+"word": "hunters",
+"start": 48.642,
+"end": 49.042
+},
+{
+"line": 13,
+"word": "just",
+"start": 49.042,
+"end": 49.217
+},
+{
+"line": 13,
+"word": "snip",
+"start": 49.217,
+"end": 49.479
+},
+{
+"line": 13,
+"word": "the",
+"start": 49.479,
+"end": 49.567
+},
+{
+"line": 13,
+"word": "tail",
+"start": 49.567,
+"end": 49.942
+},
+{
+"line": 13,
+"word": "and",
+"start": 49.942,
+"end": 50.067
+},
+{
+"line": 13,
+"word": "let",
+"start": 50.067,
+"end": 50.204
+},
+{
+"line": 13,
+"word": "him",
+"start": 50.204,
+"end": 50.342
+},
+{
+"line": 13,
+"word": "go.",
+"start": 50.342,
+"end": 50.693
+},
+{
+"line": 14,
+"word": "And",
+"start": 50.833,
+"end": 50.903
+},
+{
+"line": 14,
+"word": "at",
+"start": 50.903,
+"end": 50.978
+},
+{
+"line": 14,
+"word": "the",
+"start": 50.978,
+"end": 51.128
+},
+{
+"line": 14,
+"word": "edge",
+"start": 51.128,
+"end": 51.378
+},
+{
+"line": 14,
+"word": "of",
+"start": 51.378,
+"end": 51.453
+},
+{
+"line": 14,
+"word": "the",
+"start": 51.453,
+"end": 51.578
+},
+{
+"line": 14,
+"word": "city,",
+"start": 51.578,
+"end": 51.916
+},
+{
+"line": 14,
+"word": "inspectors",
+"start": 51.966,
+"end": 52.653
+},
+{
+"line": 14,
+"word": "open",
+"start": 52.653,
+"end": 52.966
+},
+{
+"line": 14,
+"word": "a",
+"start": 52.966,
+"end": 53.078
+},
+{
+"line": 14,
+"word": "door,",
+"start": 53.078,
+"end": 53.391
+},
+{
+"line": 14,
+"word": "and",
+"start": 53.428,
+"end": 53.553
+},
+{
+"line": 14,
+"word": "find",
+"start": 53.553,
+"end": 53.828
+},
+{
+"line": 14,
+"word": "a",
+"start": 53.828,
+"end": 53.903
+},
+{
+"line": 14,
+"word": "farm.",
+"start": 53.903,
+"end": 54.441
+},
+{
+"line": 14,
+"word": "A",
+"start": 54.553,
+"end": 54.678
+},
+{
+"line": 14,
+"word": "rat",
+"start": 54.678,
+"end": 54.978
+},
+{
+"line": 14,
+"word": "farm.",
+"start": 54.978,
+"end": 55.45
+},
+{
+"line": 15,
+"word": "So",
+"start": 55.59,
+"end": 55.656
+},
+{
+"line": 15,
+"word": "the",
+"start": 55.656,
+"end": 55.744
+},
+{
+"line": 15,
+"word": "government",
+"start": 55.744,
+"end": 56.194
+},
+{
+"line": 15,
+"word": "cancels",
+"start": 56.194,
+"end": 56.682
+},
+{
+"line": 15,
+"word": "the",
+"start": 56.682,
+"end": 56.769
+},
+{
+"line": 15,
+"word": "reward.",
+"start": 56.769,
+"end": 57.311
+},
+{
+"line": 16,
+"word": "And",
+"start": 57.451,
+"end": 57.533
+},
+{
+"line": 16,
+"word": "now",
+"start": 57.533,
+"end": 57.808
+},
+{
+"line": 16,
+"word": "the",
+"start": 57.808,
+"end": 57.945
+},
+{
+"line": 16,
+"word": "city",
+"start": 57.945,
+"end": 58.233
+},
+{
+"line": 16,
+"word": "has",
+"start": 58.233,
+"end": 58.445
+},
+{
+"line": 16,
+"word": "all",
+"start": 58.445,
+"end": 58.695
+},
+{
+"line": 16,
+"word": "the",
+"start": 58.695,
+"end": 58.82
+},
+{
+"line": 16,
+"word": "same",
+"start": 58.82,
+"end": 59.133
+},
+{
+"line": 16,
+"word": "rats,",
+"start": 59.133,
+"end": 59.583
+},
+{
+"line": 16,
+"word": "and",
+"start": 59.658,
+"end": 59.783
+},
+{
+"line": 16,
+"word": "nobody",
+"start": 59.783,
+"end": 60.133
+},
+{
+"line": 16,
+"word": "getting",
+"start": 60.133,
+"end": 60.445
+},
+{
+"line": 16,
+"word": "paid",
+"start": 60.445,
+"end": 60.77
+},
+{
+"line": 16,
+"word": "to",
+"start": 60.77,
+"end": 60.858
+},
+{
+"line": 16,
+"word": "catch",
+"start": 60.858,
+"end": 61.158
+},
+{
+"line": 16,
+"word": "them.",
+"start": 61.158,
+"end": 61.419
+}
+]

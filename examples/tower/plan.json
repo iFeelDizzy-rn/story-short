@@ -1,0 +1,100 @@
+{
+ "slug": "the_skyscraper_with_a_secret",
+ "quiet": [
+  "14"
+ ],
+ "cuts": [
+  "4:so",
+  "7:But",
+  "10:cover",
+  "11:hurricane",
+  "16:they",
+  "16:dangerous"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "calm"
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "calm"
+  },
+  {
+   "id": "4",
+   "at": "4",
+   "mood": "mystery"
+  },
+  {
+   "id": "5",
+   "at": "5",
+   "mood": "tension"
+  },
+  {
+   "id": "6",
+   "at": "6",
+   "fade": 8,
+   "mood": "waltz"
+  },
+  {
+   "id": "7",
+   "at": "7",
+   "mood": "waltz"
+  },
+  {
+   "id": "8",
+   "at": "8",
+   "fade": 8,
+   "mood": "tension"
+  },
+  {
+   "id": "9",
+   "at": "9",
+   "mood": "tension"
+  },
+  {
+   "id": "10",
+   "at": "10",
+   "mood": "chase"
+  },
+  {
+   "id": "11",
+   "at": "11",
+   "mood": "tension"
+  },
+  {
+   "id": "12",
+   "at": "12",
+   "mood": "sneaky"
+  },
+  {
+   "id": "13",
+   "at": "13",
+   "mood": "relief"
+  },
+  {
+   "id": "14",
+   "at": "14",
+   "mood": "stop"
+  },
+  {
+   "id": "15",
+   "at": "15",
+   "mood": "lazy"
+  },
+  {
+   "id": "16",
+   "at": "16",
+   "fade": 8,
+   "mood": "calm"
+  }
+ ]
+}
