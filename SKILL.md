@@ -111,3 +111,9 @@ Post chain, light, ink and lens live in `src/Film.tsx` and `src/look/`: leave th
 - Flying coins, sparks and papers start at the hand and pass between the faces, never across them.
 - A prop held as its own card needs the hand drawn over it: put the card just behind the person, or it floats.
 - Several films at once: share one `cast.ts` and `stages.ts`, render at most two films side by side, and check each one separately.
+- New films: write every shot with `scene()` from `src/scene.ts` (see LIBRARY.md); it needs about a third of the text of a class per shot. Read `examples/shed/shots.ts` once as the pattern.
+- The back wall of a `Room` is at z -2.6: a person or card near that depth flickers in and out. Keep them at z -2.2 or nearer. Stills do not show it, the motion sheet does.
+- A slow push-in on a long shot crops people at the sides by the end: check stills at the END of a shot (`b-10`), not only at the start. `s.cam` limits the total push by itself.
+- Every shot needs somebody or something in the picture on its first frame: an empty room for a second looks like a fault.
+- `golden` light turns the sea green and `night` or `storm` makes daytime skies black: use `day` for sea, `s.backdrop(colour)` for the rest.
+- A batch of films: draw stills and render in two chains side by side, and look at one motion sheet per film.

@@ -20,6 +20,16 @@ A Claude Code skill that turns a short script into a vertical cartoon story vide
 | `examples/giant/` | "The Giant Who Went to Court" |
 | `examples/rats/` | "The City That Paid for Rat Tails" |
 | `examples/captain/` | "The Fake Captain" |
+| `examples/baboon/` | "The Baboon Who Ran the Railway" |
+| `examples/hotel/` | "The Hotel That Went Up" |
+| `examples/jet/` | "The Jet That Ran Out of Gas" |
+| `examples/fool/` | "The Luckiest Fool in America" |
+| `examples/chair/` | "The Man in the Flying Lawn Chair" |
+| `examples/lottery/` | "The Man Who Bought the Lottery" |
+| `examples/shed/` | "The Restaurant That Wasn't There" |
+| `examples/ship/` | "The Ship That Became an Island" |
+| `examples/spy/` | "The Spy Who Made Everyone Up" |
+| `examples/emu/` | "The War Against Birds" |
 | `scripts/` | start a new film; save new characters and places to the library |
 
 ## Install

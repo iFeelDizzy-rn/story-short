@@ -1,0 +1,83 @@
+{
+ "slug": "the_ship_that_became_an_island",
+ "quiet": [
+  "8",
+  "11"
+ ],
+ "cuts": [
+  "3:but",
+  "4",
+  "8:cover",
+  "9",
+  "13",
+  "23"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "tension"
+  },
+  {
+   "id": "3",
+   "at": "5",
+   "mood": "sneaky"
+  },
+  {
+   "id": "4",
+   "at": "8",
+   "mood": "waltz"
+  },
+  {
+   "id": "5",
+   "at": "10",
+   "mood": "mystery"
+  },
+  {
+   "id": "6",
+   "at": "12",
+   "mood": "waltz"
+  },
+  {
+   "id": "7",
+   "at": "15",
+   "mood": "waltz"
+  },
+  {
+   "id": "8",
+   "at": "16",
+   "mood": "silence"
+  },
+  {
+   "id": "9",
+   "at": "17",
+   "mood": "lazy"
+  },
+  {
+   "id": "10",
+   "at": "18",
+   "mood": "tension"
+  },
+  {
+   "id": "11",
+   "at": "20",
+   "mood": "stop"
+  },
+  {
+   "id": "12",
+   "at": "22",
+   "mood": "climb"
+  },
+  {
+   "id": "13",
+   "at": "24",
+   "mood": "relief"
+  }
+ ]
+}

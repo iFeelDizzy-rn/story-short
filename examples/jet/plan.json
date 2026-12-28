@@ -1,0 +1,85 @@
+{
+ "slug": "the_jet_that_ran_out_of_gas",
+ "quiet": [
+  "6"
+ ],
+ "cuts": [
+  "4:they",
+  "6:and",
+  "12",
+  "18:Everyone"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "sneaky"
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "calm"
+  },
+  {
+   "id": "4",
+   "at": "5",
+   "mood": "tension"
+  },
+  {
+   "id": "5",
+   "at": "6",
+   "mood": "tension"
+  },
+  {
+   "id": "6",
+   "at": "7",
+   "mood": "silence"
+  },
+  {
+   "id": "7",
+   "at": "8",
+   "mood": "waltz"
+  },
+  {
+   "id": "8",
+   "at": "10",
+   "mood": "waltz"
+  },
+  {
+   "id": "9",
+   "at": "11",
+   "mood": "mystery"
+  },
+  {
+   "id": "10",
+   "at": "13",
+   "mood": "lazy"
+  },
+  {
+   "id": "11",
+   "at": "15",
+   "mood": "climb"
+  },
+  {
+   "id": "12",
+   "at": "16",
+   "mood": "tension"
+  },
+  {
+   "id": "13",
+   "at": "18",
+   "mood": "full"
+  },
+  {
+   "id": "14",
+   "at": "19",
+   "mood": "relief"
+  }
+ ]
+}

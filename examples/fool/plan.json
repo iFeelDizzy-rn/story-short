@@ -1,0 +1,84 @@
+{
+ "slug": "the_luckiest_fool_in_america",
+ "quiet": [],
+ "cuts": [
+  "4",
+  "8:and",
+  "10:thats#2",
+  "12:miners",
+  "17"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "waltz"
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "sneaky"
+  },
+  {
+   "id": "4",
+   "at": "5",
+   "mood": "sneaky"
+  },
+  {
+   "id": "5",
+   "at": "6",
+   "mood": "lazy"
+  },
+  {
+   "id": "6",
+   "at": "7",
+   "mood": "waltz"
+  },
+  {
+   "id": "7",
+   "at": "9",
+   "mood": "sneaky"
+  },
+  {
+   "id": "8",
+   "at": "11",
+   "mood": "mystery"
+  },
+  {
+   "id": "9",
+   "at": "13",
+   "mood": "full"
+  },
+  {
+   "id": "10",
+   "at": "14",
+   "mood": "waltz"
+  },
+  {
+   "id": "11",
+   "at": "16",
+   "mood": "waltz"
+  },
+  {
+   "id": "12",
+   "at": "18",
+   "mood": "chase"
+  },
+  {
+   "id": "13",
+   "at": "19",
+   "mood": "sneaky"
+  },
+  {
+   "id": "14",
+   "at": "20",
+   "mood": "relief"
+  }
+ ]
+}

@@ -1,0 +1,1280 @@
+[
+{
+"line": 1,
+"word": "The",
+"start": 0.03,
+"end": 0.072
+},
+{
+"line": 1,
+"word": "top-rated",
+"start": 0.072,
+"end": 0.672
+},
+{
+"line": 1,
+"word": "restaurant",
+"start": 0.672,
+"end": 1.109
+},
+{
+"line": 1,
+"word": "in",
+"start": 1.109,
+"end": 1.222
+},
+{
+"line": 1,
+"word": "London",
+"start": 1.222,
+"end": 1.722
+},
+{
+"line": 1,
+"word": "didn't",
+"start": 1.722,
+"end": 1.972
+},
+{
+"line": 1,
+"word": "have",
+"start": 1.972,
+"end": 2.159
+},
+{
+"line": 1,
+"word": "any",
+"start": 2.159,
+"end": 2.359
+},
+{
+"line": 1,
+"word": "food.",
+"start": 2.359,
+"end": 2.8
+},
+{
+"line": 2,
+"word": "You",
+"start": 2.94,
+"end": 2.976
+},
+{
+"line": 2,
+"word": "see,",
+"start": 2.976,
+"end": 3.151
+},
+{
+"line": 2,
+"word": "this",
+"start": 3.189,
+"end": 3.376
+},
+{
+"line": 2,
+"word": "guy",
+"start": 3.376,
+"end": 3.551
+},
+{
+"line": 2,
+"word": "used",
+"start": 3.551,
+"end": 3.739
+},
+{
+"line": 2,
+"word": "to",
+"start": 3.739,
+"end": 3.814
+},
+{
+"line": 2,
+"word": "get",
+"start": 3.814,
+"end": 3.989
+},
+{
+"line": 2,
+"word": "paid",
+"start": 3.989,
+"end": 4.351
+},
+{
+"line": 2,
+"word": "to",
+"start": 4.351,
+"end": 4.476
+},
+{
+"line": 2,
+"word": "write",
+"start": 4.476,
+"end": 4.726
+},
+{
+"line": 2,
+"word": "fake",
+"start": 4.726,
+"end": 4.976
+},
+{
+"line": 2,
+"word": "reviews.",
+"start": 4.976,
+"end": 5.548
+},
+{
+"line": 3,
+"word": "And",
+"start": 5.688,
+"end": 5.726
+},
+{
+"line": 3,
+"word": "he",
+"start": 5.726,
+"end": 5.814
+},
+{
+"line": 3,
+"word": "starts",
+"start": 5.814,
+"end": 6.139
+},
+{
+"line": 3,
+"word": "to",
+"start": 6.139,
+"end": 6.264
+},
+{
+"line": 3,
+"word": "wonder.",
+"start": 6.264,
+"end": 6.784
+},
+{
+"line": 4,
+"word": "If",
+"start": 6.924,
+"end": 7.013
+},
+{
+"line": 4,
+"word": "the",
+"start": 7.013,
+"end": 7.113
+},
+{
+"line": 4,
+"word": "reviews",
+"start": 7.113,
+"end": 7.563
+},
+{
+"line": 4,
+"word": "can",
+"start": 7.563,
+"end": 7.675
+},
+{
+"line": 4,
+"word": "be",
+"start": 7.675,
+"end": 7.825
+},
+{
+"line": 4,
+"word": "fake,",
+"start": 7.825,
+"end": 8.138
+},
+{
+"line": 4,
+"word": "can",
+"start": 8.213,
+"end": 8.35
+},
+{
+"line": 4,
+"word": "the",
+"start": 8.35,
+"end": 8.438
+},
+{
+"line": 4,
+"word": "whole",
+"start": 8.438,
+"end": 8.688
+},
+{
+"line": 4,
+"word": "restaurant",
+"start": 8.688,
+"end": 9.075
+},
+{
+"line": 4,
+"word": "be",
+"start": 9.075,
+"end": 9.225
+},
+{
+"line": 4,
+"word": "fake?",
+"start": 9.225,
+"end": 9.647
+},
+{
+"line": 5,
+"word": "So",
+"start": 9.787,
+"end": 9.845
+},
+{
+"line": 5,
+"word": "he",
+"start": 9.845,
+"end": 9.958
+},
+{
+"line": 5,
+"word": "buys",
+"start": 9.958,
+"end": 10.22
+},
+{
+"line": 5,
+"word": "a",
+"start": 10.22,
+"end": 10.32
+},
+{
+"line": 5,
+"word": "cheap",
+"start": 10.32,
+"end": 10.595
+},
+{
+"line": 5,
+"word": "phone,",
+"start": 10.595,
+"end": 10.983
+},
+{
+"line": 5,
+"word": "builds",
+"start": 11.058,
+"end": 11.345
+},
+{
+"line": 5,
+"word": "a",
+"start": 11.345,
+"end": 11.433
+},
+{
+"line": 5,
+"word": "website,",
+"start": 11.433,
+"end": 11.908
+},
+{
+"line": 5,
+"word": "and",
+"start": 11.945,
+"end": 12.058
+},
+{
+"line": 5,
+"word": "lists",
+"start": 12.058,
+"end": 12.295
+},
+{
+"line": 5,
+"word": "his",
+"start": 12.295,
+"end": 12.47
+},
+{
+"line": 5,
+"word": "own",
+"start": 12.47,
+"end": 12.733
+},
+{
+"line": 5,
+"word": "garden",
+"start": 12.733,
+"end": 13.145
+},
+{
+"line": 5,
+"word": "shed.",
+"start": 13.145,
+"end": 13.525
+},
+{
+"line": 6,
+"word": "He",
+"start": 13.665,
+"end": 13.718
+},
+{
+"line": 6,
+"word": "needs",
+"start": 13.718,
+"end": 14.006
+},
+{
+"line": 6,
+"word": "food",
+"start": 14.006,
+"end": 14.293
+},
+{
+"line": 6,
+"word": "photos.",
+"start": 14.293,
+"end": 14.918
+},
+{
+"line": 6,
+"word": "So",
+"start": 14.993,
+"end": 15.143
+},
+{
+"line": 6,
+"word": "he",
+"start": 15.143,
+"end": 15.268
+},
+{
+"line": 6,
+"word": "makes",
+"start": 15.268,
+"end": 15.556
+},
+{
+"line": 6,
+"word": "whipped",
+"start": 15.556,
+"end": 15.856
+},
+{
+"line": 6,
+"word": "cream",
+"start": 15.856,
+"end": 16.193
+},
+{
+"line": 6,
+"word": "out",
+"start": 16.193,
+"end": 16.381
+},
+{
+"line": 6,
+"word": "of",
+"start": 16.381,
+"end": 16.506
+},
+{
+"line": 6,
+"word": "shaving",
+"start": 16.506,
+"end": 16.931
+},
+{
+"line": 6,
+"word": "foam,",
+"start": 16.931,
+"end": 17.243
+},
+{
+"line": 6,
+"word": "uses",
+"start": 17.293,
+"end": 17.656
+},
+{
+"line": 6,
+"word": "dishwasher",
+"start": 17.656,
+"end": 18.281
+},
+{
+"line": 6,
+"word": "tablets",
+"start": 18.281,
+"end": 18.818
+},
+{
+"line": 6,
+"word": "as",
+"start": 18.818,
+"end": 18.931
+},
+{
+"line": 6,
+"word": "a",
+"start": 18.931,
+"end": 19.031
+},
+{
+"line": 6,
+"word": "garnish,",
+"start": 19.031,
+"end": 19.568
+},
+{
+"line": 6,
+"word": "and",
+"start": 19.643,
+"end": 19.756
+},
+{
+"line": 6,
+"word": "in",
+"start": 19.756,
+"end": 19.868
+},
+{
+"line": 6,
+"word": "one",
+"start": 19.868,
+"end": 20.031
+},
+{
+"line": 6,
+"word": "of",
+"start": 20.031,
+"end": 20.118
+},
+{
+"line": 6,
+"word": "them,",
+"start": 20.118,
+"end": 20.318
+},
+{
+"line": 6,
+"word": "the",
+"start": 20.368,
+"end": 20.506
+},
+{
+"line": 6,
+"word": "meat",
+"start": 20.506,
+"end": 20.793
+},
+{
+"line": 6,
+"word": "is",
+"start": 20.793,
+"end": 20.906
+},
+{
+"line": 6,
+"word": "his",
+"start": 20.906,
+"end": 21.106
+},
+{
+"line": 6,
+"word": "foot.",
+"start": 21.106,
+"end": 21.492
+},
+{
+"line": 7,
+"word": "Then",
+"start": 21.632,
+"end": 21.68
+},
+{
+"line": 7,
+"word": "his",
+"start": 21.68,
+"end": 21.843
+},
+{
+"line": 7,
+"word": "friends",
+"start": 21.843,
+"end": 22.143
+},
+{
+"line": 7,
+"word": "write",
+"start": 22.143,
+"end": 22.368
+},
+{
+"line": 7,
+"word": "reviews,",
+"start": 22.368,
+"end": 22.943
+},
+{
+"line": 7,
+"word": "and",
+"start": 22.993,
+"end": 23.105
+},
+{
+"line": 7,
+"word": "the",
+"start": 23.105,
+"end": 23.205
+},
+{
+"line": 7,
+"word": "shed",
+"start": 23.205,
+"end": 23.493
+},
+{
+"line": 7,
+"word": "starts",
+"start": 23.493,
+"end": 23.818
+},
+{
+"line": 7,
+"word": "climbing.",
+"start": 23.818,
+"end": 24.31
+},
+{
+"line": 8,
+"word": "And",
+"start": 24.45,
+"end": 24.499
+},
+{
+"line": 8,
+"word": "the",
+"start": 24.499,
+"end": 24.599
+},
+{
+"line": 8,
+"word": "phone",
+"start": 24.599,
+"end": 24.937
+},
+{
+"line": 8,
+"word": "starts",
+"start": 24.937,
+"end": 25.287
+},
+{
+"line": 8,
+"word": "ringing.",
+"start": 25.287,
+"end": 25.662
+},
+{
+"line": 8,
+"word": "\"Table",
+"start": 25.812,
+"end": 26.137
+},
+{
+"line": 8,
+"word": "for",
+"start": 26.137,
+"end": 26.299
+},
+{
+"line": 8,
+"word": "two?\"",
+"start": 26.299,
+"end": 26.637
+},
+{
+"line": 8,
+"word": "\"Sorry.",
+"start": 26.837,
+"end": 27.162
+},
+{
+"line": 8,
+"word": "We're",
+"start": 27.212,
+"end": 27.399
+},
+{
+"line": 8,
+"word": "fully",
+"start": 27.399,
+"end": 27.687
+},
+{
+"line": 8,
+"word": "booked.\"",
+"start": 27.687,
+"end": 28.118
+},
+{
+"line": 9,
+"word": "\"What",
+"start": 28.258,
+"end": 28.332
+},
+{
+"line": 9,
+"word": "about",
+"start": 28.332,
+"end": 28.582
+},
+{
+"line": 9,
+"word": "next",
+"start": 28.582,
+"end": 28.82
+},
+{
+"line": 9,
+"word": "month?\"",
+"start": 28.82,
+"end": 29.12
+},
+{
+"line": 9,
+"word": "\"Booked.\"",
+"start": 29.27,
+"end": 29.72
+},
+{
+"line": 10,
+"word": "And",
+"start": 29.86,
+"end": 29.893
+},
+{
+"line": 10,
+"word": "the",
+"start": 29.893,
+"end": 29.98
+},
+{
+"line": 10,
+"word": "more",
+"start": 29.98,
+"end": 30.168
+},
+{
+"line": 10,
+"word": "he",
+"start": 30.168,
+"end": 30.305
+},
+{
+"line": 10,
+"word": "says",
+"start": 30.305,
+"end": 30.555
+},
+{
+"line": 10,
+"word": "no,",
+"start": 30.555,
+"end": 30.805
+},
+{
+"line": 10,
+"word": "the",
+"start": 30.843,
+"end": 30.93
+},
+{
+"line": 10,
+"word": "more",
+"start": 30.93,
+"end": 31.118
+},
+{
+"line": 10,
+"word": "they",
+"start": 31.118,
+"end": 31.255
+},
+{
+"line": 10,
+"word": "call.",
+"start": 31.255,
+"end": 31.607
+},
+{
+"line": 11,
+"word": "So",
+"start": 31.747,
+"end": 31.82
+},
+{
+"line": 11,
+"word": "why",
+"start": 31.82,
+"end": 31.983
+},
+{
+"line": 11,
+"word": "would",
+"start": 31.983,
+"end": 32.095
+},
+{
+"line": 11,
+"word": "anyone",
+"start": 32.095,
+"end": 32.395
+},
+{
+"line": 11,
+"word": "beg",
+"start": 32.395,
+"end": 32.645
+},
+{
+"line": 11,
+"word": "for",
+"start": 32.645,
+"end": 32.758
+},
+{
+"line": 11,
+"word": "a",
+"start": 32.758,
+"end": 32.833
+},
+{
+"line": 11,
+"word": "shed?",
+"start": 32.833,
+"end": 33.206
+},
+{
+"line": 12,
+"word": "Well,",
+"start": 33.346,
+"end": 33.507
+},
+{
+"line": 12,
+"word": "think",
+"start": 33.557,
+"end": 33.745
+},
+{
+"line": 12,
+"word": "of",
+"start": 33.745,
+"end": 33.87
+},
+{
+"line": 12,
+"word": "two",
+"start": 33.87,
+"end": 34.082
+},
+{
+"line": 12,
+"word": "ice",
+"start": 34.082,
+"end": 34.307
+},
+{
+"line": 12,
+"word": "cream",
+"start": 34.307,
+"end": 34.582
+},
+{
+"line": 12,
+"word": "trucks.",
+"start": 34.582,
+"end": 35.007
+},
+{
+"line": 12,
+"word": "One's",
+"start": 35.082,
+"end": 35.357
+},
+{
+"line": 12,
+"word": "got",
+"start": 35.357,
+"end": 35.557
+},
+{
+"line": 12,
+"word": "nobody.",
+"start": 35.557,
+"end": 36.117
+},
+{
+"line": 13,
+"word": "The",
+"start": 36.257,
+"end": 36.311
+},
+{
+"line": 13,
+"word": "other's",
+"start": 36.311,
+"end": 36.661
+},
+{
+"line": 13,
+"word": "got",
+"start": 36.661,
+"end": 36.824
+},
+{
+"line": 13,
+"word": "a",
+"start": 36.824,
+"end": 36.886
+},
+{
+"line": 13,
+"word": "line",
+"start": 36.886,
+"end": 37.124
+},
+{
+"line": 13,
+"word": "around",
+"start": 37.124,
+"end": 37.374
+},
+{
+"line": 13,
+"word": "the",
+"start": 37.374,
+"end": 37.461
+},
+{
+"line": 13,
+"word": "block.",
+"start": 37.461,
+"end": 37.896
+},
+{
+"line": 14,
+"word": "You",
+"start": 38.036,
+"end": 38.067
+},
+{
+"line": 14,
+"word": "haven't",
+"start": 38.067,
+"end": 38.367
+},
+{
+"line": 14,
+"word": "tasted",
+"start": 38.367,
+"end": 38.78
+},
+{
+"line": 14,
+"word": "either",
+"start": 38.78,
+"end": 39.042
+},
+{
+"line": 14,
+"word": "one,",
+"start": 39.042,
+"end": 39.242
+},
+{
+"line": 14,
+"word": "but",
+"start": 39.28,
+"end": 39.417
+},
+{
+"line": 14,
+"word": "you're",
+"start": 39.417,
+"end": 39.605
+},
+{
+"line": 14,
+"word": "already",
+"start": 39.605,
+"end": 40.042
+},
+{
+"line": 14,
+"word": "in",
+"start": 40.042,
+"end": 40.13
+},
+{
+"line": 14,
+"word": "the",
+"start": 40.13,
+"end": 40.217
+},
+{
+"line": 14,
+"word": "line.",
+"start": 40.217,
+"end": 40.631
+},
+{
+"line": 15,
+"word": "He",
+"start": 40.771,
+"end": 40.823
+},
+{
+"line": 15,
+"word": "never",
+"start": 40.823,
+"end": 41.098
+},
+{
+"line": 15,
+"word": "sold",
+"start": 41.098,
+"end": 41.41
+},
+{
+"line": 15,
+"word": "food.",
+"start": 41.41,
+"end": 41.748
+},
+{
+"line": 15,
+"word": "He",
+"start": 41.823,
+"end": 41.985
+},
+{
+"line": 15,
+"word": "sold",
+"start": 41.985,
+"end": 42.235
+},
+{
+"line": 15,
+"word": "the",
+"start": 42.235,
+"end": 42.323
+},
+{
+"line": 15,
+"word": "line.",
+"start": 42.323,
+"end": 42.74
+},
+{
+"line": 16,
+"word": "Six",
+"start": 42.88,
+"end": 43.108
+},
+{
+"line": 16,
+"word": "months",
+"start": 43.108,
+"end": 43.408
+},
+{
+"line": 16,
+"word": "later,",
+"start": 43.408,
+"end": 43.708
+},
+{
+"line": 16,
+"word": "he's",
+"start": 43.758,
+"end": 43.945
+},
+{
+"line": 16,
+"word": "number",
+"start": 43.945,
+"end": 44.183
+},
+{
+"line": 16,
+"word": "one.",
+"start": 44.183,
+"end": 44.527
+},
+{
+"line": 17,
+"word": "So",
+"start": 44.667,
+"end": 44.698
+},
+{
+"line": 17,
+"word": "he",
+"start": 44.698,
+"end": 44.811
+},
+{
+"line": 17,
+"word": "opens",
+"start": 44.811,
+"end": 45.161
+},
+{
+"line": 17,
+"word": "for",
+"start": 45.161,
+"end": 45.286
+},
+{
+"line": 17,
+"word": "one",
+"start": 45.286,
+"end": 45.448
+},
+{
+"line": 17,
+"word": "night",
+"start": 45.448,
+"end": 45.636
+},
+{
+"line": 17,
+"word": "only.",
+"start": 45.636,
+"end": 46.054
+},
+{
+"line": 18,
+"word": "He",
+"start": 46.194,
+"end": 46.258
+},
+{
+"line": 18,
+"word": "blindfolds",
+"start": 46.258,
+"end": 46.971
+},
+{
+"line": 18,
+"word": "the",
+"start": 46.971,
+"end": 47.071
+},
+{
+"line": 18,
+"word": "guests,",
+"start": 47.071,
+"end": 47.546
+},
+{
+"line": 18,
+"word": "leads",
+"start": 47.621,
+"end": 47.933
+},
+{
+"line": 18,
+"word": "them",
+"start": 47.933,
+"end": 48.133
+},
+{
+"line": 18,
+"word": "through",
+"start": 48.133,
+"end": 48.346
+},
+{
+"line": 18,
+"word": "his",
+"start": 48.346,
+"end": 48.521
+},
+{
+"line": 18,
+"word": "garden,",
+"start": 48.521,
+"end": 48.921
+},
+{
+"line": 18,
+"word": "and",
+"start": 48.996,
+"end": 49.146
+},
+{
+"line": 18,
+"word": "serves",
+"start": 49.146,
+"end": 49.546
+},
+{
+"line": 18,
+"word": "them",
+"start": 49.546,
+"end": 49.758
+},
+{
+"line": 18,
+"word": "microwave",
+"start": 49.758,
+"end": 50.421
+},
+{
+"line": 18,
+"word": "dinners.",
+"start": 50.421,
+"end": 50.942
+},
+{
+"line": 19,
+"word": "And",
+"start": 51.082,
+"end": 51.151
+},
+{
+"line": 19,
+"word": "on",
+"start": 51.151,
+"end": 51.276
+},
+{
+"line": 19,
+"word": "the",
+"start": 51.276,
+"end": 51.376
+},
+{
+"line": 19,
+"word": "way",
+"start": 51.376,
+"end": 51.639
+},
+{
+"line": 19,
+"word": "out,",
+"start": 51.639,
+"end": 51.864
+},
+{
+"line": 19,
+"word": "one",
+"start": 51.914,
+"end": 52.051
+},
+{
+"line": 19,
+"word": "of",
+"start": 52.051,
+"end": 52.126
+},
+{
+"line": 19,
+"word": "the",
+"start": 52.126,
+"end": 52.214
+},
+{
+"line": 19,
+"word": "guests",
+"start": 52.214,
+"end": 52.601
+},
+{
+"line": 19,
+"word": "asks,",
+"start": 52.601,
+"end": 53.189
+},
+{
+"line": 19,
+"word": "\"Now",
+"start": 53.364,
+"end": 53.589
+},
+{
+"line": 19,
+"word": "that",
+"start": 53.589,
+"end": 53.739
+},
+{
+"line": 19,
+"word": "we've",
+"start": 53.739,
+"end": 53.914
+},
+{
+"line": 19,
+"word": "been",
+"start": 53.914,
+"end": 54.114
+},
+{
+"line": 19,
+"word": "here",
+"start": 54.114,
+"end": 54.339
+},
+{
+"line": 19,
+"word": "once,",
+"start": 54.339,
+"end": 54.664
+},
+{
+"line": 19,
+"word": "is",
+"start": 54.714,
+"end": 54.839
+},
+{
+"line": 19,
+"word": "it",
+"start": 54.839,
+"end": 55.001
+},
+{
+"line": 19,
+"word": "easier",
+"start": 55.001,
+"end": 55.414
+},
+{
+"line": 19,
+"word": "to",
+"start": 55.414,
+"end": 55.539
+},
+{
+"line": 19,
+"word": "book",
+"start": 55.539,
+"end": 55.739
+},
+{
+"line": 19,
+"word": "again?\"",
+"start": 55.739,
+"end": 56.159
+}
+]

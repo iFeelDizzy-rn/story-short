@@ -1,0 +1,1346 @@
+[
+{
+"line": 1,
+"word": "This",
+"start": 0.03,
+"end": 0.19
+},
+{
+"line": 1,
+"word": "railway",
+"start": 0.19,
+"end": 0.64
+},
+{
+"line": 1,
+"word": "hired",
+"start": 0.64,
+"end": 0.952
+},
+{
+"line": 1,
+"word": "a",
+"start": 0.952,
+"end": 1.015
+},
+{
+"line": 1,
+"word": "baboon,",
+"start": 1.015,
+"end": 1.59
+},
+{
+"line": 1,
+"word": "and",
+"start": 1.665,
+"end": 1.777
+},
+{
+"line": 1,
+"word": "they",
+"start": 1.777,
+"end": 1.94
+},
+{
+"line": 1,
+"word": "say",
+"start": 1.94,
+"end": 2.265
+},
+{
+"line": 1,
+"word": "he",
+"start": 2.265,
+"end": 2.427
+},
+{
+"line": 1,
+"word": "never",
+"start": 2.427,
+"end": 2.69
+},
+{
+"line": 1,
+"word": "made",
+"start": 2.69,
+"end": 2.877
+},
+{
+"line": 1,
+"word": "a",
+"start": 2.877,
+"end": 2.977
+},
+{
+"line": 1,
+"word": "single",
+"start": 2.977,
+"end": 3.302
+},
+{
+"line": 1,
+"word": "mistake.",
+"start": 3.302,
+"end": 3.814
+},
+{
+"line": 2,
+"word": "You",
+"start": 3.954,
+"end": 4.025
+},
+{
+"line": 2,
+"word": "see,",
+"start": 4.025,
+"end": 4.288
+},
+{
+"line": 2,
+"word": "this",
+"start": 4.363,
+"end": 4.575
+},
+{
+"line": 2,
+"word": "signalman",
+"start": 4.575,
+"end": 5.038
+},
+{
+"line": 2,
+"word": "lost",
+"start": 5.038,
+"end": 5.388
+},
+{
+"line": 2,
+"word": "both",
+"start": 5.388,
+"end": 5.625
+},
+{
+"line": 2,
+"word": "his",
+"start": 5.625,
+"end": 5.788
+},
+{
+"line": 2,
+"word": "legs",
+"start": 5.788,
+"end": 6.138
+},
+{
+"line": 2,
+"word": "in",
+"start": 6.138,
+"end": 6.225
+},
+{
+"line": 2,
+"word": "a",
+"start": 6.225,
+"end": 6.288
+},
+{
+"line": 2,
+"word": "train",
+"start": 6.288,
+"end": 6.613
+},
+{
+"line": 2,
+"word": "accident.",
+"start": 6.613,
+"end": 7.209
+},
+{
+"line": 3,
+"word": "Getting",
+"start": 7.349,
+"end": 7.56
+},
+{
+"line": 3,
+"word": "to",
+"start": 7.56,
+"end": 7.685
+},
+{
+"line": 3,
+"word": "work",
+"start": 7.685,
+"end": 7.96
+},
+{
+"line": 3,
+"word": "is",
+"start": 7.96,
+"end": 8.122
+},
+{
+"line": 3,
+"word": "half",
+"start": 8.122,
+"end": 8.372
+},
+{
+"line": 3,
+"word": "a",
+"start": 8.372,
+"end": 8.422
+},
+{
+"line": 3,
+"word": "mile",
+"start": 8.422,
+"end": 8.647
+},
+{
+"line": 3,
+"word": "of",
+"start": 8.647,
+"end": 8.735
+},
+{
+"line": 3,
+"word": "pain.",
+"start": 8.735,
+"end": 9.154
+},
+{
+"line": 4,
+"word": "Then",
+"start": 9.293,
+"end": 9.405
+},
+{
+"line": 4,
+"word": "one",
+"start": 9.405,
+"end": 9.63
+},
+{
+"line": 4,
+"word": "day",
+"start": 9.63,
+"end": 9.842
+},
+{
+"line": 4,
+"word": "at",
+"start": 9.842,
+"end": 9.917
+},
+{
+"line": 4,
+"word": "the",
+"start": 9.917,
+"end": 10.005
+},
+{
+"line": 4,
+"word": "market,",
+"start": 10.005,
+"end": 10.505
+},
+{
+"line": 4,
+"word": "he",
+"start": 10.58,
+"end": 10.742
+},
+{
+"line": 4,
+"word": "sees",
+"start": 10.742,
+"end": 10.992
+},
+{
+"line": 4,
+"word": "a",
+"start": 10.992,
+"end": 11.055
+},
+{
+"line": 4,
+"word": "baboon",
+"start": 11.055,
+"end": 11.505
+},
+{
+"line": 4,
+"word": "driving",
+"start": 11.505,
+"end": 11.867
+},
+{
+"line": 4,
+"word": "an",
+"start": 11.867,
+"end": 11.967
+},
+{
+"line": 4,
+"word": "ox",
+"start": 11.967,
+"end": 12.255
+},
+{
+"line": 4,
+"word": "cart.",
+"start": 12.255,
+"end": 12.637
+},
+{
+"line": 5,
+"word": "And",
+"start": 12.777,
+"end": 12.817
+},
+{
+"line": 5,
+"word": "he",
+"start": 12.817,
+"end": 12.93
+},
+{
+"line": 5,
+"word": "thinks,",
+"start": 12.93,
+"end": 13.18
+},
+{
+"line": 5,
+"word": "\"I",
+"start": 13.255,
+"end": 13.355
+},
+{
+"line": 5,
+"word": "need",
+"start": 13.355,
+"end": 13.542
+},
+{
+"line": 5,
+"word": "that",
+"start": 13.542,
+"end": 13.705
+},
+{
+"line": 5,
+"word": "baboon.\"",
+"start": 13.705,
+"end": 14.302
+},
+{
+"line": 6,
+"word": "So",
+"start": 14.442,
+"end": 14.47
+},
+{
+"line": 6,
+"word": "he",
+"start": 14.47,
+"end": 14.582
+},
+{
+"line": 6,
+"word": "buys",
+"start": 14.582,
+"end": 14.845
+},
+{
+"line": 6,
+"word": "him",
+"start": 14.845,
+"end": 15.032
+},
+{
+"line": 6,
+"word": "and",
+"start": 15.032,
+"end": 15.157
+},
+{
+"line": 6,
+"word": "names",
+"start": 15.157,
+"end": 15.445
+},
+{
+"line": 6,
+"word": "him",
+"start": 15.445,
+"end": 15.607
+},
+{
+"line": 6,
+"word": "Jack.",
+"start": 15.607,
+"end": 16.024
+},
+{
+"line": 7,
+"word": "Jack",
+"start": 16.164,
+"end": 16.376
+},
+{
+"line": 7,
+"word": "pushes",
+"start": 16.376,
+"end": 16.688
+},
+{
+"line": 7,
+"word": "him",
+"start": 16.688,
+"end": 16.826
+},
+{
+"line": 7,
+"word": "to",
+"start": 16.826,
+"end": 16.951
+},
+{
+"line": 7,
+"word": "work,",
+"start": 16.951,
+"end": 17.251
+},
+{
+"line": 7,
+"word": "sweeps",
+"start": 17.363,
+"end": 17.701
+},
+{
+"line": 7,
+"word": "the",
+"start": 17.701,
+"end": 17.813
+},
+{
+"line": 7,
+"word": "floor,",
+"start": 17.813,
+"end": 18.176
+},
+{
+"line": 7,
+"word": "and",
+"start": 18.213,
+"end": 18.326
+},
+{
+"line": 7,
+"word": "takes",
+"start": 18.326,
+"end": 18.588
+},
+{
+"line": 7,
+"word": "out",
+"start": 18.588,
+"end": 18.738
+},
+{
+"line": 7,
+"word": "the",
+"start": 18.738,
+"end": 18.826
+},
+{
+"line": 7,
+"word": "trash.",
+"start": 18.826,
+"end": 19.35
+},
+{
+"line": 8,
+"word": "And",
+"start": 19.49,
+"end": 19.546
+},
+{
+"line": 8,
+"word": "all",
+"start": 19.546,
+"end": 19.746
+},
+{
+"line": 8,
+"word": "day,",
+"start": 19.746,
+"end": 20.046
+},
+{
+"line": 8,
+"word": "he",
+"start": 20.121,
+"end": 20.271
+},
+{
+"line": 8,
+"word": "watches",
+"start": 20.271,
+"end": 20.684
+},
+{
+"line": 8,
+"word": "the",
+"start": 20.684,
+"end": 20.771
+},
+{
+"line": 8,
+"word": "man",
+"start": 20.771,
+"end": 21.021
+},
+{
+"line": 8,
+"word": "pull",
+"start": 21.021,
+"end": 21.209
+},
+{
+"line": 8,
+"word": "the",
+"start": 21.209,
+"end": 21.296
+},
+{
+"line": 8,
+"word": "levers.",
+"start": 21.296,
+"end": 21.796
+},
+{
+"line": 9,
+"word": "Until",
+"start": 21.936,
+"end": 22.17
+},
+{
+"line": 9,
+"word": "one",
+"start": 22.17,
+"end": 22.395
+},
+{
+"line": 9,
+"word": "day,",
+"start": 22.395,
+"end": 22.645
+},
+{
+"line": 9,
+"word": "a",
+"start": 22.695,
+"end": 22.807
+},
+{
+"line": 9,
+"word": "train",
+"start": 22.807,
+"end": 23.195
+},
+{
+"line": 9,
+"word": "whistles,",
+"start": 23.195,
+"end": 23.67
+},
+{
+"line": 9,
+"word": "and",
+"start": 23.745,
+"end": 23.882
+},
+{
+"line": 9,
+"word": "Jack",
+"start": 23.882,
+"end": 24.17
+},
+{
+"line": 9,
+"word": "gets",
+"start": 24.17,
+"end": 24.382
+},
+{
+"line": 9,
+"word": "up",
+"start": 24.382,
+"end": 24.57
+},
+{
+"line": 9,
+"word": "and",
+"start": 24.57,
+"end": 24.682
+},
+{
+"line": 9,
+"word": "does",
+"start": 24.682,
+"end": 24.857
+},
+{
+"line": 9,
+"word": "it",
+"start": 24.857,
+"end": 24.932
+},
+{
+"line": 9,
+"word": "himself.",
+"start": 24.932,
+"end": 25.569
+},
+{
+"line": 10,
+"word": "Then",
+"start": 25.709,
+"end": 25.758
+},
+{
+"line": 10,
+"word": "a",
+"start": 25.758,
+"end": 25.845
+},
+{
+"line": 10,
+"word": "fancy",
+"start": 25.845,
+"end": 26.27
+},
+{
+"line": 10,
+"word": "passenger",
+"start": 26.27,
+"end": 26.77
+},
+{
+"line": 10,
+"word": "looks",
+"start": 26.77,
+"end": 26.983
+},
+{
+"line": 10,
+"word": "out",
+"start": 26.983,
+"end": 27.133
+},
+{
+"line": 10,
+"word": "the",
+"start": 27.133,
+"end": 27.22
+},
+{
+"line": 10,
+"word": "window.",
+"start": 27.22,
+"end": 27.653
+},
+{
+"line": 11,
+"word": "\"Is",
+"start": 27.793,
+"end": 27.867
+},
+{
+"line": 11,
+"word": "that",
+"start": 27.867,
+"end": 28.017
+},
+{
+"line": 11,
+"word": "a",
+"start": 28.017,
+"end": 28.117
+},
+{
+"line": 11,
+"word": "monkey",
+"start": 28.117,
+"end": 28.48
+},
+{
+"line": 11,
+"word": "driving",
+"start": 28.48,
+"end": 28.867
+},
+{
+"line": 11,
+"word": "the",
+"start": 28.867,
+"end": 28.955
+},
+{
+"line": 11,
+"word": "trains?\"",
+"start": 28.955,
+"end": 29.511
+},
+{
+"line": 12,
+"word": "So",
+"start": 29.651,
+"end": 29.686
+},
+{
+"line": 12,
+"word": "the",
+"start": 29.686,
+"end": 29.774
+},
+{
+"line": 12,
+"word": "bosses",
+"start": 29.774,
+"end": 30.199
+},
+{
+"line": 12,
+"word": "come",
+"start": 30.199,
+"end": 30.449
+},
+{
+"line": 12,
+"word": "down,",
+"start": 30.449,
+"end": 30.824
+},
+{
+"line": 12,
+"word": "ready",
+"start": 30.899,
+"end": 31.111
+},
+{
+"line": 12,
+"word": "to",
+"start": 31.111,
+"end": 31.236
+},
+{
+"line": 12,
+"word": "fire",
+"start": 31.236,
+"end": 31.599
+},
+{
+"line": 12,
+"word": "everybody.",
+"start": 31.599,
+"end": 32.198
+},
+{
+"line": 13,
+"word": "So",
+"start": 32.338,
+"end": 32.475
+},
+{
+"line": 13,
+"word": "how",
+"start": 32.475,
+"end": 32.65
+},
+{
+"line": 13,
+"word": "could",
+"start": 32.65,
+"end": 32.763
+},
+{
+"line": 13,
+"word": "he",
+"start": 32.763,
+"end": 32.9
+},
+{
+"line": 13,
+"word": "do",
+"start": 32.9,
+"end": 33.113
+},
+{
+"line": 13,
+"word": "it?",
+"start": 33.113,
+"end": 33.269
+},
+{
+"line": 14,
+"word": "Well,",
+"start": 33.409,
+"end": 33.547
+},
+{
+"line": 14,
+"word": "think",
+"start": 33.597,
+"end": 33.759
+},
+{
+"line": 14,
+"word": "of",
+"start": 33.759,
+"end": 33.834
+},
+{
+"line": 14,
+"word": "your",
+"start": 33.834,
+"end": 33.947
+},
+{
+"line": 14,
+"word": "dog.",
+"start": 33.947,
+"end": 34.392
+},
+{
+"line": 15,
+"word": "He",
+"start": 34.532,
+"end": 34.566
+},
+{
+"line": 15,
+"word": "can't",
+"start": 34.566,
+"end": 34.778
+},
+{
+"line": 15,
+"word": "read",
+"start": 34.778,
+"end": 34.953
+},
+{
+"line": 15,
+"word": "the",
+"start": 34.953,
+"end": 35.041
+},
+{
+"line": 15,
+"word": "word",
+"start": 35.041,
+"end": 35.291
+},
+{
+"line": 15,
+"word": "cheese.",
+"start": 35.291,
+"end": 35.724
+},
+{
+"line": 16,
+"word": "But",
+"start": 35.864,
+"end": 35.921
+},
+{
+"line": 16,
+"word": "he",
+"start": 35.921,
+"end": 36.083
+},
+{
+"line": 16,
+"word": "hears",
+"start": 36.083,
+"end": 36.421
+},
+{
+"line": 16,
+"word": "that",
+"start": 36.421,
+"end": 36.608
+},
+{
+"line": 16,
+"word": "wrapper",
+"start": 36.608,
+"end": 36.996
+},
+{
+"line": 16,
+"word": "from",
+"start": 36.996,
+"end": 37.221
+},
+{
+"line": 16,
+"word": "three",
+"start": 37.221,
+"end": 37.521
+},
+{
+"line": 16,
+"word": "rooms",
+"start": 37.521,
+"end": 37.846
+},
+{
+"line": 16,
+"word": "away,",
+"start": 37.846,
+"end": 38.296
+},
+{
+"line": 16,
+"word": "and",
+"start": 38.396,
+"end": 38.508
+},
+{
+"line": 16,
+"word": "he",
+"start": 38.508,
+"end": 38.646
+},
+{
+"line": 16,
+"word": "knows",
+"start": 38.646,
+"end": 38.921
+},
+{
+"line": 16,
+"word": "exactly",
+"start": 38.921,
+"end": 39.496
+},
+{
+"line": 16,
+"word": "what",
+"start": 39.496,
+"end": 39.633
+},
+{
+"line": 16,
+"word": "it",
+"start": 39.633,
+"end": 39.721
+},
+{
+"line": 16,
+"word": "means.",
+"start": 39.721,
+"end": 40.235
+},
+{
+"line": 17,
+"word": "Every",
+"start": 40.375,
+"end": 40.6
+},
+{
+"line": 17,
+"word": "train",
+"start": 40.6,
+"end": 40.987
+},
+{
+"line": 17,
+"word": "whistles",
+"start": 40.987,
+"end": 41.362
+},
+{
+"line": 17,
+"word": "its",
+"start": 41.362,
+"end": 41.55
+},
+{
+"line": 17,
+"word": "own",
+"start": 41.55,
+"end": 41.812
+},
+{
+"line": 17,
+"word": "number,",
+"start": 41.812,
+"end": 42.287
+},
+{
+"line": 17,
+"word": "and",
+"start": 42.387,
+"end": 42.55
+},
+{
+"line": 17,
+"word": "every",
+"start": 42.55,
+"end": 42.862
+},
+{
+"line": 17,
+"word": "number",
+"start": 42.862,
+"end": 43.212
+},
+{
+"line": 17,
+"word": "means",
+"start": 43.212,
+"end": 43.525
+},
+{
+"line": 17,
+"word": "one",
+"start": 43.525,
+"end": 43.787
+},
+{
+"line": 17,
+"word": "lever.",
+"start": 43.787,
+"end": 44.201
+},
+{
+"line": 18,
+"word": "Jack",
+"start": 44.341,
+"end": 44.53
+},
+{
+"line": 18,
+"word": "doesn't",
+"start": 44.53,
+"end": 44.793
+},
+{
+"line": 18,
+"word": "need",
+"start": 44.793,
+"end": 44.968
+},
+{
+"line": 18,
+"word": "to",
+"start": 44.968,
+"end": 45.043
+},
+{
+"line": 18,
+"word": "understand",
+"start": 45.043,
+"end": 45.53
+},
+{
+"line": 18,
+"word": "trains.",
+"start": 45.53,
+"end": 46.101
+},
+{
+"line": 19,
+"word": "He",
+"start": 46.241,
+"end": 46.274
+},
+{
+"line": 19,
+"word": "just",
+"start": 46.274,
+"end": 46.462
+},
+{
+"line": 19,
+"word": "knows",
+"start": 46.462,
+"end": 46.712
+},
+{
+"line": 19,
+"word": "the",
+"start": 46.712,
+"end": 46.799
+},
+{
+"line": 19,
+"word": "sound.",
+"start": 46.799,
+"end": 47.233
+},
+{
+"line": 20,
+"word": "So",
+"start": 47.373,
+"end": 47.408
+},
+{
+"line": 20,
+"word": "the",
+"start": 47.408,
+"end": 47.495
+},
+{
+"line": 20,
+"word": "bosses",
+"start": 47.495,
+"end": 47.92
+},
+{
+"line": 20,
+"word": "test",
+"start": 47.92,
+"end": 48.208
+},
+{
+"line": 20,
+"word": "him.",
+"start": 48.208,
+"end": 48.52
+},
+{
+"line": 20,
+"word": "Whistle,",
+"start": 48.62,
+"end": 48.92
+},
+{
+"line": 20,
+"word": "lever.",
+"start": 48.97,
+"end": 49.295
+},
+{
+"line": 20,
+"word": "Whistle,",
+"start": 49.345,
+"end": 49.645
+},
+{
+"line": 20,
+"word": "lever.",
+"start": 49.695,
+"end": 50.103
+},
+{
+"line": 21,
+"word": "He",
+"start": 50.243,
+"end": 50.273
+},
+{
+"line": 21,
+"word": "gets",
+"start": 50.273,
+"end": 50.523
+},
+{
+"line": 21,
+"word": "every",
+"start": 50.523,
+"end": 50.823
+},
+{
+"line": 21,
+"word": "one",
+"start": 50.823,
+"end": 51.073
+},
+{
+"line": 21,
+"word": "right.",
+"start": 51.073,
+"end": 51.445
+},
+{
+"line": 22,
+"word": "So",
+"start": 51.585,
+"end": 51.705
+},
+{
+"line": 22,
+"word": "they",
+"start": 51.705,
+"end": 51.893
+},
+{
+"line": 22,
+"word": "hire",
+"start": 51.893,
+"end": 52.28
+},
+{
+"line": 22,
+"word": "him.",
+"start": 52.28,
+"end": 52.655
+},
+{
+"line": 22,
+"word": "For",
+"start": 52.73,
+"end": 52.88
+},
+{
+"line": 22,
+"word": "nine",
+"start": 52.88,
+"end": 53.205
+},
+{
+"line": 22,
+"word": "years,",
+"start": 53.205,
+"end": 53.505
+},
+{
+"line": 22,
+"word": "he",
+"start": 53.543,
+"end": 53.655
+},
+{
+"line": 22,
+"word": "gets",
+"start": 53.655,
+"end": 53.905
+},
+{
+"line": 22,
+"word": "twenty",
+"start": 53.905,
+"end": 54.218
+},
+{
+"line": 22,
+"word": "cents",
+"start": 54.218,
+"end": 54.543
+},
+{
+"line": 22,
+"word": "a",
+"start": 54.543,
+"end": 54.605
+},
+{
+"line": 22,
+"word": "day,",
+"start": 54.605,
+"end": 54.88
+},
+{
+"line": 22,
+"word": "and",
+"start": 54.918,
+"end": 55.03
+},
+{
+"line": 22,
+"word": "half",
+"start": 55.03,
+"end": 55.293
+},
+{
+"line": 22,
+"word": "a",
+"start": 55.293,
+"end": 55.393
+},
+{
+"line": 22,
+"word": "bottle",
+"start": 55.393,
+"end": 55.743
+},
+{
+"line": 22,
+"word": "of",
+"start": 55.743,
+"end": 55.868
+},
+{
+"line": 22,
+"word": "beer",
+"start": 55.868,
+"end": 56.205
+},
+{
+"line": 22,
+"word": "every",
+"start": 56.205,
+"end": 56.53
+},
+{
+"line": 22,
+"word": "week.",
+"start": 56.53,
+"end": 56.905
+},
+{
+"line": 23,
+"word": "And",
+"start": 57.045,
+"end": 57.105
+},
+{
+"line": 23,
+"word": "every",
+"start": 57.105,
+"end": 57.405
+},
+{
+"line": 23,
+"word": "evening,",
+"start": 57.405,
+"end": 57.83
+},
+{
+"line": 23,
+"word": "he",
+"start": 57.88,
+"end": 58.03
+},
+{
+"line": 23,
+"word": "pushes",
+"start": 58.03,
+"end": 58.368
+},
+{
+"line": 23,
+"word": "his",
+"start": 58.368,
+"end": 58.53
+},
+{
+"line": 23,
+"word": "friend",
+"start": 58.53,
+"end": 58.805
+},
+{
+"line": 23,
+"word": "home.",
+"start": 58.805,
+"end": 59.194
+}
+]

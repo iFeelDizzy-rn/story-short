@@ -1,0 +1,79 @@
+{
+ "slug": "the_man_in_the_flying_lawn_chair",
+ "quiet": [
+  "4"
+ ],
+ "cuts": [
+  "4",
+  "8",
+  "12:and"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "lazy"
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "waltz"
+  },
+  {
+   "id": "4",
+   "at": "5",
+   "mood": "stop"
+  },
+  {
+   "id": "5",
+   "at": "6",
+   "mood": "calm"
+  },
+  {
+   "id": "6",
+   "at": "7",
+   "mood": "chase"
+  },
+  {
+   "id": "7",
+   "at": "9",
+   "mood": "waltz"
+  },
+  {
+   "id": "8",
+   "at": "12",
+   "mood": "climb"
+  },
+  {
+   "id": "9",
+   "at": "13",
+   "mood": "mystery"
+  },
+  {
+   "id": "10",
+   "at": "14",
+   "mood": "tension"
+  },
+  {
+   "id": "11",
+   "at": "15",
+   "mood": "full"
+  },
+  {
+   "id": "12",
+   "at": "16",
+   "mood": "sneaky"
+  },
+  {
+   "id": "13",
+   "at": "17",
+   "mood": "relief"
+  }
+ ]
+}

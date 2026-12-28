@@ -57,6 +57,25 @@ Read this instead of the source. Open a source file only at the named thing. Eve
 | `vestman` | white hard hat, bright yellow vest | any workman of today |
 | `guard`, `warden` | dark blue uniform and cap; stout, green uniform, brown walrus | guards, police, prison staff |
 | `emperor` | white uniform, silver spiked helmet, turned-up moustache | any king or emperor (no real likeness) |
+| `jack`, `jack_cap` | brown baboon, red neckerchief; second one with the blue railway cap | ASK FIRST (main face) |
+| `signalman` | blue railway cap and jacket, ginger moustache | ASK FIRST (main face); any railwayman |
+| `fancy`, `bosses1` - `bosses3` | top hats: purple suit with monocle; dark suits with red, yellow, green bands | snobs, railway bosses, any rich trio |
+| `teaman` | brown bowler, mustard suit | any calm guest, traveller |
+| `planner`, `partner` | green top hat, glasses, teal suit; brown bowler, dark red suit | inventor and doubter |
+| `jetcapt`, `copilot` | airline cap, grey moustache; dark skin, short hair | any flight crew |
+| `dad` | parted red-brown hair, glasses, green shirt and tie | any father, office man |
+| `dexter` | long fair hair, plum three-cornered hat, green coat, medal | ASK FIRST (main face); any 1700s eccentric |
+| `wigs1` - `wigs3` | white powdered wigs: blue, red, grey coats | 1700s gentlemen |
+| `traders1`, `traders2` | dark skin: straw hat, orange; red cap, yellow | clever market traders, never a joke about looks |
+| `larry` | blue trucker cap, orange striped shirt, brown moustache | ASK FIRST (main face); any driver, dreamer |
+| `neighbor` | bald on top, glasses, flowered teal shirt | any neighbour, shopkeeper |
+| `mathman` | curly grey hair, glasses, green suit, orange tie | ASK FIRST (main face); any professor |
+| `investor`, `granny` | stout, bald, pinstripe suit; grey bun, glasses, purple dress | rich man; any grandmother |
+| `faker` | spiky ginger hair, pink hoodie | ASK FIRST (main face); any young prankster |
+| `sailors1` - `sailors3`, `skipper` | white caps, blue collars; white beard, navy coat | any ship's crew |
+| `spy`, `greyman` | brown hat, glasses, tan suit; plain grey uniform with monocle, NO symbols | ASK FIRST for the spy (main face); grey officer |
+| `british`, `emu_major`, `gunners1`, `gunners2` | khaki uniforms: red-band cap; white moustache; slouch hats | any soldiers |
+| `wheatman`, `scot` | brown slouch hat, blue shirt, braces; green tam, white beard, tartan | farmer; puzzled Scotsman |
 
 Ready-made period people in `src/look/toon.ts`: `KID`, `PARENT`, `townsfolk(v)`, `soldier(v)`, `RIFLEMAN`, `OFFICER` (1830s).
 
@@ -131,6 +150,9 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 **Big props:** `makeRig` (drilling rig), `makeBarge(i)` (6 colours, 3 cargoes), `makeTug`, `trees(parent, spots)` in kit.ts; `rowerHull`, `cart` (mine cart), `meltable(n)` (cube that dissolves), `drawFish` in places.ts; `Plane` in flight.ts (5.6 m long, nose to +x, wheels on y 0; `spin(f, on)` propeller, `heat()` red-hot exhaust, `.door`).
 **Cards** (flight.ts): `sheep(pen, chew, up)`, `cloud(pen, colour)`, `calendar(pen, n)` (14 boxes, n crossed off).
 **Cards** (stages.ts): `rat(pen, {tail, run, stand, bag, col, baby})` faces left, `dog(pen, run)`, `coin`, `arrow`, `redX`, `stormMap(pen, x, y, spin)`, `bubble(pen, side, draw)`, `gust` (wind), `curve(points)` smooths a line.
+**The shortest way to write a shot, and the cheapest:** `scene(id, light, (s) => { make things once; return (f, u) => { play }; })` in `src/scene.ts` (f = film frame, u = frame inside the shot). Make: `s.w(OUTFIT, size)` person, `s.ws([...])`, `s.c(w, h, size)` card, `s.cs(n, w, h, size)`, `s.g(place or group)`. Play: `s.v(places)` shows them, `s.cam(eye y, distance, look y, { blur, x, from, shake })`, `s.p(person, x, z, { facing, look, expr, arms, mode }, floor y)`, `s.d(card, key, draw, x, y, z, scale, turn)` (redraws when the key changes), `s.in(frame)` pop-in, `s.q("4:word")` frame of a word, `s.cut("4:word")` hard cut, `s.light(...)`, `s.backdrop(colour)`. Hands: `H(lx, ly, rx, ry)`, ready poses `HANG HIPS UP BEG CROSS HOLD SHRUG OOPS`, `WALK(f, dir)`, `RUN(f, dir)`, `fly(from, to, q, bow)`. Best example: `examples/shed/shots.ts`.
+**Props of the ten-film batch** (`src/props.ts`): builders `bx(group, [[w, h, d, x, y bottom, z, colour]])`, `cy` (cylinders), `wh` (wheels); `sea(colour, sand z?)`, `palm`, `island(r, seed)`, `Train`, `rails`, `Levers(n)`, `trolley`, `block(w, h, d, colour, {shop})` town house, `Hotel1861`, `Jet(gear)`, `Truck(colour)`, `lewis()` gun, `Warship` (`.green` = leaf disguise), `Shed().open(k)`, `iceVan(colour)`, `sailShip()`, `Bunch(n)` weather balloons, `lawnChair()`.
+**Cards** (props.ts): `emu(pen, {run, flip, shut, mad, medal, peck, open})`, `dogSit(pen, {ear, sad, tongue, look})`, `puff`, `note` (music), `spark`, `star5(on)`, `billCard`, `ticket`, `sheetCard({pic, seal, tick, n})`, `mobile(ring)`, `rays`.
 **Shortest way to write a shot:** `class S1 extends Act` (stages.ts): `this.w(OUTFIT)` person, `this.c(w, h, size)` card, `this.g(place)`; in `play(f, cam)`: `this.light("day|golden|warm|night|storm|red|cool")`, `this.v(place)`, `this.a(f, cam, person, x, z, {...})`, `this.lie(...)`, arm poses in `ARMS`. Everything not placed in a frame is hidden, so hard cuts inside a shot are free.
 **Water:** `waterMat("day" or "golden" or "mud")` with `ring()` ripples and `hull()` foam round boats.
 **Textures** (`look/paint.ts`) nobody has used in a film yet, handy for towns: `facadeHD`, `brick`, `roofHD(colour)`, `cobbleHD`, `stoneHD`, `planksHD`, `beamHD`.
@@ -201,6 +223,25 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 | Line-up drawn out to a point of power | captain `S4` | three cuts | varies |
 | Only one thing glows | captain `S9` | 3 people | varies |
 | Walk behind a booth, vanish | captain `S12` | medium | varies |
+| Train passes a window, lever pulled | baboon `1`, `5` | 6 m | 1 |
+| Whistle note lights the matching lever | baboon `10` | flat wall | 0 |
+| Building rises on screws, guest unmoved | hotel `1`, `8` | wide, then low | 0 |
+| One lifts, it falls; all lift, it stays | hotel `7` | 6 m | 2 |
+| Cockpit goes dark; only eyes in rows | jet `5`, `6` | 6 m | 2 |
+| Big jet lands and slides on its nose | jet `13` | wide | 0 |
+| Straight up like an elevator past windows | chair `6` | follows him | 0 |
+| Ball held under water shoots up | chair `7` | water cut open | 0 |
+| Two things on a scale | lottery `2`, jet `9` | 7 m | 1 |
+| Coins fill a jar | lottery `6` | medium | 1 |
+| Phones multiply round a head | shed `7` | 6.2 m | 1 |
+| Queue grows and you join it | shed `9` | 8.6 m | 2 |
+| Island opens its eyes | ship `1`, `9` | wide | 0 |
+| One among many from above | ship `5` | flat map | 0 |
+| Table of empty chairs with hats | spy `1` | down the table | 1 |
+| Door shut in the face, twice | spy `2` | 6.4 m, shake | 1 |
+| Paper people pinned up, one falls | spy `6`, `7` | 6.5 m | 1 |
+| Crowd of animals over a hill, then bursts apart | emu `2`, `10` | wide; from above | 0 |
+| Marbles: neat pile, then everywhere | emu `8`, `9` | 6 m, looking down | 1 |
 
 `src/people.ts` has `Who` (a character with its shadow in one line), `hold`, `talk` and `sway`: import them from there. `examples/eiffel/shots.ts` also has `Who` (a character with its shadow in one line), `hold`, `holdPaper` and `talk`.
 
@@ -227,3 +268,13 @@ fxkit (`from fxkit import *`, includes studio): `ding`, `rustle`, `thud`, `crowd
 | `examples/giant` | The Giant Who Went to Court (Cardiff Giant, 1869), 60 s | same, 15 shots |
 | `examples/rats` | The City That Paid for Rat Tails (Hanoi, 1902), 62 s | same, 16 shots |
 | `examples/captain` | The Fake Captain (Köpenick, 1906), 58 s | same, 15 shots |
+| `examples/baboon` | The Baboon Who Ran the Railway (Uitenhage, 1880s), 60 s | same, 14 shots written with `scene()` |
+| `examples/hotel` | The Hotel That Went Up (Chicago, 1861), 58 s | same, 13 shots written with `scene()` |
+| `examples/jet` | The Jet That Ran Out of Gas (Gimli, 1983), 58 s | same, 14 shots written with `scene()` |
+| `examples/fool` | The Luckiest Fool in America (Timothy Dexter, 1790s), 61 s | same, 14 shots written with `scene()` |
+| `examples/chair` | The Man in the Flying Lawn Chair (Los Angeles, 1982), 54 s | same, 13 shots written with `scene()` |
+| `examples/lottery` | The Man Who Bought the Lottery (Virginia, 1992), 55 s | same, 13 shots written with `scene()` |
+| `examples/shed` | The Restaurant That Wasn't There (London, 2017), 57 s | same, 13 shots written with `scene()` |
+| `examples/ship` | The Ship That Became an Island (Java Sea, 1942), 54 s | same, 13 shots written with `scene()` |
+| `examples/spy` | The Spy Who Made Everyone Up (Garbo, 1941-44), 65 s | same, 12 shots written with `scene()` |
+| `examples/emu` | The War Against Birds (Emu War, 1932), 59 s | same, 13 shots written with `scene()` |

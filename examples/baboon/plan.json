@@ -1,0 +1,85 @@
+{
+ "slug": "the_baboon_who_ran_the_railway",
+ "quiet": [],
+ "cuts": [
+  "5",
+  "7",
+  "7:sweeps",
+  "7:takes",
+  "9:and",
+  "22:and"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "mystery"
+  },
+  {
+   "id": "3",
+   "at": "4",
+   "mood": "lazy"
+  },
+  {
+   "id": "4",
+   "at": "6",
+   "mood": "waltz"
+  },
+  {
+   "id": "5",
+   "at": "8",
+   "mood": "calm"
+  },
+  {
+   "id": "6",
+   "at": "10",
+   "mood": "sneaky"
+  },
+  {
+   "id": "7",
+   "at": "12",
+   "mood": "chase"
+  },
+  {
+   "id": "8",
+   "at": "13",
+   "mood": "waltz"
+  },
+  {
+   "id": "9",
+   "at": "16",
+   "mood": "waltz"
+  },
+  {
+   "id": "10",
+   "at": "17",
+   "mood": "climb"
+  },
+  {
+   "id": "11",
+   "at": "18",
+   "mood": "mystery"
+  },
+  {
+   "id": "12",
+   "at": "20",
+   "mood": "tension"
+  },
+  {
+   "id": "13",
+   "at": "22",
+   "mood": "lazy"
+  },
+  {
+   "id": "14",
+   "at": "23",
+   "mood": "relief"
+  }
+ ]
+}

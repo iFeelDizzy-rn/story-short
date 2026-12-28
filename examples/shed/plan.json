@@ -1,0 +1,81 @@
+{
+ "slug": "the_restaurant_that_wasnt_there",
+ "quiet": [
+  "13"
+ ],
+ "cuts": [
+  "4",
+  "5:builds",
+  "6:uses",
+  "6:and",
+  "18:serves"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "sneaky"
+  },
+  {
+   "id": "3",
+   "at": "5",
+   "mood": "waltz"
+  },
+  {
+   "id": "4",
+   "at": "6",
+   "mood": "waltz"
+  },
+  {
+   "id": "5",
+   "at": "7",
+   "mood": "climb"
+  },
+  {
+   "id": "6",
+   "at": "8",
+   "mood": "calm"
+  },
+  {
+   "id": "7",
+   "at": "10",
+   "mood": "chase"
+  },
+  {
+   "id": "8",
+   "at": "11",
+   "mood": "waltz"
+  },
+  {
+   "id": "9",
+   "at": "13",
+   "mood": "waltz"
+  },
+  {
+   "id": "10",
+   "at": "15",
+   "mood": "mystery"
+  },
+  {
+   "id": "11",
+   "at": "16",
+   "mood": "full"
+  },
+  {
+   "id": "12",
+   "at": "17",
+   "mood": "sneaky"
+  },
+  {
+   "id": "13",
+   "at": "19",
+   "mood": "stop"
+  }
+ ]
+}
