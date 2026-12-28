@@ -1,0 +1,90 @@
+{
+ "slug": "the_forger_who_had_to_prove_it",
+ "quiet": [],
+ "cuts": [],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "mood": "calm",
+   "flash": true
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "sneaky"
+  },
+  {
+   "id": "4",
+   "at": "4",
+   "mood": "stop"
+  },
+  {
+   "id": "5",
+   "at": "5",
+   "mood": "tension"
+  },
+  {
+   "id": "6",
+   "at": "7",
+   "mood": "stop"
+  },
+  {
+   "id": "7",
+   "at": "8",
+   "mood": "stop"
+  },
+  {
+   "id": "8",
+   "at": "11",
+   "mood": "mystery",
+   "fade": 8
+  },
+  {
+   "id": "9",
+   "at": "12",
+   "mood": "climb"
+  },
+  {
+   "id": "10",
+   "at": "13",
+   "mood": "mystery"
+  },
+  {
+   "id": "11",
+   "at": "14",
+   "mood": "waltz",
+   "fade": 8
+  },
+  {
+   "id": "12",
+   "at": "17",
+   "mood": "stop"
+  },
+  {
+   "id": "13",
+   "at": "18",
+   "mood": "climb"
+  },
+  {
+   "id": "14",
+   "at": "21",
+   "mood": "relief"
+  },
+  {
+   "id": "15",
+   "at": "23",
+   "mood": "full"
+  },
+  {
+   "id": "16",
+   "at": "25",
+   "mood": "relief"
+  }
+ ]
+}

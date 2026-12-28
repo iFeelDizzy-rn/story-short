@@ -1,0 +1,80 @@
+{
+ "slug": "the_holes_that_werent_there",
+ "quiet": [],
+ "cuts": [],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "mood": "calm",
+   "flash": true
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "stop"
+  },
+  {
+   "id": "4",
+   "at": "5",
+   "mood": "mystery"
+  },
+  {
+   "id": "5",
+   "at": "6",
+   "mood": "climb"
+  },
+  {
+   "id": "6",
+   "at": "8",
+   "mood": "stop"
+  },
+  {
+   "id": "7",
+   "at": "10",
+   "mood": "stop"
+  },
+  {
+   "id": "8",
+   "at": "11",
+   "mood": "tension"
+  },
+  {
+   "id": "9",
+   "at": "13",
+   "mood": "waltz",
+   "fade": 8
+  },
+  {
+   "id": "10",
+   "at": "15:hit",
+   "mood": "mystery"
+  },
+  {
+   "id": "11",
+   "at": "18",
+   "mood": "relief",
+   "fade": 8
+  },
+  {
+   "id": "12",
+   "at": "20",
+   "mood": "lazy"
+  },
+  {
+   "id": "13",
+   "at": "21",
+   "mood": "stop"
+  },
+  {
+   "id": "14",
+   "at": "22",
+   "mood": "relief"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "the_candy_bar_that_changed_your_kitchen",
+ "quiet": [],
+ "cuts": [
+  "1:thats",
+  "7"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "mood": "calm",
+   "flash": true
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "mystery"
+  },
+  {
+   "id": "4",
+   "at": "5",
+   "mood": "stop"
+  },
+  {
+   "id": "5",
+   "at": "6",
+   "mood": "sneaky"
+  },
+  {
+   "id": "6",
+   "at": "8",
+   "mood": "climb"
+  },
+  {
+   "id": "7",
+   "at": "10",
+   "mood": "chase"
+  },
+  {
+   "id": "8",
+   "at": "12",
+   "mood": "tension"
+  },
+  {
+   "id": "9",
+   "at": "14",
+   "mood": "mystery"
+  },
+  {
+   "id": "10",
+   "at": "15",
+   "mood": "waltz",
+   "fade": 8
+  },
+  {
+   "id": "11",
+   "at": "18",
+   "mood": "climb"
+  },
+  {
+   "id": "12",
+   "at": "20",
+   "mood": "climb"
+  },
+  {
+   "id": "13",
+   "at": "22",
+   "mood": "stop"
+  },
+  {
+   "id": "14",
+   "at": "24",
+   "mood": "relief"
+  },
+  {
+   "id": "15",
+   "at": "25",
+   "mood": "full"
+  }
+ ]
+}

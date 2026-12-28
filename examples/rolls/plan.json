@@ -1,0 +1,85 @@
+{
+ "slug": "the_soldiers_who_asked_for_candy",
+ "quiet": [],
+ "cuts": [
+  "5",
+  "6"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "mood": "calm",
+   "flash": true
+  },
+  {
+   "id": "3",
+   "at": "4",
+   "mood": "stop"
+  },
+  {
+   "id": "4",
+   "at": "7",
+   "mood": "tension"
+  },
+  {
+   "id": "5",
+   "at": "9",
+   "mood": "mystery"
+  },
+  {
+   "id": "6",
+   "at": "10",
+   "mood": "climb"
+  },
+  {
+   "id": "7",
+   "at": "12",
+   "mood": "waltz",
+   "fade": 8
+  },
+  {
+   "id": "8",
+   "at": "14",
+   "mood": "stop",
+   "fade": 8
+  },
+  {
+   "id": "9",
+   "at": "15",
+   "mood": "lazy"
+  },
+  {
+   "id": "10",
+   "at": "18",
+   "mood": "waltz",
+   "fade": 8
+  },
+  {
+   "id": "11",
+   "at": "21",
+   "mood": "relief"
+  },
+  {
+   "id": "12",
+   "at": "22",
+   "mood": "stop"
+  },
+  {
+   "id": "13",
+   "at": "23",
+   "mood": "full"
+  },
+  {
+   "id": "14",
+   "at": "24",
+   "mood": "relief",
+   "fade": 8
+  }
+ ]
+}

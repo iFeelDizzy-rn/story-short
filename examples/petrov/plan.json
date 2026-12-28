@@ -1,0 +1,79 @@
+{
+ "slug": "the_man_who_did_nothing",
+ "quiet": [
+  "11"
+ ],
+ "cuts": [
+  "5",
+  "15",
+  "22:it"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "mood": "calm",
+   "flash": true
+  },
+  {
+   "id": "3",
+   "at": "4",
+   "mood": "tension"
+  },
+  {
+   "id": "4",
+   "at": "6",
+   "mood": "stop"
+  },
+  {
+   "id": "5",
+   "at": "8",
+   "mood": "tension"
+  },
+  {
+   "id": "6",
+   "at": "10",
+   "mood": "chase"
+  },
+  {
+   "id": "7",
+   "at": "11",
+   "mood": "tension"
+  },
+  {
+   "id": "8",
+   "at": "14",
+   "mood": "waltz"
+  },
+  {
+   "id": "9",
+   "at": "18",
+   "mood": "mystery"
+  },
+  {
+   "id": "10",
+   "at": "19",
+   "mood": "stop"
+  },
+  {
+   "id": "11",
+   "at": "21",
+   "mood": "tension"
+  },
+  {
+   "id": "12",
+   "at": "22",
+   "mood": "relief"
+  },
+  {
+   "id": "13",
+   "at": "23",
+   "mood": "lazy"
+  }
+ ]
+}

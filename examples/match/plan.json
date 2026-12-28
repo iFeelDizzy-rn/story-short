@@ -1,0 +1,87 @@
+{
+ "slug": "the_man_who_fought_fire_with_a_match",
+ "quiet": [
+  "11"
+ ],
+ "cuts": [],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "mood": "calm",
+   "flash": true
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "chase"
+  },
+  {
+   "id": "4",
+   "at": "4",
+   "mood": "tension"
+  },
+  {
+   "id": "5",
+   "at": "5",
+   "mood": "stop"
+  },
+  {
+   "id": "6",
+   "at": "6",
+   "mood": "stop"
+  },
+  {
+   "id": "7",
+   "at": "8",
+   "mood": "chase"
+  },
+  {
+   "id": "8",
+   "at": "10",
+   "mood": "waltz",
+   "fade": 8
+  },
+  {
+   "id": "9",
+   "at": "14",
+   "mood": "stop"
+  },
+  {
+   "id": "10",
+   "at": "17",
+   "mood": "tension"
+  },
+  {
+   "id": "11",
+   "at": "18",
+   "mood": "stop"
+  },
+  {
+   "id": "12",
+   "at": "19",
+   "mood": "stop"
+  },
+  {
+   "id": "13",
+   "at": "20",
+   "mood": "mystery",
+   "fade": 8
+  },
+  {
+   "id": "14",
+   "at": "21",
+   "mood": "lazy"
+  },
+  {
+   "id": "15",
+   "at": "22",
+   "mood": "relief"
+  }
+ ]
+}

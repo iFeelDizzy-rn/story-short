@@ -1,0 +1,1286 @@
+[
+{
+"line": 1,
+"word": "The",
+"start": 0.03,
+"end": 0.115
+},
+{
+"line": 1,
+"word": "army",
+"start": 0.115,
+"end": 0.527
+},
+{
+"line": 1,
+"word": "showed",
+"start": 0.527,
+"end": 0.852
+},
+{
+"line": 1,
+"word": "this",
+"start": 0.852,
+"end": 1.077
+},
+{
+"line": 1,
+"word": "man",
+"start": 1.077,
+"end": 1.427
+},
+{
+"line": 1,
+"word": "where",
+"start": 1.427,
+"end": 1.64
+},
+{
+"line": 1,
+"word": "all",
+"start": 1.64,
+"end": 1.902
+},
+{
+"line": 1,
+"word": "the",
+"start": 1.902,
+"end": 2.04
+},
+{
+"line": 1,
+"word": "bullet",
+"start": 2.04,
+"end": 2.377
+},
+{
+"line": 1,
+"word": "holes",
+"start": 2.377,
+"end": 2.715
+},
+{
+"line": 1,
+"word": "were,",
+"start": 2.715,
+"end": 3.127
+},
+{
+"line": 1,
+"word": "and",
+"start": 3.227,
+"end": 3.34
+},
+{
+"line": 1,
+"word": "he",
+"start": 3.34,
+"end": 3.465
+},
+{
+"line": 1,
+"word": "told",
+"start": 3.465,
+"end": 3.74
+},
+{
+"line": 1,
+"word": "them",
+"start": 3.74,
+"end": 3.927
+},
+{
+"line": 1,
+"word": "to",
+"start": 3.927,
+"end": 4.052
+},
+{
+"line": 1,
+"word": "put",
+"start": 4.052,
+"end": 4.215
+},
+{
+"line": 1,
+"word": "the",
+"start": 4.215,
+"end": 4.365
+},
+{
+"line": 1,
+"word": "armor",
+"start": 4.365,
+"end": 4.74
+},
+{
+"line": 1,
+"word": "everywhere",
+"start": 4.74,
+"end": 5.252
+},
+{
+"line": 1,
+"word": "else.",
+"start": 5.252,
+"end": 5.731
+},
+{
+"line": 2,
+"word": "You",
+"start": 5.871,
+"end": 5.963
+},
+{
+"line": 2,
+"word": "see,",
+"start": 5.963,
+"end": 6.15
+},
+{
+"line": 2,
+"word": "it's",
+"start": 6.2,
+"end": 6.4
+},
+{
+"line": 2,
+"word": "World",
+"start": 6.4,
+"end": 6.676
+},
+{
+"line": 2,
+"word": "War",
+"start": 6.676,
+"end": 6.913
+},
+{
+"line": 2,
+"word": "Two,",
+"start": 6.913,
+"end": 7.3
+},
+{
+"line": 2,
+"word": "and",
+"start": 7.4,
+"end": 7.526
+},
+{
+"line": 2,
+"word": "bombers",
+"start": 7.526,
+"end": 7.95
+},
+{
+"line": 2,
+"word": "keep",
+"start": 7.95,
+"end": 8.2
+},
+{
+"line": 2,
+"word": "getting",
+"start": 8.2,
+"end": 8.488
+},
+{
+"line": 2,
+"word": "shot",
+"start": 8.488,
+"end": 8.75
+},
+{
+"line": 2,
+"word": "down.",
+"start": 8.75,
+"end": 9.165
+},
+{
+"line": 3,
+"word": "They",
+"start": 9.305,
+"end": 9.388
+},
+{
+"line": 3,
+"word": "need",
+"start": 9.388,
+"end": 9.625
+},
+{
+"line": 3,
+"word": "armor.",
+"start": 9.625,
+"end": 9.963
+},
+{
+"line": 3,
+"word": "But",
+"start": 10.0,
+"end": 10.138
+},
+{
+"line": 3,
+"word": "armor's",
+"start": 10.138,
+"end": 10.538
+},
+{
+"line": 3,
+"word": "heavy.",
+"start": 10.538,
+"end": 10.955
+},
+{
+"line": 4,
+"word": "Put",
+"start": 11.095,
+"end": 11.137
+},
+{
+"line": 4,
+"word": "it",
+"start": 11.137,
+"end": 11.225
+},
+{
+"line": 4,
+"word": "everywhere,",
+"start": 11.225,
+"end": 11.725
+},
+{
+"line": 4,
+"word": "and",
+"start": 11.762,
+"end": 11.862
+},
+{
+"line": 4,
+"word": "the",
+"start": 11.862,
+"end": 11.95
+},
+{
+"line": 4,
+"word": "plane",
+"start": 11.95,
+"end": 12.3
+},
+{
+"line": 4,
+"word": "can't",
+"start": 12.3,
+"end": 12.575
+},
+{
+"line": 4,
+"word": "fly.",
+"start": 12.575,
+"end": 12.993
+},
+{
+"line": 5,
+"word": "So",
+"start": 13.133,
+"end": 13.201
+},
+{
+"line": 5,
+"word": "you",
+"start": 13.201,
+"end": 13.351
+},
+{
+"line": 5,
+"word": "only",
+"start": 13.351,
+"end": 13.651
+},
+{
+"line": 5,
+"word": "get",
+"start": 13.651,
+"end": 13.789
+},
+{
+"line": 5,
+"word": "to",
+"start": 13.789,
+"end": 13.876
+},
+{
+"line": 5,
+"word": "pick",
+"start": 13.876,
+"end": 14.039
+},
+{
+"line": 5,
+"word": "a",
+"start": 14.039,
+"end": 14.101
+},
+{
+"line": 5,
+"word": "few",
+"start": 14.101,
+"end": 14.326
+},
+{
+"line": 5,
+"word": "spots.",
+"start": 14.326,
+"end": 14.872
+},
+{
+"line": 6,
+"word": "So",
+"start": 15.012,
+"end": 15.148
+},
+{
+"line": 6,
+"word": "every",
+"start": 15.148,
+"end": 15.448
+},
+{
+"line": 6,
+"word": "time",
+"start": 15.448,
+"end": 15.686
+},
+{
+"line": 6,
+"word": "a",
+"start": 15.686,
+"end": 15.748
+},
+{
+"line": 6,
+"word": "plane",
+"start": 15.748,
+"end": 16.073
+},
+{
+"line": 6,
+"word": "comes",
+"start": 16.073,
+"end": 16.348
+},
+{
+"line": 6,
+"word": "home,",
+"start": 16.348,
+"end": 16.723
+},
+{
+"line": 6,
+"word": "they",
+"start": 16.798,
+"end": 16.948
+},
+{
+"line": 6,
+"word": "mark",
+"start": 16.948,
+"end": 17.198
+},
+{
+"line": 6,
+"word": "down",
+"start": 17.198,
+"end": 17.473
+},
+{
+"line": 6,
+"word": "every",
+"start": 17.473,
+"end": 17.798
+},
+{
+"line": 6,
+"word": "hole.",
+"start": 17.798,
+"end": 18.151
+},
+{
+"line": 7,
+"word": "And",
+"start": 18.291,
+"end": 18.364
+},
+{
+"line": 7,
+"word": "there's",
+"start": 18.364,
+"end": 18.539
+},
+{
+"line": 7,
+"word": "a",
+"start": 18.539,
+"end": 18.601
+},
+{
+"line": 7,
+"word": "pattern.",
+"start": 18.601,
+"end": 19.173
+},
+{
+"line": 8,
+"word": "The",
+"start": 19.313,
+"end": 19.351
+},
+{
+"line": 8,
+"word": "wings,",
+"start": 19.351,
+"end": 19.651
+},
+{
+"line": 8,
+"word": "the",
+"start": 19.688,
+"end": 19.776
+},
+{
+"line": 8,
+"word": "body,",
+"start": 19.776,
+"end": 20.126
+},
+{
+"line": 8,
+"word": "and",
+"start": 20.176,
+"end": 20.288
+},
+{
+"line": 8,
+"word": "the",
+"start": 20.288,
+"end": 20.376
+},
+{
+"line": 8,
+"word": "tail",
+"start": 20.376,
+"end": 20.726
+},
+{
+"line": 8,
+"word": "are",
+"start": 20.726,
+"end": 20.863
+},
+{
+"line": 8,
+"word": "full",
+"start": 20.863,
+"end": 21.038
+},
+{
+"line": 8,
+"word": "of",
+"start": 21.038,
+"end": 21.126
+},
+{
+"line": 8,
+"word": "holes.",
+"start": 21.126,
+"end": 21.647
+},
+{
+"line": 9,
+"word": "The",
+"start": 21.787,
+"end": 21.842
+},
+{
+"line": 9,
+"word": "engines",
+"start": 21.842,
+"end": 22.267
+},
+{
+"line": 9,
+"word": "have",
+"start": 22.267,
+"end": 22.404
+},
+{
+"line": 9,
+"word": "almost",
+"start": 22.404,
+"end": 22.717
+},
+{
+"line": 9,
+"word": "none.",
+"start": 22.717,
+"end": 23.061
+},
+{
+"line": 10,
+"word": "So",
+"start": 23.201,
+"end": 23.259
+},
+{
+"line": 10,
+"word": "the",
+"start": 23.259,
+"end": 23.409
+},
+{
+"line": 10,
+"word": "officers",
+"start": 23.409,
+"end": 23.871
+},
+{
+"line": 10,
+"word": "say,",
+"start": 23.871,
+"end": 24.096
+},
+{
+"line": 10,
+"word": "\"Easy.",
+"start": 24.171,
+"end": 24.471
+},
+{
+"line": 10,
+"word": "Armor",
+"start": 24.546,
+"end": 24.834
+},
+{
+"line": 10,
+"word": "the",
+"start": 24.834,
+"end": 24.946
+},
+{
+"line": 10,
+"word": "wings.\"",
+"start": 24.946,
+"end": 25.443
+},
+{
+"line": 11,
+"word": "And",
+"start": 25.583,
+"end": 25.627
+},
+{
+"line": 11,
+"word": "the",
+"start": 25.627,
+"end": 25.714
+},
+{
+"line": 11,
+"word": "math",
+"start": 25.714,
+"end": 25.989
+},
+{
+"line": 11,
+"word": "guy",
+"start": 25.989,
+"end": 26.214
+},
+{
+"line": 11,
+"word": "says,",
+"start": 26.214,
+"end": 26.489
+},
+{
+"line": 11,
+"word": "\"No.",
+"start": 26.589,
+"end": 26.814
+},
+{
+"line": 11,
+"word": "Armor",
+"start": 26.889,
+"end": 27.177
+},
+{
+"line": 11,
+"word": "the",
+"start": 27.177,
+"end": 27.314
+},
+{
+"line": 11,
+"word": "engines.\"",
+"start": 27.314,
+"end": 27.911
+},
+{
+"line": 12,
+"word": "\"But",
+"start": 28.051,
+"end": 28.129
+},
+{
+"line": 12,
+"word": "nobody's",
+"start": 28.129,
+"end": 28.654
+},
+{
+"line": 12,
+"word": "hitting",
+"start": 28.654,
+"end": 28.917
+},
+{
+"line": 12,
+"word": "the",
+"start": 28.917,
+"end": 29.054
+},
+{
+"line": 12,
+"word": "engines.\"",
+"start": 29.054,
+"end": 29.654
+},
+{
+"line": 12,
+"word": "\"Yes,",
+"start": 29.804,
+"end": 30.054
+},
+{
+"line": 12,
+"word": "they",
+"start": 30.104,
+"end": 30.317
+},
+{
+"line": 12,
+"word": "are.\"",
+"start": 30.317,
+"end": 30.623
+},
+{
+"line": 13,
+"word": "So",
+"start": 30.763,
+"end": 30.911
+},
+{
+"line": 13,
+"word": "think",
+"start": 30.911,
+"end": 31.074
+},
+{
+"line": 13,
+"word": "of",
+"start": 31.074,
+"end": 31.149
+},
+{
+"line": 13,
+"word": "a",
+"start": 31.149,
+"end": 31.211
+},
+{
+"line": 13,
+"word": "hospital.",
+"start": 31.211,
+"end": 31.919
+},
+{
+"line": 14,
+"word": "The",
+"start": 32.059,
+"end": 32.097
+},
+{
+"line": 14,
+"word": "waiting",
+"start": 32.097,
+"end": 32.447
+},
+{
+"line": 14,
+"word": "room's",
+"start": 32.447,
+"end": 32.835
+},
+{
+"line": 14,
+"word": "full",
+"start": 32.835,
+"end": 33.035
+},
+{
+"line": 14,
+"word": "of",
+"start": 33.035,
+"end": 33.122
+},
+{
+"line": 14,
+"word": "people",
+"start": 33.122,
+"end": 33.485
+},
+{
+"line": 14,
+"word": "with",
+"start": 33.485,
+"end": 33.647
+},
+{
+"line": 14,
+"word": "broken",
+"start": 33.647,
+"end": 34.06
+},
+{
+"line": 14,
+"word": "arms",
+"start": 34.06,
+"end": 34.472
+},
+{
+"line": 14,
+"word": "and",
+"start": 34.472,
+"end": 34.597
+},
+{
+"line": 14,
+"word": "broken",
+"start": 34.597,
+"end": 34.972
+},
+{
+"line": 14,
+"word": "legs.",
+"start": 34.972,
+"end": 35.469
+},
+{
+"line": 15,
+"word": "You",
+"start": 35.609,
+"end": 35.66
+},
+{
+"line": 15,
+"word": "look",
+"start": 35.66,
+"end": 35.835
+},
+{
+"line": 15,
+"word": "around,",
+"start": 35.835,
+"end": 36.285
+},
+{
+"line": 15,
+"word": "and",
+"start": 36.36,
+"end": 36.485
+},
+{
+"line": 15,
+"word": "nobody",
+"start": 36.485,
+"end": 36.935
+},
+{
+"line": 15,
+"word": "in",
+"start": 36.935,
+"end": 37.035
+},
+{
+"line": 15,
+"word": "there",
+"start": 37.035,
+"end": 37.26
+},
+{
+"line": 15,
+"word": "has",
+"start": 37.26,
+"end": 37.46
+},
+{
+"line": 15,
+"word": "been",
+"start": 37.46,
+"end": 37.66
+},
+{
+"line": 15,
+"word": "hit",
+"start": 37.66,
+"end": 37.885
+},
+{
+"line": 15,
+"word": "by",
+"start": 37.885,
+"end": 38.047
+},
+{
+"line": 15,
+"word": "a",
+"start": 38.047,
+"end": 38.11
+},
+{
+"line": 15,
+"word": "train.",
+"start": 38.11,
+"end": 38.575
+},
+{
+"line": 16,
+"word": "Does",
+"start": 38.715,
+"end": 38.789
+},
+{
+"line": 16,
+"word": "that",
+"start": 38.789,
+"end": 38.952
+},
+{
+"line": 16,
+"word": "mean",
+"start": 38.952,
+"end": 39.202
+},
+{
+"line": 16,
+"word": "trains",
+"start": 39.202,
+"end": 39.489
+},
+{
+"line": 16,
+"word": "are",
+"start": 39.489,
+"end": 39.589
+},
+{
+"line": 16,
+"word": "safe?",
+"start": 39.589,
+"end": 39.977
+},
+{
+"line": 16,
+"word": "No.",
+"start": 40.077,
+"end": 40.435
+},
+{
+"line": 17,
+"word": "Those",
+"start": 40.575,
+"end": 40.737
+},
+{
+"line": 17,
+"word": "people",
+"start": 40.737,
+"end": 41.087
+},
+{
+"line": 17,
+"word": "aren't",
+"start": 41.087,
+"end": 41.275
+},
+{
+"line": 17,
+"word": "in",
+"start": 41.275,
+"end": 41.35
+},
+{
+"line": 17,
+"word": "the",
+"start": 41.35,
+"end": 41.437
+},
+{
+"line": 17,
+"word": "waiting",
+"start": 41.437,
+"end": 41.787
+},
+{
+"line": 17,
+"word": "room.",
+"start": 41.787,
+"end": 42.127
+},
+{
+"line": 18,
+"word": "The",
+"start": 42.267,
+"end": 42.288
+},
+{
+"line": 18,
+"word": "planes",
+"start": 42.288,
+"end": 42.651
+},
+{
+"line": 18,
+"word": "with",
+"start": 42.651,
+"end": 42.788
+},
+{
+"line": 18,
+"word": "holes",
+"start": 42.788,
+"end": 43.076
+},
+{
+"line": 18,
+"word": "in",
+"start": 43.076,
+"end": 43.151
+},
+{
+"line": 18,
+"word": "the",
+"start": 43.151,
+"end": 43.238
+},
+{
+"line": 18,
+"word": "wings",
+"start": 43.238,
+"end": 43.588
+},
+{
+"line": 18,
+"word": "made",
+"start": 43.588,
+"end": 43.776
+},
+{
+"line": 18,
+"word": "it",
+"start": 43.776,
+"end": 43.863
+},
+{
+"line": 18,
+"word": "home.",
+"start": 43.863,
+"end": 44.255
+},
+{
+"line": 19,
+"word": "That's",
+"start": 44.395,
+"end": 44.557
+},
+{
+"line": 19,
+"word": "how",
+"start": 44.557,
+"end": 44.732
+},
+{
+"line": 19,
+"word": "you",
+"start": 44.732,
+"end": 44.832
+},
+{
+"line": 19,
+"word": "know",
+"start": 44.832,
+"end": 45.032
+},
+{
+"line": 19,
+"word": "a",
+"start": 45.032,
+"end": 45.107
+},
+{
+"line": 19,
+"word": "plane",
+"start": 45.107,
+"end": 45.457
+},
+{
+"line": 19,
+"word": "can",
+"start": 45.457,
+"end": 45.582
+},
+{
+"line": 19,
+"word": "live",
+"start": 45.582,
+"end": 45.795
+},
+{
+"line": 19,
+"word": "with",
+"start": 45.795,
+"end": 45.957
+},
+{
+"line": 19,
+"word": "holes",
+"start": 45.957,
+"end": 46.295
+},
+{
+"line": 19,
+"word": "in",
+"start": 46.295,
+"end": 46.37
+},
+{
+"line": 19,
+"word": "the",
+"start": 46.37,
+"end": 46.457
+},
+{
+"line": 19,
+"word": "wings.",
+"start": 46.457,
+"end": 46.956
+},
+{
+"line": 20,
+"word": "The",
+"start": 47.096,
+"end": 47.109
+},
+{
+"line": 20,
+"word": "ones",
+"start": 47.109,
+"end": 47.372
+},
+{
+"line": 20,
+"word": "that",
+"start": 47.372,
+"end": 47.484
+},
+{
+"line": 20,
+"word": "got",
+"start": 47.484,
+"end": 47.722
+},
+{
+"line": 20,
+"word": "hit",
+"start": 47.722,
+"end": 47.922
+},
+{
+"line": 20,
+"word": "in",
+"start": 47.922,
+"end": 47.997
+},
+{
+"line": 20,
+"word": "the",
+"start": 47.997,
+"end": 48.122
+},
+{
+"line": 20,
+"word": "engine",
+"start": 48.122,
+"end": 48.622
+},
+{
+"line": 20,
+"word": "aren't",
+"start": 48.622,
+"end": 48.834
+},
+{
+"line": 20,
+"word": "here",
+"start": 48.834,
+"end": 49.047
+},
+{
+"line": 20,
+"word": "to",
+"start": 49.047,
+"end": 49.159
+},
+{
+"line": 20,
+"word": "count.",
+"start": 49.159,
+"end": 49.603
+},
+{
+"line": 21,
+"word": "They",
+"start": 49.743,
+"end": 49.829
+},
+{
+"line": 21,
+"word": "were",
+"start": 49.829,
+"end": 49.954
+},
+{
+"line": 21,
+"word": "looking",
+"start": 49.954,
+"end": 50.279
+},
+{
+"line": 21,
+"word": "at",
+"start": 50.279,
+"end": 50.366
+},
+{
+"line": 21,
+"word": "a",
+"start": 50.366,
+"end": 50.441
+},
+{
+"line": 21,
+"word": "picture",
+"start": 50.441,
+"end": 50.879
+},
+{
+"line": 21,
+"word": "of",
+"start": 50.879,
+"end": 51.016
+},
+{
+"line": 21,
+"word": "everything",
+"start": 51.016,
+"end": 51.554
+},
+{
+"line": 21,
+"word": "that",
+"start": 51.554,
+"end": 51.704
+},
+{
+"line": 21,
+"word": "doesn't",
+"start": 51.704,
+"end": 52.004
+},
+{
+"line": 21,
+"word": "matter.",
+"start": 52.004,
+"end": 52.481
+},
+{
+"line": 22,
+"word": "And",
+"start": 52.621,
+"end": 52.665
+},
+{
+"line": 22,
+"word": "the",
+"start": 52.665,
+"end": 52.79
+},
+{
+"line": 22,
+"word": "answer",
+"start": 52.79,
+"end": 53.202
+},
+{
+"line": 22,
+"word": "was",
+"start": 53.202,
+"end": 53.402
+},
+{
+"line": 22,
+"word": "in",
+"start": 53.402,
+"end": 53.515
+},
+{
+"line": 22,
+"word": "the",
+"start": 53.515,
+"end": 53.602
+},
+{
+"line": 22,
+"word": "part",
+"start": 53.602,
+"end": 53.902
+},
+{
+"line": 22,
+"word": "with",
+"start": 53.902,
+"end": 54.09
+},
+{
+"line": 22,
+"word": "nothing",
+"start": 54.09,
+"end": 54.502
+},
+{
+"line": 22,
+"word": "on",
+"start": 54.502,
+"end": 54.702
+},
+{
+"line": 22,
+"word": "it.",
+"start": 54.702,
+"end": 54.924
+}
+]

@@ -1,0 +1,83 @@
+{
+ "slug": "the_prank_that_shut_down_london",
+ "quiet": [],
+ "cuts": [
+  "22"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "3",
+   "mood": "stop",
+   "flash": true
+  },
+  {
+   "id": "3",
+   "at": "4",
+   "mood": "climb"
+  },
+  {
+   "id": "4",
+   "at": "7",
+   "mood": "chase"
+  },
+  {
+   "id": "5",
+   "at": "8",
+   "mood": "stop"
+  },
+  {
+   "id": "6",
+   "at": "10",
+   "mood": "waltz"
+  },
+  {
+   "id": "7",
+   "at": "11",
+   "mood": "sneaky"
+  },
+  {
+   "id": "8",
+   "at": "13",
+   "mood": "waltz",
+   "fade": 8
+  },
+  {
+   "id": "9",
+   "at": "15",
+   "mood": "climb"
+  },
+  {
+   "id": "10",
+   "at": "16",
+   "mood": "lazy",
+   "fade": 8
+  },
+  {
+   "id": "11",
+   "at": "17",
+   "mood": "climb"
+  },
+  {
+   "id": "12",
+   "at": "19",
+   "mood": "full"
+  },
+  {
+   "id": "13",
+   "at": "20",
+   "mood": "tension"
+  },
+  {
+   "id": "14",
+   "at": "21",
+   "mood": "relief",
+   "fade": 8
+  }
+ ]
+}

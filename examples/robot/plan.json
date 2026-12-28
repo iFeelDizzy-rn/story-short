@@ -1,0 +1,89 @@
+{
+ "slug": "the_robot_that_beat_napoleon",
+ "quiet": [],
+ "cuts": [],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "mood": "calm",
+   "flash": true
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "mystery"
+  },
+  {
+   "id": "4",
+   "at": "5",
+   "mood": "mystery"
+  },
+  {
+   "id": "5",
+   "at": "6",
+   "mood": "stop"
+  },
+  {
+   "id": "6",
+   "at": "7",
+   "mood": "chase"
+  },
+  {
+   "id": "7",
+   "at": "8",
+   "mood": "climb"
+  },
+  {
+   "id": "8",
+   "at": "9",
+   "mood": "sneaky"
+  },
+  {
+   "id": "9",
+   "at": "11",
+   "mood": "tension"
+  },
+  {
+   "id": "10",
+   "at": "13",
+   "mood": "full"
+  },
+  {
+   "id": "11",
+   "at": "14",
+   "mood": "stop"
+  },
+  {
+   "id": "12",
+   "at": "16",
+   "mood": "sneaky"
+  },
+  {
+   "id": "13",
+   "at": "17",
+   "mood": "mystery"
+  },
+  {
+   "id": "14",
+   "at": "18",
+   "mood": "waltz",
+   "fade": 8
+  },
+  {
+   "id": "15",
+   "at": "21",
+   "mood": "stop"
+  },
+  {
+   "id": "16",
+   "at": "23",
+   "mood": "relief"
+  }
+ ]
+}

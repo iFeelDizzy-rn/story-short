@@ -77,6 +77,27 @@ Read this instead of the source. Open a source file only at the named thing. Eve
 | `british`, `emu_major`, `gunners1`, `gunners2` | khaki uniforms: red-band cap; white moustache; slouch hats | any soldiers |
 | `wheatman`, `scot` | brown slouch hat, blue shirt, braces; green tam, white beard, tartan | farmer; puzzled Scotsman |
 | `caesar`, `roman` | brown hair, white toga with purple stripe; same with black hair | ASK FIRST for caesar (main face); any Roman |
+| `extra81`, `alpprince`, `liecht1` - `liecht4` | cream coat, feather hat; crown and burgundy coat; blue uniforms with red band | ASK FIRST for extra81 (main face); parade soldiers |
+| `teacher`, `pupils1` - `pupils4`, `extrakid` | purple dress, bun, glasses; four school kids; kid with blue cap | any school |
+| `flopper`, `leapers1` - `leapers3`, `coach` | sandy hair, white and orange singlet; three athletes; orange cap, moustache, vest | ASK FIRST for flopper (main face); any sport |
+| `radarman`, `radarpal`, `radarboy` | bald with side hair, green tie, glasses; orange sweater; the same person as a child | ASK FIRST for radarman (main face); inventors |
+| `nightace`, `spokesman` | flying cap and moustache; grey suit, parted hair | wartime people |
+| `seaprince`, `seadad` (no crown), `seaprincess`, `season`, `mercs1` - `mercs3`, `diplomat` | navy sweater; pink dress, silver crown; orange vest; dark clothes and head scarves; grey suit and hat | ASK FIRST for seaprince (main face); island family, tough men, officials |
+| `lionman`, `cowmen1`, `cowmen2` | safari hat, vest, goatee; yellow shirt; red dress | ASK FIRST for lionman (main face); cattle farmers |
+| `ulcerdoc`, `docwife`, `patients1` - `patients3` | white shirt, orange tie, glasses; mustard dress; pale people in hospital clothes | ASK FIRST for ulcerdoc (main face) |
+| `norton`, `norton_rich`, `norton_poor`, `editor`, `coppers1` - `coppers3` | blue coat with gold, feather hat; top hat; messy hair; green visor; old police | ASK FIRST for norton (main face); any old city |
+| `verfaker`, `artexperts1` - `artexperts3` | grey hair, painter's smock with spots; three men in fine suits | ASK FIRST for verfaker (main face); museum people |
+| `numberman` | curly hair, purple suit, glasses | ASK FIRST (main face) |
+| `liftman`, `liftman_bare` (hat off) | white beard, dark suit, top hat | ASK FIRST (main face) |
+| `nightwatch`, `operators1` - `operators3` | green uniform, parted hair; headsets | ASK FIRST for nightwatch (main face); control rooms |
+| `fireboss`, `firecrew1` - `firecrew4` | red shirt, braces, brown hat; young men with shoulder bags | ASK FIRST for fireboss (main face) |
+| `mapdoc`, `fogdocs1` - `fogdocs3`, `brewers1` - `brewers3` | brown side whiskers, blue suit; top hats; aprons and moustaches | ASK FIRST for mapdoc (main face); Victorian people |
+| `sweep`, `hoaxlady`, `wagerman`, `wagerpal`, `butcher`, `fishmonger`, `undertaker`, `baker`, `lordmayor` | soot marks; nightcap and pale gown; red suit; blue suit; straw hat; blue cap; black suit; tall white hat; white wig and red robe | ASK FIRST for hoaxlady and wagerman (main faces); street trades |
+| `chessbot`, `littlegeneral`, `boxinventor`, `boxmaster` | wooden face, red cap, green robe; two-pointed hat; powdered wig; braces and goatee | ASK FIRST for chessbot and boxmaster (main faces) |
+| `marines1` - `marines4`, `icemarine`, `supplyman`, `vets1` - `vets3` | helmets and scarves; ice in the beard; headset; old men with medals | cold places, reunions |
+| `astros1` - `astros3`, `rookie`, `flightboss`, `controllers1` - `controllers3` | white suits with open helmet ring; young man with headset; yellow hair and vest; headsets | ASK FIRST for rookie (main face); any space story |
+| `towermen1` - `towermen4`, `towerguard`, `waiter` | hard hats, glasses or moustache; blue and red uniform; bow tie | builders, Italy |
+| `warking`, `shipwright`, `shipadmiral`, `bighats1` - `bighats3` | crown, gold coat, collar; flat cap, apron; navy coat; wide hats with feathers | ASK FIRST for warking and shipwright (main faces); 1600s people |
 | `pirates1` - `pirates3`, `pirate_cap` | spotted bandanas: eye patch and stripes, moustache and green, young and yellow; captain with white beard | any pirates |
 | `sculptor` | spiky brown hair, white apron | ASK FIRST (main face); any young craftsman |
 | `artfriend`, `artdealer`, `cardinal` | green beret with feather; yellow beret, goatee, purple; red cap and robe | Renaissance people |
@@ -171,6 +192,9 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 **Cards** (props.ts): `emu(pen, {run, flip, shut, mad, medal, peck, open})`, `dogSit(pen, {ear, sad, tongue, look})`, `puff`, `note` (music), `spark`, `star5(on)`, `billCard`, `ticket`, `sheetCard({pic, seal, tick, n})`, `mobile(ring)`, `rays`.
 **Props of the second ten-film batch** (`src/props2.ts`, `import * as Q from "./props2"`). Solid: `car(colour)` 3.6 m, nose -x; `RubberTank` (`.air(0..1, wobble)`, `.bend(gun)`), `stoneBridge()`, `cactus`, `dino()`, `stand()` lemonade stand, `cave()`, `shelves(heights, width, colour, z)`, `boat()`, `pillars(xs, h, z)`, `CutHouse` (`.top` lifts off), `claw()` machine, `scales()`, `heap(n, dx, dy)` positions of a pile.
 **Cards** (props2.ts): `bird(pen, {peck, blink, crow, flip, open, white})` pigeon or crow, `hen(pen, {step, head, flip, shock})` (no head unless `head: true`), `goldMedal`, `jar`, `pudding`, `barcode`, `dinner`, `toyPlane`, `cupid`, `jeans`, `swap` (road sign), `milk`, `undies`, `carFront` (driver sits behind the glass), `jug`, `stone`, `scarecrow`, `missile`, `aimScreen`, `bear`, `pram`, `baby`, `grave`, `fire(k)`, `sack`, `parcel`, `cushion`, `horn`. `T(pen, x, y, size, painter, turn)` draws one card inside another. Exact calls: grep the name in `examples/*/shots.ts`.
+**Even shorter: `tell()`** in `src/tell.ts` (all twenty films of the third batch use it; about half the text of `scene()`). A shot is `"id line mood light [flash|fade8|quiet]": (t) => { ... }` and `python scripts/plan_from_shots.py <slug>` makes `plan.json` and `SHOTPLAN.md` from those keys and the `// description` line above each, and lists cue words that are not in the script. Copy the import block from the top of `examples/petrov/shots.ts`. Inside: `t.set(places...)`, `t.cam(eye y, distance, look y, { to: ["4:word", y, distance, look y] })`, `t.who(OUTFIT, [["", x, z, "smile R hips"], ["4:word", x, z, "shock oops"]], size)`, `t.card(picture, size, [["4:word", x, y, z, scale, turn, frames]])`, `t.obj(solid, same keys)`, `t.many(...)`, `t.cut("4:word")`, `t.run((f) => ...)`. Times: `""` from the start, `"4:word"`, `"4:word+6"`, `"+20"` after the shot starts. Words for people: an expression (neutral stern grin laugh whistle nervous shock relief dazed pained smile smile_closed lick), arms (hang hips up beg cross hold shrug oops point pointL carry chin salute raise read belly low ears eyes push phone nose), `L R F` turn, `lookL lookR`, `sit`, `run`, `y0.3`, `rot-88`, and movements nod shiver hop sway wave work clap talk pant cheer shake march. People walk by themselves when x or z changes.
+**Props of the third batch** (`src/props3.ts`, `import * as X from "./props3"`). Solid: `seaFort`, `FortDeck` (`.d` hatch), `heli`, `rotor`, `LiftRig(h).at(y)` open elevator, `ChessBox`, `Closet`, `PumpG` (`.h` handle), `pisa` (lean with rotation.z), `rocket`, `capsule`, `console3(n)`, `vasa` warship, `cannonG`, `pianoG`, `ovenG`, `bigOven`, `smallOven`, `tubeRig`, `easel`, `cell` bars, `doorG`, `hut`, `fenceG`, `lampPost`, `gate`, `busIn`, `peaks` mountains, `stands` crowd, `track`, `jumpRig`, `mat`, `counter`, `crate`, `stool`, `B([[w, h, d, x, y, z, colour]])`.
+**Cards** (props3.ts): `lion`, `antelope`, `cowButt(mark)`, `cowSide`, `goat`, `piglet`, `carrot`, `carrotPlate`, `cakePic`, `jarPic`, `glassPic`, `mugPic`, `soupPic`, `chocBar(melt)`, `popcornBag`, `kernel`, `eggPic`, `splat`, `pizzaBox`, `fishPic`, `meatPic`, `sweets`, `candyBowl`, `letterPic`, `pagePic`, `paperPic` newspaper, `passport`, `flagPic`, `umbrella(open)`, `axePic`, `matchPic`, `candlePic`, `flame`, `keyPic`, `penPic`, `ropePic`, `crownPic`, `badgePic`, `moneyPic`, `bomber(holes)`, `sidePlane`, `radarPic`, `warMap`, `screenPic`, `tvPic`, `phonePic`, `siren`, `microView`, `streetMap(n)`, `paintingPic`, `ulcerPic`, `dottedMap`, `waves`, `boltPic`, `dustPuff`, `splash`, `cloudy`, `steam`, `shadeGlow`, `zipX`, `tickPic`, `bubbleOf`, `tally`, `bookPic`, `gumPic`, `flakes`, `confetti`, `gauge`, `digPic`, `brakePic`, `shipCut`, `statuePic`, `nuke`, `coffinPic`. Exact calls: grep the name in `examples/*/shots.ts`.
 **Shortest way to write a shot:** `class S1 extends Act` (stages.ts): `this.w(OUTFIT)` person, `this.c(w, h, size)` card, `this.g(place)`; in `play(f, cam)`: `this.light("day|golden|warm|night|storm|red|cool")`, `this.v(place)`, `this.a(f, cam, person, x, z, {...})`, `this.lie(...)`, arm poses in `ARMS`. Everything not placed in a frame is hidden, so hard cuts inside a shot are free.
 **Water:** `waterMat("day" or "golden" or "mud")` with `ring()` ripples and `hull()` foam round boats.
 **Textures** (`look/paint.ts`) nobody has used in a film yet, handy for towns: `facadeHD`, `brick`, `roofHD(colour)`, `cobbleHD`, `stoneHD`, `planksHD`, `beamHD`.
@@ -261,6 +285,27 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 | Crowd of animals over a hill, then bursts apart | emu `2`, `10` | wide; from above | 0 |
 | Marbles: neat pile, then everywhere | emu `8`, `9` | 6 m, looking down | 1 |
 | Pile grows until he sits on top | hostage `4` | 6 m | 3 |
+| Alarm: dots appear on a map one by one | petrov `4`, `5` | medium | 1 |
+| Count people walking past, one too many | eighty `1` | medium | 1 to 9 |
+| Jump over a bar, slow bend above it | jumper `1`, `4`, `10` | medium | 1 |
+| Machine shrinks step by step | candy `14` | medium | 1 |
+| Blanket falls, the secret glows | carrot `7` | medium | 1 |
+| Someone slides down a rope | fort `15` | medium | 2 |
+| Animal turns round and looks at the hunter | cows `6`, `10` | medium | 0 |
+| Door closed, then light pours out | doctor `10` | medium | 1 to 3 |
+| Same action answered by the empty bench | emperor `8` | medium | 1 to 3 |
+| Recipe in four steps at one table | forger `9` | medium | 1 |
+| Dots spread over a picture, gaps get circled | holes `4`, `6` | wall | 1 |
+| Rope is cut, platform holds | lift `7` - `10` | medium | 2 to 5 |
+| Seen from above: fire splits round a black spot | match `9` | flat | 0 |
+| Marks crowd round one spot of a map | pump `6` | wall | 0 |
+| One delivery, then a thousand | hoax `8` | medium | 1 to 2 |
+| Two doors, someone slides behind them | robot `14`, `15` | medium | 1 to 2 |
+| Soft in the hand, frozen hard outside | rolls `12` | medium | 1 |
+| Rocket hit by lightning twice | moon `1` | wide | 0 |
+| One switch in a wall of switches | moon `14` | medium | 1 |
+| Ground cut open, high side sinks | tower2 `9` | flat | 0 |
+| Weight on top tips it over, first boy, then ship | vasa `10`, `11` | medium, flat | 2, 0 |
 | Two parcels, only one is carried carefully | hostage `9` | 6.2 m | 1 |
 | Statue made dirty, buried, dug up | cupid `4` - `6` | medium | 1 to 3 |
 | Same thing twice, price jumps | cupid `7`, `8` | medium | 1 |
@@ -328,3 +373,23 @@ fxkit (`from fxkit import *`, includes studio): `ding`, `rustle`, `thud`, `crowd
 | `examples/sweden` | The Night a Country Switched Sides (Sweden, 1967), 60 s | same, 13 shots written with `scene()` |
 | `examples/prank` | The Prank That Lasted Ten Years (Toronto, 1926), 59 s | same, 12 shots written with `scene()` |
 | `examples/ghost` | The Army Made of Balloons (Ghost Army, 1944), 60 s | same, 15 shots written with `scene()` |
+| `examples/petrov` | The Man Who Did Nothing (Soviet bunker, 1983), 55 s | same, 13 shots written with `tell()` |
+| `examples/eighty` | The Army That Came Back Bigger (Liechtenstein, 1866), 55 s | same, 17 shots written with `tell()` |
+| `examples/jumper` | The Boy Who Jumped Backwards (high jump, 1968), 58 s | same, 15 shots written with `tell()` |
+| `examples/candy` | The Candy Bar That Changed Your Kitchen (microwave oven, 1945), 59 s | same, 15 shots written with `tell()` |
+| `examples/carrot` | The Carrot That Hid a Secret (Britain, 1940), 58 s | same, 14 shots written with `tell()` |
+| `examples/fort` | The Country the Size of a House (Sealand, 1967), 62 s | same, 16 shots written with `tell()` |
+| `examples/cows` | The Cows with Eyes on Their Butts (Botswana), 52 s | same, 13 shots written with `tell()` |
+| `examples/doctor` | The Doctor Who Drank the Disease (Australia, 1984), 61 s | same, 16 shots written with `tell()` |
+| `examples/emperor` | The Emperor of America (San Francisco, 1859), 63 s | same, 18 shots written with `tell()` |
+| `examples/forger` | The Forger Who Had to Prove It (Netherlands, 1945), 63 s | same, 16 shots written with `tell()` |
+| `examples/holes` | The Holes That Weren't There (bombers, 1943), 56 s | same, 14 shots written with `tell()` |
+| `examples/lift` | The Man Who Cut His Own Rope (elevator brake, 1854), 58 s | same, 15 shots written with `tell()` |
+| `examples/match` | The Man Who Fought Fire with a Match (Montana, 1949), 56 s | same, 15 shots written with `tell()` |
+| `examples/pump` | The Map That Found a Killer (London, 1854), 53 s | same, 14 shots written with `tell()` |
+| `examples/hoax` | The Prank That Shut Down London (1810), 61 s | same, 14 shots written with `tell()` |
+| `examples/robot` | The Robot That Beat Napoleon (chess machine, 1809), 58 s | same, 16 shots written with `tell()` |
+| `examples/rolls` | The Soldiers Who Asked for Candy (Korea, 1950), 62 s | same, 14 shots written with `tell()` |
+| `examples/moon` | The Switch That Saved the Moon (Apollo 12, 1969), 62 s | same, 17 shots written with `tell()` |
+| `examples/tower2` | The Tower They Fixed by Digging (Pisa, 1990s), 56 s | same, 13 shots written with `tell()` |
+| `examples/vasa` | The Warship That Lasted Twenty Minutes (Stockholm, 1628), 59 s | same, 15 shots written with `tell()` |

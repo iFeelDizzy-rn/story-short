@@ -1,0 +1,98 @@
+{
+ "slug": "the_switch_that_saved_the_moon",
+ "quiet": [],
+ "cuts": [
+  "5"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "mood": "calm",
+   "flash": true
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "chase"
+  },
+  {
+   "id": "4",
+   "at": "4",
+   "mood": "tension"
+  },
+  {
+   "id": "5",
+   "at": "6",
+   "mood": "stop"
+  },
+  {
+   "id": "6",
+   "at": "7",
+   "mood": "mystery"
+  },
+  {
+   "id": "7",
+   "at": "8",
+   "mood": "sneaky"
+  },
+  {
+   "id": "8",
+   "at": "10",
+   "mood": "mystery"
+  },
+  {
+   "id": "9",
+   "at": "11",
+   "mood": "lazy",
+   "fade": 8
+  },
+  {
+   "id": "10",
+   "at": "13",
+   "mood": "climb"
+  },
+  {
+   "id": "11",
+   "at": "16",
+   "mood": "stop"
+  },
+  {
+   "id": "12",
+   "at": "17",
+   "mood": "waltz",
+   "fade": 8
+  },
+  {
+   "id": "13",
+   "at": "19",
+   "mood": "mystery"
+  },
+  {
+   "id": "14",
+   "at": "22",
+   "mood": "tension"
+  },
+  {
+   "id": "15",
+   "at": "23",
+   "mood": "full"
+  },
+  {
+   "id": "16",
+   "at": "24",
+   "mood": "climb"
+  },
+  {
+   "id": "17",
+   "at": "25",
+   "mood": "relief",
+   "fade": 8
+  }
+ ]
+}

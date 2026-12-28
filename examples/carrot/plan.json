@@ -1,0 +1,83 @@
+{
+ "slug": "the_carrot_that_hid_a_secret",
+ "quiet": [],
+ "cuts": [
+  "1:lie"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "mood": "calm",
+   "flash": true
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "stop"
+  },
+  {
+   "id": "4",
+   "at": "4",
+   "mood": "chase"
+  },
+  {
+   "id": "5",
+   "at": "6",
+   "mood": "mystery"
+  },
+  {
+   "id": "6",
+   "at": "8",
+   "mood": "stop"
+  },
+  {
+   "id": "7",
+   "at": "10",
+   "mood": "sneaky"
+  },
+  {
+   "id": "8",
+   "at": "13",
+   "mood": "waltz",
+   "fade": 8
+  },
+  {
+   "id": "9",
+   "at": "16",
+   "mood": "sneaky"
+  },
+  {
+   "id": "10",
+   "at": "17",
+   "mood": "lazy"
+  },
+  {
+   "id": "11",
+   "at": "19",
+   "mood": "chase",
+   "fade": 8
+  },
+  {
+   "id": "12",
+   "at": "20:carrot",
+   "mood": "stop"
+  },
+  {
+   "id": "13",
+   "at": "22",
+   "mood": "full"
+  },
+  {
+   "id": "14",
+   "at": "23",
+   "mood": "relief",
+   "fade": 8
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "the_map_that_found_a_killer",
+ "quiet": [],
+ "cuts": [
+  "6:draws"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "mood": "lazy",
+   "flash": true
+  },
+  {
+   "id": "3",
+   "at": "4",
+   "mood": "stop"
+  },
+  {
+   "id": "4",
+   "at": "5",
+   "mood": "mystery"
+  },
+  {
+   "id": "5",
+   "at": "6",
+   "mood": "climb"
+  },
+  {
+   "id": "6",
+   "at": "7",
+   "mood": "mystery"
+  },
+  {
+   "id": "7",
+   "at": "9",
+   "mood": "waltz"
+  },
+  {
+   "id": "8",
+   "at": "10",
+   "mood": "mystery"
+  },
+  {
+   "id": "9",
+   "at": "11",
+   "mood": "stop"
+  },
+  {
+   "id": "10",
+   "at": "13",
+   "mood": "waltz",
+   "fade": 8
+  },
+  {
+   "id": "11",
+   "at": "16",
+   "mood": "stop"
+  },
+  {
+   "id": "12",
+   "at": "20",
+   "mood": "tension"
+  },
+  {
+   "id": "13",
+   "at": "21",
+   "mood": "relief"
+  },
+  {
+   "id": "14",
+   "at": "22",
+   "mood": "lazy",
+   "fade": 8
+  }
+ ]
+}

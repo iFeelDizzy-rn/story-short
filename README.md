@@ -40,6 +40,26 @@ A Claude Code skill that turns a short script into a vertical cartoon story vide
 | `examples/sweden/` | "The Night a Country Switched Sides" |
 | `examples/prank/` | "The Prank That Lasted Ten Years" |
 | `examples/ghost/` | "The Army Made of Balloons" |
+| `examples/petrov/` | "The Man Who Did Nothing" |
+| `examples/eighty/` | "The Army That Came Back Bigger" |
+| `examples/jumper/` | "The Boy Who Jumped Backwards" |
+| `examples/candy/` | "The Candy Bar That Changed Your Kitchen" |
+| `examples/carrot/` | "The Carrot That Hid a Secret" |
+| `examples/fort/` | "The Country the Size of a House" |
+| `examples/cows/` | "The Cows with Eyes on Their Butts" |
+| `examples/doctor/` | "The Doctor Who Drank the Disease" |
+| `examples/emperor/` | "The Emperor of America" |
+| `examples/forger/` | "The Forger Who Had to Prove It" |
+| `examples/holes/` | "The Holes That Weren't There" |
+| `examples/lift/` | "The Man Who Cut His Own Rope" |
+| `examples/match/` | "The Man Who Fought Fire with a Match" |
+| `examples/pump/` | "The Map That Found a Killer" |
+| `examples/hoax/` | "The Prank That Shut Down London" |
+| `examples/robot/` | "The Robot That Beat Napoleon" |
+| `examples/rolls/` | "The Soldiers Who Asked for Candy" |
+| `examples/moon/` | "The Switch That Saved the Moon" |
+| `examples/tower2/` | "The Tower They Fixed by Digging" |
+| `examples/vasa/` | "The Warship That Lasted Twenty Minutes" |
 | `scripts/` | start a new film; save new characters and places to the library |
 
 ## Install

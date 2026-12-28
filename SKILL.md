@@ -122,3 +122,8 @@ Post chain, light, ink and lens live in `src/Film.tsx` and `src/look/`: leave th
 - `sailShip` sails turn black when the ship turns away from the light: give them a little `emissive` (hostage `12`).
 - Join films ONE at a time (`assemble.py` needs several GB). "wrong length" in `check.py` after a "Memory allocation" line in the join log means: join again, the shots are fine.
 - Someone behind a desk, car door or counter: raise them 0.15 to 0.45 m so the face clears the edge.
+- Cheapest way for a batch: `tell()` (LIBRARY.md). Share one `tell.ts`, `cast.ts` and `props3.ts` between the films and copy them in before rendering.
+- `tell()`: a person or card whose first key names a word is hidden until that word. To swap a picture or a person in place, end the old one with scale 0 (person: `y-9`) and give the new one 1 frame, or it visibly grows.
+- A person waiting outside the picture needs time to walk in: start the walk with `"+1"`, and never begin the first shot of a film with an empty stage.
+- A flat glow or a strip of grass that reaches the ground is cut off in a straight line: keep its lower edge above the ground, or bring it near the camera so the edge falls below the picture.
+- A door must start opening about 15 frames before the word on which somebody stands in it.
