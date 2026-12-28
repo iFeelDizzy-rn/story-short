@@ -1,0 +1,74 @@
+{
+ "slug": "the_man_who_took_london_bridge_home",
+ "quiet": [
+  "10"
+ ],
+ "cuts": [
+  "7:bought",
+  "16:ship",
+  "16:and"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "mystery"
+  },
+  {
+   "id": "3",
+   "at": "4",
+   "mood": "sneaky"
+  },
+  {
+   "id": "4",
+   "at": "6",
+   "mood": "waltz"
+  },
+  {
+   "id": "5",
+   "at": "9",
+   "mood": "lazy"
+  },
+  {
+   "id": "6",
+   "at": "12",
+   "mood": "full"
+  },
+  {
+   "id": "7",
+   "at": "15",
+   "mood": "waltz"
+  },
+  {
+   "id": "8",
+   "at": "16",
+   "mood": "climb"
+  },
+  {
+   "id": "9",
+   "at": "17",
+   "mood": "mystery"
+  },
+  {
+   "id": "10",
+   "at": "18",
+   "mood": "stop"
+  },
+  {
+   "id": "11",
+   "at": "19",
+   "mood": "full"
+  },
+  {
+   "id": "12",
+   "at": "20",
+   "mood": "relief"
+  }
+ ]
+}

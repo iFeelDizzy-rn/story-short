@@ -1,0 +1,89 @@
+{
+ "slug": "the_army_made_of_balloons",
+ "quiet": [
+  "5"
+ ],
+ "cuts": [
+  "4:picked",
+  "9",
+  "12"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "calm"
+  },
+  {
+   "id": "3",
+   "at": "4",
+   "mood": "waltz"
+  },
+  {
+   "id": "4",
+   "at": "5",
+   "mood": "climb"
+  },
+  {
+   "id": "5",
+   "at": "6",
+   "mood": "stop"
+  },
+  {
+   "id": "6",
+   "at": "8",
+   "mood": "sneaky"
+  },
+  {
+   "id": "7",
+   "at": "10",
+   "mood": "waltz"
+  },
+  {
+   "id": "8",
+   "at": "11",
+   "mood": "mystery"
+  },
+  {
+   "id": "9",
+   "at": "13",
+   "mood": "lazy"
+  },
+  {
+   "id": "10",
+   "at": "16",
+   "mood": "climb"
+  },
+  {
+   "id": "11",
+   "at": "18",
+   "mood": "tension"
+  },
+  {
+   "id": "12",
+   "at": "20",
+   "mood": "full"
+  },
+  {
+   "id": "13",
+   "at": "21",
+   "mood": "relief"
+  },
+  {
+   "id": "14",
+   "at": "22",
+   "mood": "calm"
+  },
+  {
+   "id": "15",
+   "at": "23",
+   "mood": "deep"
+  }
+ ]
+}

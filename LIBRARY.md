@@ -76,6 +76,22 @@ Read this instead of the source. Open a source file only at the named thing. Eve
 | `spy`, `greyman` | brown hat, glasses, tan suit; plain grey uniform with monocle, NO symbols | ASK FIRST for the spy (main face); grey officer |
 | `british`, `emu_major`, `gunners1`, `gunners2` | khaki uniforms: red-band cap; white moustache; slouch hats | any soldiers |
 | `wheatman`, `scot` | brown slouch hat, blue shirt, braces; green tam, white beard, tartan | farmer; puzzled Scotsman |
+| `caesar`, `roman` | brown hair, white toga with purple stripe; same with black hair | ASK FIRST for caesar (main face); any Roman |
+| `pirates1` - `pirates3`, `pirate_cap` | spotted bandanas: eye patch and stripes, moustache and green, young and yellow; captain with white beard | any pirates |
+| `sculptor` | spiky brown hair, white apron | ASK FIRST (main face); any young craftsman |
+| `artfriend`, `artdealer`, `cardinal` | green beret with feather; yellow beret, goatee, purple; red cap and robe | Renaissance people |
+| `chemist`, `labboss` | bald on top, glasses, moustache, lab coat, bow tie; grey hair, brown suit | ASK FIRST for chemist (main face); any lab |
+| `oldprofs1`, `oldprofs2` | white beard, blue suit; white hair and moustache, green suit | any old professors, grandfathers |
+| `troop` | plain grey uniform and helmet, NO symbols | any enemy soldiers |
+| `tycoon` | white cowboy hat, cream suit, red tie | ASK FIRST (main face); any western rich man |
+| `farmer45` | straw hat, red shirt, blue dungarees | ASK FIRST (main face); any farmer |
+| `birdprof` | brown hair, glasses, tweed suit, bow tie | ASK FIRST (main face); any scientist |
+| `generals1` - `generals3`, `gi1` - `gi4` | olive caps and jackets; olive helmets with strap | officers and soldiers, no symbols |
+| `artists1` - `artists3` | olive jackets with paint spots: red beret, blue beret, orange curls | soldier painters, any artists |
+| `puddingman`, `cashier` | glasses, mustard shirt, blue tie; dark ponytail, red dungarees | ASK FIRST for puddingman (main face) |
+| `sven` | fair hair, blue suit | any Scandinavian, driver |
+| `pranklawyer` | black top hat, white side hair, black suit, red bow tie | ASK FIRST (main face); any showman, rich joker |
+| `listener` | dark green hat and suit, goatee | any spy in the background |
 
 Ready-made period people in `src/look/toon.ts`: `KID`, `PARENT`, `townsfolk(v)`, `soldier(v)`, `RIFLEMAN`, `OFFICER` (1830s).
 
@@ -153,6 +169,8 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 **The shortest way to write a shot, and the cheapest:** `scene(id, light, (s) => { make things once; return (f, u) => { play }; })` in `src/scene.ts` (f = film frame, u = frame inside the shot). Make: `s.w(OUTFIT, size)` person, `s.ws([...])`, `s.c(w, h, size)` card, `s.cs(n, w, h, size)`, `s.g(place or group)`. Play: `s.v(places)` shows them, `s.cam(eye y, distance, look y, { blur, x, from, shake })`, `s.p(person, x, z, { facing, look, expr, arms, mode }, floor y)`, `s.d(card, key, draw, x, y, z, scale, turn)` (redraws when the key changes), `s.in(frame)` pop-in, `s.q("4:word")` frame of a word, `s.cut("4:word")` hard cut, `s.light(...)`, `s.backdrop(colour)`. Hands: `H(lx, ly, rx, ry)`, ready poses `HANG HIPS UP BEG CROSS HOLD SHRUG OOPS`, `WALK(f, dir)`, `RUN(f, dir)`, `fly(from, to, q, bow)`. Best example: `examples/shed/shots.ts`.
 **Props of the ten-film batch** (`src/props.ts`): builders `bx(group, [[w, h, d, x, y bottom, z, colour]])`, `cy` (cylinders), `wh` (wheels); `sea(colour, sand z?)`, `palm`, `island(r, seed)`, `Train`, `rails`, `Levers(n)`, `trolley`, `block(w, h, d, colour, {shop})` town house, `Hotel1861`, `Jet(gear)`, `Truck(colour)`, `lewis()` gun, `Warship` (`.green` = leaf disguise), `Shed().open(k)`, `iceVan(colour)`, `sailShip()`, `Bunch(n)` weather balloons, `lawnChair()`.
 **Cards** (props.ts): `emu(pen, {run, flip, shut, mad, medal, peck, open})`, `dogSit(pen, {ear, sad, tongue, look})`, `puff`, `note` (music), `spark`, `star5(on)`, `billCard`, `ticket`, `sheetCard({pic, seal, tick, n})`, `mobile(ring)`, `rays`.
+**Props of the second ten-film batch** (`src/props2.ts`, `import * as Q from "./props2"`). Solid: `car(colour)` 3.6 m, nose -x; `RubberTank` (`.air(0..1, wobble)`, `.bend(gun)`), `stoneBridge()`, `cactus`, `dino()`, `stand()` lemonade stand, `cave()`, `shelves(heights, width, colour, z)`, `boat()`, `pillars(xs, h, z)`, `CutHouse` (`.top` lifts off), `claw()` machine, `scales()`, `heap(n, dx, dy)` positions of a pile.
+**Cards** (props2.ts): `bird(pen, {peck, blink, crow, flip, open, white})` pigeon or crow, `hen(pen, {step, head, flip, shock})` (no head unless `head: true`), `goldMedal`, `jar`, `pudding`, `barcode`, `dinner`, `toyPlane`, `cupid`, `jeans`, `swap` (road sign), `milk`, `undies`, `carFront` (driver sits behind the glass), `jug`, `stone`, `scarecrow`, `missile`, `aimScreen`, `bear`, `pram`, `baby`, `grave`, `fire(k)`, `sack`, `parcel`, `cushion`, `horn`. `T(pen, x, y, size, painter, turn)` draws one card inside another. Exact calls: grep the name in `examples/*/shots.ts`.
 **Shortest way to write a shot:** `class S1 extends Act` (stages.ts): `this.w(OUTFIT)` person, `this.c(w, h, size)` card, `this.g(place)`; in `play(f, cam)`: `this.light("day|golden|warm|night|storm|red|cool")`, `this.v(place)`, `this.a(f, cam, person, x, z, {...})`, `this.lie(...)`, arm poses in `ARMS`. Everything not placed in a frame is hidden, so hard cuts inside a shot are free.
 **Water:** `waterMat("day" or "golden" or "mud")` with `ring()` ripples and `hull()` foam round boats.
 **Textures** (`look/paint.ts`) nobody has used in a film yet, handy for towns: `facadeHD`, `brick`, `roofHD(colour)`, `cobbleHD`, `stoneHD`, `planksHD`, `beamHD`.
@@ -242,6 +260,28 @@ Slots: `behindHead`, `preFace` (under the face: hair, beard), `headgear`, `postF
 | Paper people pinned up, one falls | spy `6`, `7` | 6.5 m | 1 |
 | Crowd of animals over a hill, then bursts apart | emu `2`, `10` | wide; from above | 0 |
 | Marbles: neat pile, then everywhere | emu `8`, `9` | 6 m, looking down | 1 |
+| Pile grows until he sits on top | hostage `4` | 6 m | 3 |
+| Two parcels, only one is carried carefully | hostage `9` | 6.2 m | 1 |
+| Statue made dirty, buried, dug up | cupid `4` - `6` | medium | 1 to 3 |
+| Same thing twice, price jumps | cupid `7`, `8` | medium | 1 |
+| Thing dissolves in a jar, still there as a ghost | gold `6`, `8`, `9` | close | 1 |
+| Wall of jars while years pass outside | gold `10`, `11` | medium | 1 |
+| Camera pulls back: nobody lives here | bridge `4` | 6 m to 30 m | 1 |
+| Boring stand, dinosaur lands, queue | bridge `5`, `6` | medium | 1 to 6 |
+| Shadow of an axe, nothing shown | chicken `3` | wall | 1 |
+| House cut open, the top flies away | chicken `6`, `8` | flat | 0 |
+| Bird pecks a screen and steers | pigeon `6`, `8` | medium | 0 |
+| Claw machine nudges to the middle | pigeon `5` | medium | 1 |
+| Seesaw: small thing outweighs the big one | pudding `6` | medium | 0 |
+| Peeling race against an hourglass | pudding `9` | medium | 1 |
+| Two rows of cars change sides | sweden `1` | wide | 0 |
+| Driver seen through the windscreen | sweden `2`, `7`, `11` | flat fronts | 1 to 4 |
+| Full cup carried carefully, other one spills | sweden `9`, `10` | medium | 1 |
+| Bait on the pavement, eyes in the bush | prank `7` | medium | 1 to 3 |
+| Shelves fill up with babies | prank `11` | wall | 1 to 4 |
+| Heavy thing turns out to be a balloon | ghost `1`, `2`, `6`, `14` | wide | 2 to 4 |
+| Three people become an army of cut-outs | ghost `4`, `10` | wide pull back | 3 |
+| Crow afraid of a scarecrow | ghost `8`, `9` | medium | 0 |
 
 `src/people.ts` has `Who` (a character with its shadow in one line), `hold`, `talk` and `sway`: import them from there. `examples/eiffel/shots.ts` also has `Who` (a character with its shadow in one line), `hold`, `holdPaper` and `talk`.
 
@@ -278,3 +318,13 @@ fxkit (`from fxkit import *`, includes studio): `ding`, `rustle`, `thud`, `crowd
 | `examples/ship` | The Ship That Became an Island (Java Sea, 1942), 54 s | same, 13 shots written with `scene()` |
 | `examples/spy` | The Spy Who Made Everyone Up (Garbo, 1941-44), 65 s | same, 12 shots written with `scene()` |
 | `examples/emu` | The War Against Birds (Emu War, 1932), 59 s | same, 13 shots written with `scene()` |
+| `examples/hostage` | The Worst Hostage Ever (young Julius Caesar, 75 BC), 58 s | same, 14 shots written with `scene()` |
+| `examples/cupid` | The Fake That Made Michelangelo (Rome, 1496), 58 s | same, 13 shots written with `scene()` |
+| `examples/gold` | The Gold Hidden in Plain Sight (Copenhagen, 1940), 56 s | same, 13 shots written with `scene()` |
+| `examples/bridge` | The Man Who Took London Bridge Home (Arizona, 1968), 55 s | same, 12 shots written with `scene()` |
+| `examples/chicken` | The Chicken Who Lost His Head (Colorado, 1945), 57 s | same, 12 shots written with `scene()` |
+| `examples/pigeon` | The Pigeon Who Flew a Missile (1940s), 60 s | same, 13 shots written with `scene()` |
+| `examples/pudding` | The Man Who Bought Too Much Pudding (1999), 61 s | same, 13 shots written with `scene()` |
+| `examples/sweden` | The Night a Country Switched Sides (Sweden, 1967), 60 s | same, 13 shots written with `scene()` |
+| `examples/prank` | The Prank That Lasted Ten Years (Toronto, 1926), 59 s | same, 12 shots written with `scene()` |
+| `examples/ghost` | The Army Made of Balloons (Ghost Army, 1944), 60 s | same, 15 shots written with `scene()` |

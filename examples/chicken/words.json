@@ -1,0 +1,1280 @@
+[
+{
+"line": 1,
+"word": "This",
+"start": 0.03,
+"end": 0.219
+},
+{
+"line": 1,
+"word": "chicken",
+"start": 0.219,
+"end": 0.606
+},
+{
+"line": 1,
+"word": "lost",
+"start": 0.606,
+"end": 0.944
+},
+{
+"line": 1,
+"word": "his",
+"start": 0.944,
+"end": 1.106
+},
+{
+"line": 1,
+"word": "head,",
+"start": 1.106,
+"end": 1.531
+},
+{
+"line": 1,
+"word": "and",
+"start": 1.631,
+"end": 1.744
+},
+{
+"line": 1,
+"word": "then",
+"start": 1.744,
+"end": 1.969
+},
+{
+"line": 1,
+"word": "lived",
+"start": 1.969,
+"end": 2.306
+},
+{
+"line": 1,
+"word": "for",
+"start": 2.306,
+"end": 2.431
+},
+{
+"line": 1,
+"word": "another",
+"start": 2.431,
+"end": 2.831
+},
+{
+"line": 1,
+"word": "year",
+"start": 2.831,
+"end": 3.044
+},
+{
+"line": 1,
+"word": "and",
+"start": 3.044,
+"end": 3.144
+},
+{
+"line": 1,
+"word": "a",
+"start": 3.144,
+"end": 3.206
+},
+{
+"line": 1,
+"word": "half.",
+"start": 3.206,
+"end": 3.641
+},
+{
+"line": 2,
+"word": "You",
+"start": 3.781,
+"end": 3.872
+},
+{
+"line": 2,
+"word": "see,",
+"start": 3.872,
+"end": 4.11
+},
+{
+"line": 2,
+"word": "it's",
+"start": 4.185,
+"end": 4.385
+},
+{
+"line": 2,
+"word": "nineteen",
+"start": 4.385,
+"end": 4.947
+},
+{
+"line": 2,
+"word": "forty-five,",
+"start": 4.947,
+"end": 5.71
+},
+{
+"line": 2,
+"word": "and",
+"start": 5.785,
+"end": 5.897
+},
+{
+"line": 2,
+"word": "a",
+"start": 5.897,
+"end": 5.972
+},
+{
+"line": 2,
+"word": "farmer",
+"start": 5.972,
+"end": 6.385
+},
+{
+"line": 2,
+"word": "goes",
+"start": 6.385,
+"end": 6.635
+},
+{
+"line": 2,
+"word": "out",
+"start": 6.635,
+"end": 6.835
+},
+{
+"line": 2,
+"word": "to",
+"start": 6.835,
+"end": 6.935
+},
+{
+"line": 2,
+"word": "get",
+"start": 6.935,
+"end": 7.11
+},
+{
+"line": 2,
+"word": "dinner.",
+"start": 7.11,
+"end": 7.466
+},
+{
+"line": 3,
+"word": "His",
+"start": 7.606,
+"end": 7.71
+},
+{
+"line": 3,
+"word": "mother-in-law's",
+"start": 7.71,
+"end": 8.31
+},
+{
+"line": 3,
+"word": "coming",
+"start": 8.31,
+"end": 8.56
+},
+{
+"line": 3,
+"word": "over,",
+"start": 8.56,
+"end": 8.935
+},
+{
+"line": 3,
+"word": "so",
+"start": 9.01,
+"end": 9.173
+},
+{
+"line": 3,
+"word": "it",
+"start": 9.173,
+"end": 9.26
+},
+{
+"line": 3,
+"word": "has",
+"start": 9.26,
+"end": 9.485
+},
+{
+"line": 3,
+"word": "to",
+"start": 9.485,
+"end": 9.573
+},
+{
+"line": 3,
+"word": "be",
+"start": 9.573,
+"end": 9.71
+},
+{
+"line": 3,
+"word": "good.",
+"start": 9.71,
+"end": 10.08
+},
+{
+"line": 4,
+"word": "He",
+"start": 10.22,
+"end": 10.276
+},
+{
+"line": 4,
+"word": "picks",
+"start": 10.276,
+"end": 10.538
+},
+{
+"line": 4,
+"word": "a",
+"start": 10.538,
+"end": 10.638
+},
+{
+"line": 4,
+"word": "chicken,",
+"start": 10.638,
+"end": 11.051
+},
+{
+"line": 4,
+"word": "swings",
+"start": 11.138,
+"end": 11.563
+},
+{
+"line": 4,
+"word": "the",
+"start": 11.563,
+"end": 11.713
+},
+{
+"line": 4,
+"word": "axe,",
+"start": 11.713,
+"end": 12.101
+},
+{
+"line": 4,
+"word": "and",
+"start": 12.138,
+"end": 12.238
+},
+{
+"line": 4,
+"word": "the",
+"start": 12.238,
+"end": 12.338
+},
+{
+"line": 4,
+"word": "chicken",
+"start": 12.338,
+"end": 12.726
+},
+{
+"line": 4,
+"word": "gets",
+"start": 12.726,
+"end": 12.938
+},
+{
+"line": 4,
+"word": "up",
+"start": 12.938,
+"end": 13.113
+},
+{
+"line": 4,
+"word": "and",
+"start": 13.113,
+"end": 13.226
+},
+{
+"line": 4,
+"word": "walks",
+"start": 13.226,
+"end": 13.551
+},
+{
+"line": 4,
+"word": "away.",
+"start": 13.551,
+"end": 13.939
+},
+{
+"line": 5,
+"word": "He",
+"start": 14.079,
+"end": 14.15
+},
+{
+"line": 5,
+"word": "figures",
+"start": 14.15,
+"end": 14.512
+},
+{
+"line": 5,
+"word": "it'll",
+"start": 14.512,
+"end": 14.712
+},
+{
+"line": 5,
+"word": "stop.",
+"start": 14.712,
+"end": 15.062
+},
+{
+"line": 5,
+"word": "It",
+"start": 15.1,
+"end": 15.212
+},
+{
+"line": 5,
+"word": "doesn't.",
+"start": 15.212,
+"end": 15.691
+},
+{
+"line": 6,
+"word": "And",
+"start": 15.831,
+"end": 15.923
+},
+{
+"line": 6,
+"word": "in",
+"start": 15.923,
+"end": 15.998
+},
+{
+"line": 6,
+"word": "the",
+"start": 15.998,
+"end": 16.086
+},
+{
+"line": 6,
+"word": "morning,",
+"start": 16.086,
+"end": 16.486
+},
+{
+"line": 6,
+"word": "he",
+"start": 16.536,
+"end": 16.723
+},
+{
+"line": 6,
+"word": "opens",
+"start": 16.723,
+"end": 17.136
+},
+{
+"line": 6,
+"word": "the",
+"start": 17.136,
+"end": 17.273
+},
+{
+"line": 6,
+"word": "barn,",
+"start": 17.273,
+"end": 17.711
+},
+{
+"line": 6,
+"word": "and",
+"start": 17.761,
+"end": 17.873
+},
+{
+"line": 6,
+"word": "the",
+"start": 17.873,
+"end": 17.986
+},
+{
+"line": 6,
+"word": "chicken's",
+"start": 17.986,
+"end": 18.486
+},
+{
+"line": 6,
+"word": "asleep,",
+"start": 18.486,
+"end": 19.011
+},
+{
+"line": 6,
+"word": "trying",
+"start": 19.086,
+"end": 19.373
+},
+{
+"line": 6,
+"word": "to",
+"start": 19.373,
+"end": 19.486
+},
+{
+"line": 6,
+"word": "tuck",
+"start": 19.486,
+"end": 19.698
+},
+{
+"line": 6,
+"word": "his",
+"start": 19.698,
+"end": 19.861
+},
+{
+"line": 6,
+"word": "head",
+"start": 19.861,
+"end": 20.111
+},
+{
+"line": 6,
+"word": "under",
+"start": 20.111,
+"end": 20.323
+},
+{
+"line": 6,
+"word": "his",
+"start": 20.323,
+"end": 20.498
+},
+{
+"line": 6,
+"word": "wing.",
+"start": 20.498,
+"end": 20.851
+},
+{
+"line": 7,
+"word": "The",
+"start": 20.991,
+"end": 21.008
+},
+{
+"line": 7,
+"word": "head",
+"start": 21.008,
+"end": 21.196
+},
+{
+"line": 7,
+"word": "he",
+"start": 21.196,
+"end": 21.283
+},
+{
+"line": 7,
+"word": "doesn't",
+"start": 21.283,
+"end": 21.583
+},
+{
+"line": 7,
+"word": "have.",
+"start": 21.583,
+"end": 22.028
+},
+{
+"line": 8,
+"word": "So",
+"start": 22.168,
+"end": 22.288
+},
+{
+"line": 8,
+"word": "how",
+"start": 22.288,
+"end": 22.451
+},
+{
+"line": 8,
+"word": "is",
+"start": 22.451,
+"end": 22.551
+},
+{
+"line": 8,
+"word": "he",
+"start": 22.551,
+"end": 22.688
+},
+{
+"line": 8,
+"word": "alive?",
+"start": 22.688,
+"end": 23.196
+},
+{
+"line": 9,
+"word": "Well,",
+"start": 23.336,
+"end": 23.473
+},
+{
+"line": 9,
+"word": "think",
+"start": 23.523,
+"end": 23.686
+},
+{
+"line": 9,
+"word": "of",
+"start": 23.686,
+"end": 23.761
+},
+{
+"line": 9,
+"word": "a",
+"start": 23.761,
+"end": 23.823
+},
+{
+"line": 9,
+"word": "house.",
+"start": 23.823,
+"end": 24.297
+},
+{
+"line": 10,
+"word": "The",
+"start": 24.437,
+"end": 24.476
+},
+{
+"line": 10,
+"word": "lights",
+"start": 24.476,
+"end": 24.826
+},
+{
+"line": 10,
+"word": "and",
+"start": 24.826,
+"end": 24.939
+},
+{
+"line": 10,
+"word": "the",
+"start": 24.939,
+"end": 25.039
+},
+{
+"line": 10,
+"word": "TV",
+"start": 25.039,
+"end": 25.501
+},
+{
+"line": 10,
+"word": "are",
+"start": 25.501,
+"end": 25.626
+},
+{
+"line": 10,
+"word": "upstairs,",
+"start": 25.626,
+"end": 26.251
+},
+{
+"line": 10,
+"word": "but",
+"start": 26.326,
+"end": 26.464
+},
+{
+"line": 10,
+"word": "the",
+"start": 26.464,
+"end": 26.589
+},
+{
+"line": 10,
+"word": "heating's",
+"start": 26.589,
+"end": 27.089
+},
+{
+"line": 10,
+"word": "in",
+"start": 27.089,
+"end": 27.164
+},
+{
+"line": 10,
+"word": "the",
+"start": 27.164,
+"end": 27.251
+},
+{
+"line": 10,
+"word": "basement.",
+"start": 27.251,
+"end": 27.785
+},
+{
+"line": 11,
+"word": "A",
+"start": 27.925,
+"end": 27.965
+},
+{
+"line": 11,
+"word": "chicken",
+"start": 27.965,
+"end": 28.303
+},
+{
+"line": 11,
+"word": "keeps",
+"start": 28.303,
+"end": 28.565
+},
+{
+"line": 11,
+"word": "the",
+"start": 28.565,
+"end": 28.653
+},
+{
+"line": 11,
+"word": "basics",
+"start": 28.653,
+"end": 29.128
+},
+{
+"line": 11,
+"word": "really",
+"start": 29.128,
+"end": 29.378
+},
+{
+"line": 11,
+"word": "low",
+"start": 29.378,
+"end": 29.603
+},
+{
+"line": 11,
+"word": "down.",
+"start": 29.603,
+"end": 29.962
+},
+{
+"line": 12,
+"word": "Breathing,",
+"start": 30.102,
+"end": 30.332
+},
+{
+"line": 12,
+"word": "heartbeat,",
+"start": 30.381,
+"end": 30.781
+},
+{
+"line": 12,
+"word": "walking",
+"start": 30.832,
+"end": 31.181
+},
+{
+"line": 12,
+"word": "around.",
+"start": 31.181,
+"end": 31.669
+},
+{
+"line": 13,
+"word": "The",
+"start": 31.809,
+"end": 31.871
+},
+{
+"line": 13,
+"word": "axe",
+"start": 31.871,
+"end": 32.146
+},
+{
+"line": 13,
+"word": "took",
+"start": 32.146,
+"end": 32.283
+},
+{
+"line": 13,
+"word": "the",
+"start": 32.283,
+"end": 32.358
+},
+{
+"line": 13,
+"word": "upstairs.",
+"start": 32.358,
+"end": 33.042
+},
+{
+"line": 14,
+"word": "But",
+"start": 33.182,
+"end": 33.233
+},
+{
+"line": 14,
+"word": "the",
+"start": 33.233,
+"end": 33.321
+},
+{
+"line": 14,
+"word": "basement's",
+"start": 33.321,
+"end": 33.771
+},
+{
+"line": 14,
+"word": "still",
+"start": 33.771,
+"end": 34.021
+},
+{
+"line": 14,
+"word": "running.",
+"start": 34.021,
+"end": 34.489
+},
+{
+"line": 15,
+"word": "So",
+"start": 34.629,
+"end": 34.699
+},
+{
+"line": 15,
+"word": "the",
+"start": 34.699,
+"end": 34.799
+},
+{
+"line": 15,
+"word": "farmer",
+"start": 34.799,
+"end": 35.224
+},
+{
+"line": 15,
+"word": "feeds",
+"start": 35.224,
+"end": 35.524
+},
+{
+"line": 15,
+"word": "him",
+"start": 35.524,
+"end": 35.711
+},
+{
+"line": 15,
+"word": "with",
+"start": 35.711,
+"end": 35.849
+},
+{
+"line": 15,
+"word": "an",
+"start": 35.849,
+"end": 35.974
+},
+{
+"line": 15,
+"word": "eyedropper,",
+"start": 35.974,
+"end": 36.686
+},
+{
+"line": 15,
+"word": "right",
+"start": 36.799,
+"end": 37.086
+},
+{
+"line": 15,
+"word": "down",
+"start": 37.086,
+"end": 37.324
+},
+{
+"line": 15,
+"word": "the",
+"start": 37.324,
+"end": 37.411
+},
+{
+"line": 15,
+"word": "neck.",
+"start": 37.411,
+"end": 37.779
+},
+{
+"line": 16,
+"word": "And",
+"start": 37.919,
+"end": 37.967
+},
+{
+"line": 16,
+"word": "he",
+"start": 37.967,
+"end": 38.054
+},
+{
+"line": 16,
+"word": "doesn't",
+"start": 38.054,
+"end": 38.354
+},
+{
+"line": 16,
+"word": "just",
+"start": 38.354,
+"end": 38.579
+},
+{
+"line": 16,
+"word": "live.",
+"start": 38.579,
+"end": 38.854
+},
+{
+"line": 16,
+"word": "He",
+"start": 38.892,
+"end": 39.004
+},
+{
+"line": 16,
+"word": "gets",
+"start": 39.004,
+"end": 39.254
+},
+{
+"line": 16,
+"word": "fat.",
+"start": 39.254,
+"end": 39.586
+},
+{
+"line": 17,
+"word": "He",
+"start": 39.726,
+"end": 39.761
+},
+{
+"line": 17,
+"word": "goes",
+"start": 39.761,
+"end": 40.061
+},
+{
+"line": 17,
+"word": "from",
+"start": 40.061,
+"end": 40.236
+},
+{
+"line": 17,
+"word": "two",
+"start": 40.236,
+"end": 40.398
+},
+{
+"line": 17,
+"word": "and",
+"start": 40.398,
+"end": 40.498
+},
+{
+"line": 17,
+"word": "a",
+"start": 40.498,
+"end": 40.561
+},
+{
+"line": 17,
+"word": "half",
+"start": 40.561,
+"end": 40.811
+},
+{
+"line": 17,
+"word": "pounds",
+"start": 40.811,
+"end": 41.186
+},
+{
+"line": 17,
+"word": "to",
+"start": 41.186,
+"end": 41.311
+},
+{
+"line": 17,
+"word": "almost",
+"start": 41.311,
+"end": 41.711
+},
+{
+"line": 17,
+"word": "eight.",
+"start": 41.711,
+"end": 42.06
+},
+{
+"line": 18,
+"word": "So",
+"start": 42.2,
+"end": 42.322
+},
+{
+"line": 18,
+"word": "they",
+"start": 42.322,
+"end": 42.46
+},
+{
+"line": 18,
+"word": "name",
+"start": 42.46,
+"end": 42.697
+},
+{
+"line": 18,
+"word": "him",
+"start": 42.697,
+"end": 42.835
+},
+{
+"line": 18,
+"word": "Mike,",
+"start": 42.835,
+"end": 43.135
+},
+{
+"line": 18,
+"word": "and",
+"start": 43.185,
+"end": 43.31
+},
+{
+"line": 18,
+"word": "take",
+"start": 43.31,
+"end": 43.522
+},
+{
+"line": 18,
+"word": "him",
+"start": 43.522,
+"end": 43.647
+},
+{
+"line": 18,
+"word": "on",
+"start": 43.647,
+"end": 43.847
+},
+{
+"line": 18,
+"word": "tour.",
+"start": 43.847,
+"end": 44.273
+},
+{
+"line": 19,
+"word": "He's",
+"start": 44.413,
+"end": 44.501
+},
+{
+"line": 19,
+"word": "in",
+"start": 44.501,
+"end": 44.588
+},
+{
+"line": 19,
+"word": "Time",
+"start": 44.588,
+"end": 44.838
+},
+{
+"line": 19,
+"word": "magazine.",
+"start": 44.838,
+"end": 45.481
+},
+{
+"line": 20,
+"word": "People",
+"start": 45.621,
+"end": 45.886
+},
+{
+"line": 20,
+"word": "line",
+"start": 45.886,
+"end": 46.124
+},
+{
+"line": 20,
+"word": "up",
+"start": 46.124,
+"end": 46.311
+},
+{
+"line": 20,
+"word": "to",
+"start": 46.311,
+"end": 46.449
+},
+{
+"line": 20,
+"word": "see",
+"start": 46.449,
+"end": 46.686
+},
+{
+"line": 20,
+"word": "him,",
+"start": 46.686,
+"end": 46.986
+},
+{
+"line": 20,
+"word": "and",
+"start": 47.061,
+"end": 47.174
+},
+{
+"line": 20,
+"word": "he's",
+"start": 47.174,
+"end": 47.361
+},
+{
+"line": 20,
+"word": "making",
+"start": 47.361,
+"end": 47.761
+},
+{
+"line": 20,
+"word": "four",
+"start": 47.761,
+"end": 48.024
+},
+{
+"line": 20,
+"word": "and",
+"start": 48.024,
+"end": 48.124
+},
+{
+"line": 20,
+"word": "a",
+"start": 48.124,
+"end": 48.186
+},
+{
+"line": 20,
+"word": "half",
+"start": 48.186,
+"end": 48.499
+},
+{
+"line": 20,
+"word": "thousand",
+"start": 48.499,
+"end": 48.911
+},
+{
+"line": 20,
+"word": "dollars",
+"start": 48.911,
+"end": 49.336
+},
+{
+"line": 20,
+"word": "a",
+"start": 49.336,
+"end": 49.436
+},
+{
+"line": 20,
+"word": "month.",
+"start": 49.436,
+"end": 49.854
+},
+{
+"line": 21,
+"word": "And",
+"start": 49.994,
+"end": 50.05
+},
+{
+"line": 21,
+"word": "back",
+"start": 50.05,
+"end": 50.325
+},
+{
+"line": 21,
+"word": "home,",
+"start": 50.325,
+"end": 50.675
+},
+{
+"line": 21,
+"word": "everybody's",
+"start": 50.75,
+"end": 51.325
+},
+{
+"line": 21,
+"word": "looking",
+"start": 51.325,
+"end": 51.588
+},
+{
+"line": 21,
+"word": "at",
+"start": 51.588,
+"end": 51.663
+},
+{
+"line": 21,
+"word": "their",
+"start": 51.663,
+"end": 51.825
+},
+{
+"line": 21,
+"word": "own",
+"start": 51.825,
+"end": 52.088
+},
+{
+"line": 21,
+"word": "chickens.",
+"start": 52.088,
+"end": 52.672
+},
+{
+"line": 22,
+"word": "So",
+"start": 52.812,
+"end": 52.878
+},
+{
+"line": 22,
+"word": "they",
+"start": 52.878,
+"end": 53.016
+},
+{
+"line": 22,
+"word": "all",
+"start": 53.016,
+"end": 53.216
+},
+{
+"line": 22,
+"word": "try",
+"start": 53.216,
+"end": 53.491
+},
+{
+"line": 22,
+"word": "it.",
+"start": 53.491,
+"end": 53.648
+},
+{
+"line": 23,
+"word": "And",
+"start": 53.788,
+"end": 53.857
+},
+{
+"line": 23,
+"word": "not",
+"start": 53.857,
+"end": 54.07
+},
+{
+"line": 23,
+"word": "one",
+"start": 54.07,
+"end": 54.207
+},
+{
+"line": 23,
+"word": "of",
+"start": 54.207,
+"end": 54.282
+},
+{
+"line": 23,
+"word": "them",
+"start": 54.282,
+"end": 54.57
+},
+{
+"line": 23,
+"word": "ever",
+"start": 54.57,
+"end": 54.895
+},
+{
+"line": 23,
+"word": "gets",
+"start": 54.895,
+"end": 55.132
+},
+{
+"line": 23,
+"word": "another",
+"start": 55.132,
+"end": 55.47
+},
+{
+"line": 23,
+"word": "Mike.",
+"start": 55.47,
+"end": 55.902
+}
+]

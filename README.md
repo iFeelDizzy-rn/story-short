@@ -30,6 +30,16 @@ A Claude Code skill that turns a short script into a vertical cartoon story vide
 | `examples/ship/` | "The Ship That Became an Island" |
 | `examples/spy/` | "The Spy Who Made Everyone Up" |
 | `examples/emu/` | "The War Against Birds" |
+| `examples/hostage/` | "The Worst Hostage Ever" |
+| `examples/cupid/` | "The Fake That Made Michelangelo" |
+| `examples/gold/` | "The Gold Hidden in Plain Sight" |
+| `examples/bridge/` | "The Man Who Took London Bridge Home" |
+| `examples/chicken/` | "The Chicken Who Lost His Head" |
+| `examples/pigeon/` | "The Pigeon Who Flew a Missile" |
+| `examples/pudding/` | "The Man Who Bought Too Much Pudding" |
+| `examples/sweden/` | "The Night a Country Switched Sides" |
+| `examples/prank/` | "The Prank That Lasted Ten Years" |
+| `examples/ghost/` | "The Army Made of Balloons" |
 | `scripts/` | start a new film; save new characters and places to the library |
 
 ## Install

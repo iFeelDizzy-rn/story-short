@@ -1,0 +1,1346 @@
+[
+{
+"line": 1,
+"word": "This",
+"start": 0.03,
+"end": 0.205
+},
+{
+"line": 1,
+"word": "man",
+"start": 0.205,
+"end": 0.543
+},
+{
+"line": 1,
+"word": "died,",
+"start": 0.543,
+"end": 0.955
+},
+{
+"line": 1,
+"word": "and",
+"start": 1.03,
+"end": 1.155
+},
+{
+"line": 1,
+"word": "left",
+"start": 1.155,
+"end": 1.393
+},
+{
+"line": 1,
+"word": "his",
+"start": 1.393,
+"end": 1.568
+},
+{
+"line": 1,
+"word": "fortune",
+"start": 1.568,
+"end": 2.005
+},
+{
+"line": 1,
+"word": "to",
+"start": 2.005,
+"end": 2.13
+},
+{
+"line": 1,
+"word": "whoever",
+"start": 2.13,
+"end": 2.53
+},
+{
+"line": 1,
+"word": "could",
+"start": 2.53,
+"end": 2.68
+},
+{
+"line": 1,
+"word": "have",
+"start": 2.68,
+"end": 2.893
+},
+{
+"line": 1,
+"word": "the",
+"start": 2.893,
+"end": 2.98
+},
+{
+"line": 1,
+"word": "most",
+"start": 2.98,
+"end": 3.28
+},
+{
+"line": 1,
+"word": "babies.",
+"start": 3.28,
+"end": 3.88
+},
+{
+"line": 2,
+"word": "You",
+"start": 4.02,
+"end": 4.109
+},
+{
+"line": 2,
+"word": "see,",
+"start": 4.109,
+"end": 4.371
+},
+{
+"line": 2,
+"word": "he's",
+"start": 4.446,
+"end": 4.621
+},
+{
+"line": 2,
+"word": "a",
+"start": 4.621,
+"end": 4.734
+},
+{
+"line": 2,
+"word": "rich",
+"start": 4.734,
+"end": 5.021
+},
+{
+"line": 2,
+"word": "lawyer",
+"start": 5.021,
+"end": 5.359
+},
+{
+"line": 2,
+"word": "in",
+"start": 5.359,
+"end": 5.446
+},
+{
+"line": 2,
+"word": "Toronto",
+"start": 5.446,
+"end": 6.046
+},
+{
+"line": 2,
+"word": "with",
+"start": 6.046,
+"end": 6.221
+},
+{
+"line": 2,
+"word": "no",
+"start": 6.221,
+"end": 6.396
+},
+{
+"line": 2,
+"word": "wife",
+"start": 6.396,
+"end": 6.746
+},
+{
+"line": 2,
+"word": "and",
+"start": 6.746,
+"end": 6.871
+},
+{
+"line": 2,
+"word": "no",
+"start": 6.871,
+"end": 7.059
+},
+{
+"line": 2,
+"word": "kids.",
+"start": 7.059,
+"end": 7.533
+},
+{
+"line": 3,
+"word": "And",
+"start": 7.673,
+"end": 7.745
+},
+{
+"line": 3,
+"word": "he's",
+"start": 7.745,
+"end": 7.87
+},
+{
+"line": 3,
+"word": "spent",
+"start": 7.87,
+"end": 8.07
+},
+{
+"line": 3,
+"word": "his",
+"start": 8.07,
+"end": 8.233
+},
+{
+"line": 3,
+"word": "whole",
+"start": 8.233,
+"end": 8.458
+},
+{
+"line": 3,
+"word": "life",
+"start": 8.458,
+"end": 8.733
+},
+{
+"line": 3,
+"word": "playing",
+"start": 8.733,
+"end": 9.058
+},
+{
+"line": 3,
+"word": "pranks.",
+"start": 9.058,
+"end": 9.587
+},
+{
+"line": 4,
+"word": "So",
+"start": 9.727,
+"end": 9.804
+},
+{
+"line": 4,
+"word": "he",
+"start": 9.804,
+"end": 9.954
+},
+{
+"line": 4,
+"word": "writes",
+"start": 9.954,
+"end": 10.254
+},
+{
+"line": 4,
+"word": "one",
+"start": 10.254,
+"end": 10.404
+},
+{
+"line": 4,
+"word": "last",
+"start": 10.404,
+"end": 10.704
+},
+{
+"line": 4,
+"word": "one.",
+"start": 10.704,
+"end": 10.929
+},
+{
+"line": 4,
+"word": "His",
+"start": 11.004,
+"end": 11.217
+},
+{
+"line": 4,
+"word": "will.",
+"start": 11.217,
+"end": 11.604
+},
+{
+"line": 5,
+"word": "He",
+"start": 11.744,
+"end": 11.827
+},
+{
+"line": 5,
+"word": "leaves",
+"start": 11.827,
+"end": 12.19
+},
+{
+"line": 5,
+"word": "shares",
+"start": 12.19,
+"end": 12.602
+},
+{
+"line": 5,
+"word": "in",
+"start": 12.602,
+"end": 12.69
+},
+{
+"line": 5,
+"word": "a",
+"start": 12.69,
+"end": 12.752
+},
+{
+"line": 5,
+"word": "beer",
+"start": 12.752,
+"end": 13.002
+},
+{
+"line": 5,
+"word": "company",
+"start": 13.002,
+"end": 13.477
+},
+{
+"line": 5,
+"word": "to",
+"start": 13.477,
+"end": 13.565
+},
+{
+"line": 5,
+"word": "the",
+"start": 13.565,
+"end": 13.69
+},
+{
+"line": 5,
+"word": "city's",
+"start": 13.69,
+"end": 14.09
+},
+{
+"line": 5,
+"word": "church",
+"start": 14.09,
+"end": 14.427
+},
+{
+"line": 5,
+"word": "ministers.",
+"start": 14.427,
+"end": 15.051
+},
+{
+"line": 6,
+"word": "He",
+"start": 15.191,
+"end": 15.242
+},
+{
+"line": 6,
+"word": "leaves",
+"start": 15.242,
+"end": 15.567
+},
+{
+"line": 6,
+"word": "racetrack",
+"start": 15.567,
+"end": 16.18
+},
+{
+"line": 6,
+"word": "shares",
+"start": 16.18,
+"end": 16.517
+},
+{
+"line": 6,
+"word": "to",
+"start": 16.517,
+"end": 16.642
+},
+{
+"line": 6,
+"word": "men",
+"start": 16.642,
+"end": 16.917
+},
+{
+"line": 6,
+"word": "who",
+"start": 16.917,
+"end": 17.092
+},
+{
+"line": 6,
+"word": "are",
+"start": 17.092,
+"end": 17.217
+},
+{
+"line": 6,
+"word": "against",
+"start": 17.217,
+"end": 17.567
+},
+{
+"line": 6,
+"word": "gambling.",
+"start": 17.567,
+"end": 18.156
+},
+{
+"line": 7,
+"word": "And",
+"start": 18.296,
+"end": 18.384
+},
+{
+"line": 7,
+"word": "he",
+"start": 18.384,
+"end": 18.509
+},
+{
+"line": 7,
+"word": "leaves",
+"start": 18.509,
+"end": 18.834
+},
+{
+"line": 7,
+"word": "his",
+"start": 18.834,
+"end": 18.997
+},
+{
+"line": 7,
+"word": "vacation",
+"start": 18.997,
+"end": 19.622
+},
+{
+"line": 7,
+"word": "house",
+"start": 19.622,
+"end": 19.947
+},
+{
+"line": 7,
+"word": "in",
+"start": 19.947,
+"end": 20.072
+},
+{
+"line": 7,
+"word": "Jamaica",
+"start": 20.072,
+"end": 20.609
+},
+{
+"line": 7,
+"word": "to",
+"start": 20.609,
+"end": 20.772
+},
+{
+"line": 7,
+"word": "three",
+"start": 20.772,
+"end": 21.097
+},
+{
+"line": 7,
+"word": "men",
+"start": 21.097,
+"end": 21.397
+},
+{
+"line": 7,
+"word": "who",
+"start": 21.397,
+"end": 21.559
+},
+{
+"line": 7,
+"word": "can't",
+"start": 21.559,
+"end": 21.884
+},
+{
+"line": 7,
+"word": "stand",
+"start": 21.884,
+"end": 22.234
+},
+{
+"line": 7,
+"word": "each",
+"start": 22.234,
+"end": 22.434
+},
+{
+"line": 7,
+"word": "other,",
+"start": 22.434,
+"end": 22.872
+},
+{
+"line": 7,
+"word": "as",
+"start": 22.984,
+"end": 23.159
+},
+{
+"line": 7,
+"word": "long",
+"start": 23.159,
+"end": 23.497
+},
+{
+"line": 7,
+"word": "as",
+"start": 23.497,
+"end": 23.647
+},
+{
+"line": 7,
+"word": "they",
+"start": 23.647,
+"end": 23.834
+},
+{
+"line": 7,
+"word": "live",
+"start": 23.834,
+"end": 24.059
+},
+{
+"line": 7,
+"word": "in",
+"start": 24.059,
+"end": 24.147
+},
+{
+"line": 7,
+"word": "it",
+"start": 24.147,
+"end": 24.272
+},
+{
+"line": 7,
+"word": "together.",
+"start": 24.272,
+"end": 24.81
+},
+{
+"line": 8,
+"word": "So",
+"start": 24.95,
+"end": 25.012
+},
+{
+"line": 8,
+"word": "the",
+"start": 25.012,
+"end": 25.137
+},
+{
+"line": 8,
+"word": "three",
+"start": 25.137,
+"end": 25.399
+},
+{
+"line": 8,
+"word": "men",
+"start": 25.399,
+"end": 25.637
+},
+{
+"line": 8,
+"word": "show",
+"start": 25.637,
+"end": 25.862
+},
+{
+"line": 8,
+"word": "up",
+"start": 25.862,
+"end": 25.999
+},
+{
+"line": 8,
+"word": "for",
+"start": 25.999,
+"end": 26.112
+},
+{
+"line": 8,
+"word": "the",
+"start": 26.112,
+"end": 26.199
+},
+{
+"line": 8,
+"word": "house.",
+"start": 26.199,
+"end": 26.674
+},
+{
+"line": 8,
+"word": "\"Where",
+"start": 26.849,
+"end": 27.062
+},
+{
+"line": 8,
+"word": "is",
+"start": 27.062,
+"end": 27.262
+},
+{
+"line": 8,
+"word": "it?\"",
+"start": 27.262,
+"end": 27.421
+},
+{
+"line": 9,
+"word": "\"Oh,",
+"start": 27.561,
+"end": 27.639
+},
+{
+"line": 9,
+"word": "he",
+"start": 27.677,
+"end": 27.789
+},
+{
+"line": 9,
+"word": "sold",
+"start": 27.789,
+"end": 28.052
+},
+{
+"line": 9,
+"word": "it",
+"start": 28.052,
+"end": 28.139
+},
+{
+"line": 9,
+"word": "years",
+"start": 28.139,
+"end": 28.377
+},
+{
+"line": 9,
+"word": "ago.\"",
+"start": 28.377,
+"end": 28.771
+},
+{
+"line": 10,
+"word": "So",
+"start": 28.911,
+"end": 29.058
+},
+{
+"line": 10,
+"word": "why",
+"start": 29.058,
+"end": 29.246
+},
+{
+"line": 10,
+"word": "would",
+"start": 29.246,
+"end": 29.358
+},
+{
+"line": 10,
+"word": "anybody",
+"start": 29.358,
+"end": 29.733
+},
+{
+"line": 10,
+"word": "do",
+"start": 29.733,
+"end": 29.908
+},
+{
+"line": 10,
+"word": "this?",
+"start": 29.908,
+"end": 30.299
+},
+{
+"line": 11,
+"word": "Well,",
+"start": 30.439,
+"end": 30.642
+},
+{
+"line": 11,
+"word": "think",
+"start": 30.692,
+"end": 30.88
+},
+{
+"line": 11,
+"word": "of",
+"start": 30.88,
+"end": 30.967
+},
+{
+"line": 11,
+"word": "dropping",
+"start": 30.967,
+"end": 31.342
+},
+{
+"line": 11,
+"word": "a",
+"start": 31.342,
+"end": 31.455
+},
+{
+"line": 11,
+"word": "twenty",
+"start": 31.455,
+"end": 31.78
+},
+{
+"line": 11,
+"word": "on",
+"start": 31.78,
+"end": 31.88
+},
+{
+"line": 11,
+"word": "the",
+"start": 31.88,
+"end": 31.98
+},
+{
+"line": 11,
+"word": "sidewalk",
+"start": 31.98,
+"end": 32.655
+},
+{
+"line": 11,
+"word": "and",
+"start": 32.655,
+"end": 32.805
+},
+{
+"line": 11,
+"word": "hiding",
+"start": 32.805,
+"end": 33.192
+},
+{
+"line": 11,
+"word": "behind",
+"start": 33.192,
+"end": 33.58
+},
+{
+"line": 11,
+"word": "a",
+"start": 33.58,
+"end": 33.642
+},
+{
+"line": 11,
+"word": "bush.",
+"start": 33.642,
+"end": 34.122
+},
+{
+"line": 12,
+"word": "You",
+"start": 34.262,
+"end": 34.287
+},
+{
+"line": 12,
+"word": "don't",
+"start": 34.287,
+"end": 34.45
+},
+{
+"line": 12,
+"word": "care",
+"start": 34.45,
+"end": 34.662
+},
+{
+"line": 12,
+"word": "about",
+"start": 34.662,
+"end": 34.862
+},
+{
+"line": 12,
+"word": "the",
+"start": 34.862,
+"end": 34.95
+},
+{
+"line": 12,
+"word": "twenty.",
+"start": 34.95,
+"end": 35.518
+},
+{
+"line": 13,
+"word": "You",
+"start": 35.658,
+"end": 35.696
+},
+{
+"line": 13,
+"word": "just",
+"start": 35.696,
+"end": 35.858
+},
+{
+"line": 13,
+"word": "want",
+"start": 35.858,
+"end": 36.008
+},
+{
+"line": 13,
+"word": "to",
+"start": 36.008,
+"end": 36.096
+},
+{
+"line": 13,
+"word": "see",
+"start": 36.096,
+"end": 36.296
+},
+{
+"line": 13,
+"word": "what",
+"start": 36.296,
+"end": 36.446
+},
+{
+"line": 13,
+"word": "people",
+"start": 36.446,
+"end": 36.821
+},
+{
+"line": 13,
+"word": "do.",
+"start": 36.821,
+"end": 37.173
+},
+{
+"line": 14,
+"word": "This",
+"start": 37.313,
+"end": 37.449
+},
+{
+"line": 14,
+"word": "guy",
+"start": 37.449,
+"end": 37.674
+},
+{
+"line": 14,
+"word": "did",
+"start": 37.674,
+"end": 37.812
+},
+{
+"line": 14,
+"word": "it",
+"start": 37.812,
+"end": 37.887
+},
+{
+"line": 14,
+"word": "with",
+"start": 37.887,
+"end": 38.062
+},
+{
+"line": 14,
+"word": "everything",
+"start": 38.062,
+"end": 38.574
+},
+{
+"line": 14,
+"word": "he",
+"start": 38.574,
+"end": 38.737
+},
+{
+"line": 14,
+"word": "owned.",
+"start": 38.737,
+"end": 39.152
+},
+{
+"line": 15,
+"word": "And",
+"start": 39.292,
+"end": 39.337
+},
+{
+"line": 15,
+"word": "he",
+"start": 39.337,
+"end": 39.45
+},
+{
+"line": 15,
+"word": "wasn't",
+"start": 39.45,
+"end": 39.725
+},
+{
+"line": 15,
+"word": "even",
+"start": 39.725,
+"end": 40.0
+},
+{
+"line": 15,
+"word": "there",
+"start": 40.0,
+"end": 40.2
+},
+{
+"line": 15,
+"word": "to",
+"start": 40.2,
+"end": 40.325
+},
+{
+"line": 15,
+"word": "watch.",
+"start": 40.325,
+"end": 40.824
+},
+{
+"line": 16,
+"word": "And",
+"start": 40.964,
+"end": 41.03
+},
+{
+"line": 16,
+"word": "the",
+"start": 41.03,
+"end": 41.117
+},
+{
+"line": 16,
+"word": "last",
+"start": 41.117,
+"end": 41.467
+},
+{
+"line": 16,
+"word": "page",
+"start": 41.467,
+"end": 41.805
+},
+{
+"line": 16,
+"word": "says",
+"start": 41.805,
+"end": 42.117
+},
+{
+"line": 16,
+"word": "that",
+"start": 42.117,
+"end": 42.292
+},
+{
+"line": 16,
+"word": "in",
+"start": 42.292,
+"end": 42.455
+},
+{
+"line": 16,
+"word": "ten",
+"start": 42.455,
+"end": 42.717
+},
+{
+"line": 16,
+"word": "years,",
+"start": 42.717,
+"end": 43.167
+},
+{
+"line": 16,
+"word": "all",
+"start": 43.267,
+"end": 43.505
+},
+{
+"line": 16,
+"word": "the",
+"start": 43.505,
+"end": 43.592
+},
+{
+"line": 16,
+"word": "money",
+"start": 43.592,
+"end": 43.917
+},
+{
+"line": 16,
+"word": "left",
+"start": 43.917,
+"end": 44.217
+},
+{
+"line": 16,
+"word": "goes",
+"start": 44.217,
+"end": 44.517
+},
+{
+"line": 16,
+"word": "to",
+"start": 44.517,
+"end": 44.605
+},
+{
+"line": 16,
+"word": "the",
+"start": 44.605,
+"end": 44.692
+},
+{
+"line": 16,
+"word": "mother",
+"start": 44.692,
+"end": 45.03
+},
+{
+"line": 16,
+"word": "in",
+"start": 45.03,
+"end": 45.217
+},
+{
+"line": 16,
+"word": "Toronto",
+"start": 45.217,
+"end": 45.817
+},
+{
+"line": 16,
+"word": "with",
+"start": 45.817,
+"end": 45.955
+},
+{
+"line": 16,
+"word": "the",
+"start": 45.955,
+"end": 46.042
+},
+{
+"line": 16,
+"word": "most",
+"start": 46.042,
+"end": 46.367
+},
+{
+"line": 16,
+"word": "babies.",
+"start": 46.367,
+"end": 47.01
+},
+{
+"line": 17,
+"word": "His",
+"start": 47.15,
+"end": 47.256
+},
+{
+"line": 17,
+"word": "relatives",
+"start": 47.256,
+"end": 47.756
+},
+{
+"line": 17,
+"word": "fight",
+"start": 47.756,
+"end": 47.994
+},
+{
+"line": 17,
+"word": "it",
+"start": 47.994,
+"end": 48.081
+},
+{
+"line": 17,
+"word": "all",
+"start": 48.081,
+"end": 48.244
+},
+{
+"line": 17,
+"word": "the",
+"start": 48.244,
+"end": 48.331
+},
+{
+"line": 17,
+"word": "way",
+"start": 48.331,
+"end": 48.556
+},
+{
+"line": 17,
+"word": "to",
+"start": 48.556,
+"end": 48.643
+},
+{
+"line": 17,
+"word": "the",
+"start": 48.643,
+"end": 48.744
+},
+{
+"line": 17,
+"word": "highest",
+"start": 48.744,
+"end": 49.156
+},
+{
+"line": 17,
+"word": "court.",
+"start": 49.156,
+"end": 49.602
+},
+{
+"line": 18,
+"word": "And",
+"start": 49.742,
+"end": 49.789
+},
+{
+"line": 18,
+"word": "the",
+"start": 49.789,
+"end": 49.876
+},
+{
+"line": 18,
+"word": "court",
+"start": 49.876,
+"end": 50.151
+},
+{
+"line": 18,
+"word": "says",
+"start": 50.151,
+"end": 50.364
+},
+{
+"line": 18,
+"word": "it's",
+"start": 50.364,
+"end": 50.551
+},
+{
+"line": 18,
+"word": "legal.",
+"start": 50.551,
+"end": 51.003
+},
+{
+"line": 19,
+"word": "So",
+"start": 51.143,
+"end": 51.297
+},
+{
+"line": 19,
+"word": "ten",
+"start": 51.297,
+"end": 51.484
+},
+{
+"line": 19,
+"word": "years",
+"start": 51.484,
+"end": 51.722
+},
+{
+"line": 19,
+"word": "later,",
+"start": 51.722,
+"end": 51.972
+},
+{
+"line": 19,
+"word": "they",
+"start": 52.009,
+"end": 52.147
+},
+{
+"line": 19,
+"word": "count.",
+"start": 52.147,
+"end": 52.59
+},
+{
+"line": 20,
+"word": "And",
+"start": 52.73,
+"end": 52.776
+},
+{
+"line": 20,
+"word": "it's",
+"start": 52.776,
+"end": 52.876
+},
+{
+"line": 20,
+"word": "a",
+"start": 52.876,
+"end": 52.963
+},
+{
+"line": 20,
+"word": "tie.",
+"start": 52.963,
+"end": 53.263
+},
+{
+"line": 20,
+"word": "Four",
+"start": 53.326,
+"end": 53.588
+},
+{
+"line": 20,
+"word": "mothers.",
+"start": 53.588,
+"end": 53.963
+},
+{
+"line": 20,
+"word": "Nine",
+"start": 54.013,
+"end": 54.288
+},
+{
+"line": 20,
+"word": "babies",
+"start": 54.288,
+"end": 54.688
+},
+{
+"line": 20,
+"word": "each.",
+"start": 54.688,
+"end": 55.088
+},
+{
+"line": 21,
+"word": "And",
+"start": 55.228,
+"end": 55.348
+},
+{
+"line": 21,
+"word": "every",
+"start": 55.348,
+"end": 55.661
+},
+{
+"line": 21,
+"word": "one",
+"start": 55.661,
+"end": 55.798
+},
+{
+"line": 21,
+"word": "of",
+"start": 55.798,
+"end": 55.886
+},
+{
+"line": 21,
+"word": "them",
+"start": 55.886,
+"end": 56.136
+},
+{
+"line": 21,
+"word": "gets",
+"start": 56.136,
+"end": 56.348
+},
+{
+"line": 21,
+"word": "a",
+"start": 56.348,
+"end": 56.448
+},
+{
+"line": 21,
+"word": "hundred",
+"start": 56.448,
+"end": 56.911
+},
+{
+"line": 21,
+"word": "and",
+"start": 56.911,
+"end": 57.048
+},
+{
+"line": 21,
+"word": "ten",
+"start": 57.048,
+"end": 57.336
+},
+{
+"line": 21,
+"word": "thousand",
+"start": 57.336,
+"end": 57.736
+},
+{
+"line": 21,
+"word": "dollars.",
+"start": 57.736,
+"end": 58.297
+}
+]

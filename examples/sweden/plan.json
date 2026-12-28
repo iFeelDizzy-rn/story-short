@@ -1,0 +1,84 @@
+{
+ "slug": "the_night_a_country_switched_sides",
+ "quiet": [
+  "8"
+ ],
+ "cuts": [
+  "3",
+  "4",
+  "11",
+  "12",
+  "15",
+  "16",
+  "20",
+  "24:goes"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "calm"
+  },
+  {
+   "id": "3",
+   "at": "5",
+   "mood": "tension"
+  },
+  {
+   "id": "4",
+   "at": "6",
+   "mood": "sneaky"
+  },
+  {
+   "id": "5",
+   "at": "9",
+   "mood": "waltz"
+  },
+  {
+   "id": "6",
+   "at": "13",
+   "mood": "chase"
+  },
+  {
+   "id": "7",
+   "at": "14",
+   "mood": "tension"
+  },
+  {
+   "id": "8",
+   "at": "17",
+   "mood": "stop"
+  },
+  {
+   "id": "9",
+   "at": "18",
+   "mood": "waltz"
+  },
+  {
+   "id": "10",
+   "at": "21",
+   "mood": "sneaky"
+  },
+  {
+   "id": "11",
+   "at": "22",
+   "mood": "climb"
+  },
+  {
+   "id": "12",
+   "at": "23",
+   "mood": "full"
+  },
+  {
+   "id": "13",
+   "at": "24",
+   "mood": "relief"
+  }
+ ]
+}

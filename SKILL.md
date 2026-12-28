@@ -117,3 +117,8 @@ Post chain, light, ink and lens live in `src/Film.tsx` and `src/look/`: leave th
 - Every shot needs somebody or something in the picture on its first frame: an empty room for a second looks like a fault.
 - `golden` light turns the sea green and `night` or `storm` makes daytime skies black: use `day` for sea, `s.backdrop(colour)` for the rest.
 - A batch of films: draw stills and render in two chains side by side, and look at one motion sheet per film.
+- `s.v(...)` shows only what it lists: a wall or prop made with `s.g` and left out of `s.v` is simply not there.
+- Indoor floors must reach the camera, or a strip of grass shows at the bottom edge; space and night need `s.backdrop`, not a `Room` (it brings a wooden floor).
+- `sailShip` sails turn black when the ship turns away from the light: give them a little `emissive` (hostage `12`).
+- Join films ONE at a time (`assemble.py` needs several GB). "wrong length" in `check.py` after a "Memory allocation" line in the join log means: join again, the shots are fine.
+- Someone behind a desk, car door or counter: raise them 0.15 to 0.45 m so the face clears the edge.

@@ -1,0 +1,74 @@
+{
+ "slug": "the_prank_that_lasted_ten_years",
+ "quiet": [
+  "6"
+ ],
+ "cuts": [
+  "4",
+  "6",
+  "15"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "calm"
+  },
+  {
+   "id": "3",
+   "at": "3",
+   "mood": "waltz"
+  },
+  {
+   "id": "4",
+   "at": "5",
+   "mood": "sneaky"
+  },
+  {
+   "id": "5",
+   "at": "7",
+   "mood": "tension"
+  },
+  {
+   "id": "6",
+   "at": "8",
+   "mood": "stop"
+  },
+  {
+   "id": "7",
+   "at": "10",
+   "mood": "mystery"
+  },
+  {
+   "id": "8",
+   "at": "14",
+   "mood": "sneaky"
+  },
+  {
+   "id": "9",
+   "at": "16",
+   "mood": "climb"
+  },
+  {
+   "id": "10",
+   "at": "17",
+   "mood": "tension"
+  },
+  {
+   "id": "11",
+   "at": "19",
+   "mood": "full"
+  },
+  {
+   "id": "12",
+   "at": "21",
+   "mood": "relief"
+  }
+ ]
+}

@@ -1,0 +1,1244 @@
+[
+{
+"line": 1,
+"word": "This",
+"start": 0.03,
+"end": 0.191
+},
+{
+"line": 1,
+"word": "man",
+"start": 0.191,
+"end": 0.491
+},
+{
+"line": 1,
+"word": "bought",
+"start": 0.491,
+"end": 0.766
+},
+{
+"line": 1,
+"word": "London",
+"start": 0.766,
+"end": 1.141
+},
+{
+"line": 1,
+"word": "Bridge,",
+"start": 1.141,
+"end": 1.566
+},
+{
+"line": 1,
+"word": "and",
+"start": 1.641,
+"end": 1.766
+},
+{
+"line": 1,
+"word": "took",
+"start": 1.766,
+"end": 1.928
+},
+{
+"line": 1,
+"word": "it",
+"start": 1.928,
+"end": 2.016
+},
+{
+"line": 1,
+"word": "home",
+"start": 2.016,
+"end": 2.291
+},
+{
+"line": 1,
+"word": "to",
+"start": 2.291,
+"end": 2.378
+},
+{
+"line": 1,
+"word": "the",
+"start": 2.378,
+"end": 2.466
+},
+{
+"line": 1,
+"word": "desert.",
+"start": 2.466,
+"end": 2.957
+},
+{
+"line": 2,
+"word": "You",
+"start": 3.097,
+"end": 3.132
+},
+{
+"line": 2,
+"word": "see,",
+"start": 3.132,
+"end": 3.307
+},
+{
+"line": 2,
+"word": "London",
+"start": 3.357,
+"end": 3.682
+},
+{
+"line": 2,
+"word": "Bridge",
+"start": 3.682,
+"end": 3.944
+},
+{
+"line": 2,
+"word": "is",
+"start": 3.944,
+"end": 4.032
+},
+{
+"line": 2,
+"word": "sinking.",
+"start": 4.032,
+"end": 4.475
+},
+{
+"line": 3,
+"word": "An",
+"start": 4.615,
+"end": 4.649
+},
+{
+"line": 3,
+"word": "inch",
+"start": 4.649,
+"end": 4.874
+},
+{
+"line": 3,
+"word": "every",
+"start": 4.874,
+"end": 5.124
+},
+{
+"line": 3,
+"word": "eight",
+"start": 5.124,
+"end": 5.324
+},
+{
+"line": 3,
+"word": "years.",
+"start": 5.324,
+"end": 5.774
+},
+{
+"line": 4,
+"word": "The",
+"start": 5.914,
+"end": 5.964
+},
+{
+"line": 4,
+"word": "city",
+"start": 5.964,
+"end": 6.277
+},
+{
+"line": 4,
+"word": "needs",
+"start": 6.277,
+"end": 6.514
+},
+{
+"line": 4,
+"word": "a",
+"start": 6.514,
+"end": 6.614
+},
+{
+"line": 4,
+"word": "new",
+"start": 6.614,
+"end": 6.827
+},
+{
+"line": 4,
+"word": "one,",
+"start": 6.827,
+"end": 7.027
+},
+{
+"line": 4,
+"word": "and",
+"start": 7.077,
+"end": 7.214
+},
+{
+"line": 4,
+"word": "somebody",
+"start": 7.214,
+"end": 7.614
+},
+{
+"line": 4,
+"word": "says,",
+"start": 7.614,
+"end": 7.977
+},
+{
+"line": 4,
+"word": "\"Before",
+"start": 8.052,
+"end": 8.352
+},
+{
+"line": 4,
+"word": "we",
+"start": 8.352,
+"end": 8.502
+},
+{
+"line": 4,
+"word": "knock",
+"start": 8.502,
+"end": 8.739
+},
+{
+"line": 4,
+"word": "it",
+"start": 8.739,
+"end": 8.827
+},
+{
+"line": 4,
+"word": "down,",
+"start": 8.827,
+"end": 9.152
+},
+{
+"line": 4,
+"word": "why",
+"start": 9.227,
+"end": 9.439
+},
+{
+"line": 4,
+"word": "don't",
+"start": 9.439,
+"end": 9.589
+},
+{
+"line": 4,
+"word": "we",
+"start": 9.589,
+"end": 9.752
+},
+{
+"line": 4,
+"word": "sell",
+"start": 9.752,
+"end": 10.027
+},
+{
+"line": 4,
+"word": "it?\"",
+"start": 10.027,
+"end": 10.246
+},
+{
+"line": 5,
+"word": "And",
+"start": 10.386,
+"end": 10.469
+},
+{
+"line": 5,
+"word": "everybody",
+"start": 10.469,
+"end": 10.944
+},
+{
+"line": 5,
+"word": "laughs.",
+"start": 10.944,
+"end": 11.344
+},
+{
+"line": 5,
+"word": "\"Who",
+"start": 11.419,
+"end": 11.544
+},
+{
+"line": 5,
+"word": "buys",
+"start": 11.544,
+"end": 11.807
+},
+{
+"line": 5,
+"word": "a",
+"start": 11.807,
+"end": 11.869
+},
+{
+"line": 5,
+"word": "bridge?\"",
+"start": 11.869,
+"end": 12.409
+},
+{
+"line": 6,
+"word": "An",
+"start": 12.549,
+"end": 12.576
+},
+{
+"line": 6,
+"word": "American.",
+"start": 12.576,
+"end": 13.219
+},
+{
+"line": 7,
+"word": "He",
+"start": 13.359,
+"end": 13.413
+},
+{
+"line": 7,
+"word": "made",
+"start": 13.413,
+"end": 13.625
+},
+{
+"line": 7,
+"word": "his",
+"start": 13.625,
+"end": 13.8
+},
+{
+"line": 7,
+"word": "money",
+"start": 13.8,
+"end": 14.15
+},
+{
+"line": 7,
+"word": "selling",
+"start": 14.15,
+"end": 14.55
+},
+{
+"line": 7,
+"word": "chainsaws,",
+"start": 14.55,
+"end": 15.363
+},
+{
+"line": 7,
+"word": "and",
+"start": 15.438,
+"end": 15.55
+},
+{
+"line": 7,
+"word": "he",
+"start": 15.55,
+"end": 15.663
+},
+{
+"line": 7,
+"word": "just",
+"start": 15.663,
+"end": 15.888
+},
+{
+"line": 7,
+"word": "bought",
+"start": 15.888,
+"end": 16.113
+},
+{
+"line": 7,
+"word": "a",
+"start": 16.113,
+"end": 16.225
+},
+{
+"line": 7,
+"word": "big",
+"start": 16.225,
+"end": 16.463
+},
+{
+"line": 7,
+"word": "piece",
+"start": 16.463,
+"end": 16.725
+},
+{
+"line": 7,
+"word": "of",
+"start": 16.725,
+"end": 16.85
+},
+{
+"line": 7,
+"word": "Arizona",
+"start": 16.85,
+"end": 17.488
+},
+{
+"line": 7,
+"word": "to",
+"start": 17.488,
+"end": 17.613
+},
+{
+"line": 7,
+"word": "build",
+"start": 17.613,
+"end": 17.85
+},
+{
+"line": 7,
+"word": "a",
+"start": 17.85,
+"end": 17.925
+},
+{
+"line": 7,
+"word": "city",
+"start": 17.925,
+"end": 18.238
+},
+{
+"line": 7,
+"word": "on.",
+"start": 18.238,
+"end": 18.553
+},
+{
+"line": 8,
+"word": "There's",
+"start": 18.693,
+"end": 18.853
+},
+{
+"line": 8,
+"word": "one",
+"start": 18.853,
+"end": 19.103
+},
+{
+"line": 8,
+"word": "problem.",
+"start": 19.103,
+"end": 19.553
+},
+{
+"line": 8,
+"word": "Nobody",
+"start": 19.641,
+"end": 20.028
+},
+{
+"line": 8,
+"word": "wants",
+"start": 20.028,
+"end": 20.278
+},
+{
+"line": 8,
+"word": "to",
+"start": 20.278,
+"end": 20.403
+},
+{
+"line": 8,
+"word": "live",
+"start": 20.403,
+"end": 20.628
+},
+{
+"line": 8,
+"word": "there.",
+"start": 20.628,
+"end": 20.984
+},
+{
+"line": 9,
+"word": "So",
+"start": 21.124,
+"end": 21.173
+},
+{
+"line": 9,
+"word": "why",
+"start": 21.173,
+"end": 21.336
+},
+{
+"line": 9,
+"word": "does",
+"start": 21.336,
+"end": 21.461
+},
+{
+"line": 9,
+"word": "he",
+"start": 21.461,
+"end": 21.536
+},
+{
+"line": 9,
+"word": "need",
+"start": 21.536,
+"end": 21.686
+},
+{
+"line": 9,
+"word": "a",
+"start": 21.686,
+"end": 21.748
+},
+{
+"line": 9,
+"word": "bridge?",
+"start": 21.748,
+"end": 22.242
+},
+{
+"line": 10,
+"word": "Well,",
+"start": 22.382,
+"end": 22.611
+},
+{
+"line": 10,
+"word": "think",
+"start": 22.661,
+"end": 22.848
+},
+{
+"line": 10,
+"word": "of",
+"start": 22.848,
+"end": 22.923
+},
+{
+"line": 10,
+"word": "a",
+"start": 22.923,
+"end": 23.011
+},
+{
+"line": 10,
+"word": "lemonade",
+"start": 23.011,
+"end": 23.561
+},
+{
+"line": 10,
+"word": "stand",
+"start": 23.561,
+"end": 23.923
+},
+{
+"line": 10,
+"word": "in",
+"start": 23.923,
+"end": 23.998
+},
+{
+"line": 10,
+"word": "the",
+"start": 23.998,
+"end": 24.086
+},
+{
+"line": 10,
+"word": "middle",
+"start": 24.086,
+"end": 24.298
+},
+{
+"line": 10,
+"word": "of",
+"start": 24.298,
+"end": 24.386
+},
+{
+"line": 10,
+"word": "nowhere.",
+"start": 24.386,
+"end": 24.975
+},
+{
+"line": 11,
+"word": "Nobody's",
+"start": 25.115,
+"end": 25.469
+},
+{
+"line": 11,
+"word": "driving",
+"start": 25.469,
+"end": 25.831
+},
+{
+"line": 11,
+"word": "two",
+"start": 25.831,
+"end": 26.056
+},
+{
+"line": 11,
+"word": "hours",
+"start": 26.056,
+"end": 26.394
+},
+{
+"line": 11,
+"word": "for",
+"start": 26.394,
+"end": 26.519
+},
+{
+"line": 11,
+"word": "lemonade.",
+"start": 26.519,
+"end": 27.076
+},
+{
+"line": 12,
+"word": "But",
+"start": 27.216,
+"end": 27.277
+},
+{
+"line": 12,
+"word": "put",
+"start": 27.277,
+"end": 27.414
+},
+{
+"line": 12,
+"word": "a",
+"start": 27.414,
+"end": 27.514
+},
+{
+"line": 12,
+"word": "real",
+"start": 27.514,
+"end": 27.802
+},
+{
+"line": 12,
+"word": "dinosaur",
+"start": 27.802,
+"end": 28.352
+},
+{
+"line": 12,
+"word": "next",
+"start": 28.352,
+"end": 28.627
+},
+{
+"line": 12,
+"word": "to",
+"start": 28.627,
+"end": 28.777
+},
+{
+"line": 12,
+"word": "it,",
+"start": 28.777,
+"end": 28.977
+},
+{
+"line": 12,
+"word": "and",
+"start": 29.052,
+"end": 29.177
+},
+{
+"line": 12,
+"word": "now",
+"start": 29.177,
+"end": 29.477
+},
+{
+"line": 12,
+"word": "there's",
+"start": 29.477,
+"end": 29.689
+},
+{
+"line": 12,
+"word": "a",
+"start": 29.689,
+"end": 29.777
+},
+{
+"line": 12,
+"word": "line.",
+"start": 29.777,
+"end": 30.192
+},
+{
+"line": 13,
+"word": "He's",
+"start": 30.332,
+"end": 30.402
+},
+{
+"line": 13,
+"word": "not",
+"start": 30.402,
+"end": 30.615
+},
+{
+"line": 13,
+"word": "selling",
+"start": 30.615,
+"end": 30.927
+},
+{
+"line": 13,
+"word": "a",
+"start": 30.927,
+"end": 30.99
+},
+{
+"line": 13,
+"word": "bridge.",
+"start": 30.99,
+"end": 31.465
+},
+{
+"line": 14,
+"word": "He's",
+"start": 31.605,
+"end": 31.705
+},
+{
+"line": 14,
+"word": "selling",
+"start": 31.705,
+"end": 32.017
+},
+{
+"line": 14,
+"word": "the",
+"start": 32.017,
+"end": 32.105
+},
+{
+"line": 14,
+"word": "lemonade.",
+"start": 32.105,
+"end": 32.711
+},
+{
+"line": 15,
+"word": "So",
+"start": 32.851,
+"end": 32.875
+},
+{
+"line": 15,
+"word": "he",
+"start": 32.875,
+"end": 32.963
+},
+{
+"line": 15,
+"word": "pays",
+"start": 32.963,
+"end": 33.275
+},
+{
+"line": 15,
+"word": "two",
+"start": 33.275,
+"end": 33.475
+},
+{
+"line": 15,
+"word": "and",
+"start": 33.475,
+"end": 33.575
+},
+{
+"line": 15,
+"word": "a",
+"start": 33.575,
+"end": 33.638
+},
+{
+"line": 15,
+"word": "half",
+"start": 33.638,
+"end": 33.913
+},
+{
+"line": 15,
+"word": "million",
+"start": 33.913,
+"end": 34.238
+},
+{
+"line": 15,
+"word": "dollars.",
+"start": 34.238,
+"end": 34.78
+},
+{
+"line": 16,
+"word": "They",
+"start": 34.92,
+"end": 35.017
+},
+{
+"line": 16,
+"word": "number",
+"start": 35.017,
+"end": 35.379
+},
+{
+"line": 16,
+"word": "every",
+"start": 35.379,
+"end": 35.729
+},
+{
+"line": 16,
+"word": "stone,",
+"start": 35.729,
+"end": 36.192
+},
+{
+"line": 16,
+"word": "ship",
+"start": 36.279,
+"end": 36.504
+},
+{
+"line": 16,
+"word": "it",
+"start": 36.504,
+"end": 36.592
+},
+{
+"line": 16,
+"word": "across",
+"start": 36.592,
+"end": 36.954
+},
+{
+"line": 16,
+"word": "the",
+"start": 36.954,
+"end": 37.092
+},
+{
+"line": 16,
+"word": "ocean,",
+"start": 37.092,
+"end": 37.492
+},
+{
+"line": 16,
+"word": "and",
+"start": 37.542,
+"end": 37.679
+},
+{
+"line": 16,
+"word": "build",
+"start": 37.679,
+"end": 37.929
+},
+{
+"line": 16,
+"word": "it",
+"start": 37.929,
+"end": 38.017
+},
+{
+"line": 16,
+"word": "again",
+"start": 38.017,
+"end": 38.329
+},
+{
+"line": 16,
+"word": "in",
+"start": 38.329,
+"end": 38.404
+},
+{
+"line": 16,
+"word": "the",
+"start": 38.404,
+"end": 38.504
+},
+{
+"line": 16,
+"word": "sand,",
+"start": 38.504,
+"end": 38.892
+},
+{
+"line": 16,
+"word": "like",
+"start": 38.929,
+"end": 39.079
+},
+{
+"line": 16,
+"word": "a",
+"start": 39.079,
+"end": 39.179
+},
+{
+"line": 16,
+"word": "giant",
+"start": 39.179,
+"end": 39.542
+},
+{
+"line": 16,
+"word": "puzzle.",
+"start": 39.542,
+"end": 39.975
+},
+{
+"line": 17,
+"word": "And",
+"start": 40.115,
+"end": 40.172
+},
+{
+"line": 17,
+"word": "people",
+"start": 40.172,
+"end": 40.497
+},
+{
+"line": 17,
+"word": "drive",
+"start": 40.497,
+"end": 40.847
+},
+{
+"line": 17,
+"word": "by,",
+"start": 40.847,
+"end": 41.122
+},
+{
+"line": 17,
+"word": "and",
+"start": 41.159,
+"end": 41.259
+},
+{
+"line": 17,
+"word": "they",
+"start": 41.259,
+"end": 41.409
+},
+{
+"line": 17,
+"word": "see",
+"start": 41.409,
+"end": 41.609
+},
+{
+"line": 17,
+"word": "a",
+"start": 41.609,
+"end": 41.672
+},
+{
+"line": 17,
+"word": "bridge.",
+"start": 41.672,
+"end": 42.172
+},
+{
+"line": 17,
+"word": "In",
+"start": 42.297,
+"end": 42.409
+},
+{
+"line": 17,
+"word": "a",
+"start": 42.409,
+"end": 42.509
+},
+{
+"line": 17,
+"word": "desert.",
+"start": 42.509,
+"end": 42.947
+},
+{
+"line": 17,
+"word": "Over",
+"start": 42.997,
+"end": 43.222
+},
+{
+"line": 17,
+"word": "nothing.",
+"start": 43.222,
+"end": 43.665
+},
+{
+"line": 18,
+"word": "\"Sir,",
+"start": 43.806,
+"end": 43.98
+},
+{
+"line": 18,
+"word": "there's",
+"start": 44.018,
+"end": 44.23
+},
+{
+"line": 18,
+"word": "no",
+"start": 44.23,
+"end": 44.406
+},
+{
+"line": 18,
+"word": "river.\"",
+"start": 44.406,
+"end": 44.78
+},
+{
+"line": 18,
+"word": "\"Not",
+"start": 44.93,
+"end": 45.156
+},
+{
+"line": 18,
+"word": "yet.\"",
+"start": 45.156,
+"end": 45.528
+},
+{
+"line": 19,
+"word": "So",
+"start": 45.668,
+"end": 45.738
+},
+{
+"line": 19,
+"word": "when",
+"start": 45.738,
+"end": 45.863
+},
+{
+"line": 19,
+"word": "the",
+"start": 45.863,
+"end": 45.951
+},
+{
+"line": 19,
+"word": "bridge",
+"start": 45.951,
+"end": 46.25
+},
+{
+"line": 19,
+"word": "is",
+"start": 46.25,
+"end": 46.4
+},
+{
+"line": 19,
+"word": "done,",
+"start": 46.4,
+"end": 46.726
+},
+{
+"line": 19,
+"word": "he",
+"start": 46.801,
+"end": 46.963
+},
+{
+"line": 19,
+"word": "digs",
+"start": 46.963,
+"end": 47.238
+},
+{
+"line": 19,
+"word": "a",
+"start": 47.238,
+"end": 47.326
+},
+{
+"line": 19,
+"word": "river",
+"start": 47.326,
+"end": 47.65
+},
+{
+"line": 19,
+"word": "under",
+"start": 47.65,
+"end": 47.951
+},
+{
+"line": 19,
+"word": "it.",
+"start": 47.951,
+"end": 48.09
+},
+{
+"line": 20,
+"word": "And",
+"start": 48.23,
+"end": 48.303
+},
+{
+"line": 20,
+"word": "the",
+"start": 48.303,
+"end": 48.391
+},
+{
+"line": 20,
+"word": "people",
+"start": 48.391,
+"end": 48.741
+},
+{
+"line": 20,
+"word": "come.",
+"start": 48.741,
+"end": 49.174
+},
+{
+"line": 21,
+"word": "By",
+"start": 49.314,
+"end": 49.383
+},
+{
+"line": 21,
+"word": "the",
+"start": 49.383,
+"end": 49.508
+},
+{
+"line": 21,
+"word": "seventies,",
+"start": 49.508,
+"end": 50.096
+},
+{
+"line": 21,
+"word": "there's",
+"start": 50.133,
+"end": 50.321
+},
+{
+"line": 21,
+"word": "a",
+"start": 50.321,
+"end": 50.433
+},
+{
+"line": 21,
+"word": "real",
+"start": 50.433,
+"end": 50.733
+},
+{
+"line": 21,
+"word": "city",
+"start": 50.733,
+"end": 51.046
+},
+{
+"line": 21,
+"word": "there,",
+"start": 51.046,
+"end": 51.371
+},
+{
+"line": 21,
+"word": "and",
+"start": 51.446,
+"end": 51.571
+},
+{
+"line": 21,
+"word": "almost",
+"start": 51.571,
+"end": 51.983
+},
+{
+"line": 21,
+"word": "two",
+"start": 51.983,
+"end": 52.233
+},
+{
+"line": 21,
+"word": "million",
+"start": 52.233,
+"end": 52.646
+},
+{
+"line": 21,
+"word": "visitors",
+"start": 52.646,
+"end": 53.146
+},
+{
+"line": 21,
+"word": "in",
+"start": 53.146,
+"end": 53.233
+},
+{
+"line": 21,
+"word": "a",
+"start": 53.233,
+"end": 53.333
+},
+{
+"line": 21,
+"word": "single",
+"start": 53.333,
+"end": 53.721
+},
+{
+"line": 21,
+"word": "year.",
+"start": 53.721,
+"end": 54.103
+}
+]

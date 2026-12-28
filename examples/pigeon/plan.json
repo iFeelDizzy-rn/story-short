@@ -1,0 +1,81 @@
+{
+ "slug": "the_pigeon_who_flew_a_missile",
+ "quiet": [
+  "10"
+ ],
+ "cuts": [
+  "3",
+  "9",
+  "11",
+  "17",
+  "19"
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "at": "1",
+   "mood": "opening"
+  },
+  {
+   "id": "2",
+   "at": "2",
+   "flash": true,
+   "mood": "mystery"
+  },
+  {
+   "id": "3",
+   "at": "4",
+   "mood": "calm"
+  },
+  {
+   "id": "4",
+   "at": "6",
+   "mood": "sneaky"
+  },
+  {
+   "id": "5",
+   "at": "10",
+   "mood": "waltz"
+  },
+  {
+   "id": "6",
+   "at": "13",
+   "mood": "climb"
+  },
+  {
+   "id": "7",
+   "at": "16",
+   "mood": "lazy"
+  },
+  {
+   "id": "8",
+   "at": "18",
+   "mood": "chase"
+  },
+  {
+   "id": "9",
+   "at": "20",
+   "mood": "tension"
+  },
+  {
+   "id": "10",
+   "at": "22",
+   "mood": "stop"
+  },
+  {
+   "id": "11",
+   "at": "23",
+   "mood": "relief"
+  },
+  {
+   "id": "12",
+   "at": "24",
+   "mood": "mystery"
+  },
+  {
+   "id": "13",
+   "at": "25",
+   "mood": "full"
+  }
+ ]
+}

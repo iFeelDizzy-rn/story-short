@@ -1,0 +1,1358 @@
+[
+{
+"line": 1,
+"word": "At",
+"start": 0.03,
+"end": 0.13
+},
+{
+"line": 1,
+"word": "ten",
+"start": 0.13,
+"end": 0.355
+},
+{
+"line": 1,
+"word": "to",
+"start": 0.355,
+"end": 0.48
+},
+{
+"line": 1,
+"word": "five",
+"start": 0.48,
+"end": 0.805
+},
+{
+"line": 1,
+"word": "in",
+"start": 0.805,
+"end": 0.88
+},
+{
+"line": 1,
+"word": "the",
+"start": 0.88,
+"end": 0.968
+},
+{
+"line": 1,
+"word": "morning,",
+"start": 0.968,
+"end": 1.393
+},
+{
+"line": 1,
+"word": "every",
+"start": 1.468,
+"end": 1.805
+},
+{
+"line": 1,
+"word": "car",
+"start": 1.805,
+"end": 2.13
+},
+{
+"line": 1,
+"word": "in",
+"start": 2.13,
+"end": 2.205
+},
+{
+"line": 1,
+"word": "this",
+"start": 2.205,
+"end": 2.368
+},
+{
+"line": 1,
+"word": "country",
+"start": 2.368,
+"end": 2.755
+},
+{
+"line": 1,
+"word": "stopped,",
+"start": 2.755,
+"end": 3.218
+},
+{
+"line": 1,
+"word": "and",
+"start": 3.293,
+"end": 3.43
+},
+{
+"line": 1,
+"word": "drove",
+"start": 3.43,
+"end": 3.843
+},
+{
+"line": 1,
+"word": "to",
+"start": 3.843,
+"end": 3.93
+},
+{
+"line": 1,
+"word": "the",
+"start": 3.93,
+"end": 4.055
+},
+{
+"line": 1,
+"word": "wrong",
+"start": 4.055,
+"end": 4.405
+},
+{
+"line": 1,
+"word": "side",
+"start": 4.405,
+"end": 4.68
+},
+{
+"line": 1,
+"word": "of",
+"start": 4.68,
+"end": 4.755
+},
+{
+"line": 1,
+"word": "the",
+"start": 4.755,
+"end": 4.843
+},
+{
+"line": 1,
+"word": "road.",
+"start": 4.843,
+"end": 5.273
+},
+{
+"line": 2,
+"word": "You",
+"start": 5.413,
+"end": 5.505
+},
+{
+"line": 2,
+"word": "see,",
+"start": 5.505,
+"end": 5.767
+},
+{
+"line": 2,
+"word": "it's",
+"start": 5.842,
+"end": 6.03
+},
+{
+"line": 2,
+"word": "Sweden",
+"start": 6.03,
+"end": 6.442
+},
+{
+"line": 2,
+"word": "in",
+"start": 6.442,
+"end": 6.567
+},
+{
+"line": 2,
+"word": "nineteen",
+"start": 6.567,
+"end": 7.03
+},
+{
+"line": 2,
+"word": "sixty-seven,",
+"start": 7.03,
+"end": 7.792
+},
+{
+"line": 2,
+"word": "and",
+"start": 7.867,
+"end": 8.03
+},
+{
+"line": 2,
+"word": "everybody",
+"start": 8.03,
+"end": 8.53
+},
+{
+"line": 2,
+"word": "drives",
+"start": 8.53,
+"end": 8.955
+},
+{
+"line": 2,
+"word": "on",
+"start": 8.955,
+"end": 9.055
+},
+{
+"line": 2,
+"word": "the",
+"start": 9.055,
+"end": 9.142
+},
+{
+"line": 2,
+"word": "left.",
+"start": 9.142,
+"end": 9.588
+},
+{
+"line": 3,
+"word": "But",
+"start": 9.728,
+"end": 9.786
+},
+{
+"line": 3,
+"word": "all",
+"start": 9.786,
+"end": 9.949
+},
+{
+"line": 3,
+"word": "the",
+"start": 9.949,
+"end": 10.036
+},
+{
+"line": 3,
+"word": "neighbors",
+"start": 10.036,
+"end": 10.436
+},
+{
+"line": 3,
+"word": "drive",
+"start": 10.436,
+"end": 10.724
+},
+{
+"line": 3,
+"word": "on",
+"start": 10.724,
+"end": 10.824
+},
+{
+"line": 3,
+"word": "the",
+"start": 10.824,
+"end": 10.911
+},
+{
+"line": 3,
+"word": "right.",
+"start": 10.911,
+"end": 11.335
+},
+{
+"line": 4,
+"word": "And",
+"start": 11.475,
+"end": 11.523
+},
+{
+"line": 4,
+"word": "the",
+"start": 11.523,
+"end": 11.61
+},
+{
+"line": 4,
+"word": "cars",
+"start": 11.61,
+"end": 11.923
+},
+{
+"line": 4,
+"word": "are",
+"start": 11.923,
+"end": 12.01
+},
+{
+"line": 4,
+"word": "built",
+"start": 12.01,
+"end": 12.285
+},
+{
+"line": 4,
+"word": "for",
+"start": 12.285,
+"end": 12.398
+},
+{
+"line": 4,
+"word": "the",
+"start": 12.398,
+"end": 12.485
+},
+{
+"line": 4,
+"word": "right",
+"start": 12.485,
+"end": 12.773
+},
+{
+"line": 4,
+"word": "too.",
+"start": 12.773,
+"end": 13.166
+},
+{
+"line": 5,
+"word": "So",
+"start": 13.306,
+"end": 13.442
+},
+{
+"line": 5,
+"word": "every",
+"start": 13.442,
+"end": 13.754
+},
+{
+"line": 5,
+"word": "time",
+"start": 13.754,
+"end": 13.992
+},
+{
+"line": 5,
+"word": "you",
+"start": 13.992,
+"end": 14.079
+},
+{
+"line": 5,
+"word": "pass",
+"start": 14.079,
+"end": 14.342
+},
+{
+"line": 5,
+"word": "a",
+"start": 14.342,
+"end": 14.404
+},
+{
+"line": 5,
+"word": "truck,",
+"start": 14.404,
+"end": 14.754
+},
+{
+"line": 5,
+"word": "you",
+"start": 14.804,
+"end": 14.929
+},
+{
+"line": 5,
+"word": "can't",
+"start": 14.929,
+"end": 15.179
+},
+{
+"line": 5,
+"word": "see",
+"start": 15.179,
+"end": 15.379
+},
+{
+"line": 5,
+"word": "what's",
+"start": 15.379,
+"end": 15.604
+},
+{
+"line": 5,
+"word": "coming.",
+"start": 15.604,
+"end": 16.05
+},
+{
+"line": 6,
+"word": "So",
+"start": 16.19,
+"end": 16.248
+},
+{
+"line": 6,
+"word": "the",
+"start": 16.248,
+"end": 16.335
+},
+{
+"line": 6,
+"word": "government",
+"start": 16.335,
+"end": 16.773
+},
+{
+"line": 6,
+"word": "asks",
+"start": 16.773,
+"end": 17.098
+},
+{
+"line": 6,
+"word": "the",
+"start": 17.098,
+"end": 17.185
+},
+{
+"line": 6,
+"word": "people,",
+"start": 17.185,
+"end": 17.585
+},
+{
+"line": 6,
+"word": "\"Should",
+"start": 17.71,
+"end": 17.823
+},
+{
+"line": 6,
+"word": "we",
+"start": 17.823,
+"end": 17.973
+},
+{
+"line": 6,
+"word": "switch?\"",
+"start": 17.973,
+"end": 18.505
+},
+{
+"line": 7,
+"word": "And",
+"start": 18.645,
+"end": 18.705
+},
+{
+"line": 7,
+"word": "eighty-three",
+"start": 18.705,
+"end": 19.18
+},
+{
+"line": 7,
+"word": "percent",
+"start": 19.18,
+"end": 19.505
+},
+{
+"line": 7,
+"word": "say",
+"start": 19.505,
+"end": 19.73
+},
+{
+"line": 7,
+"word": "no.",
+"start": 19.73,
+"end": 20.057
+},
+{
+"line": 8,
+"word": "And",
+"start": 20.197,
+"end": 20.245
+},
+{
+"line": 8,
+"word": "the",
+"start": 20.245,
+"end": 20.332
+},
+{
+"line": 8,
+"word": "government",
+"start": 20.332,
+"end": 20.732
+},
+{
+"line": 8,
+"word": "says,",
+"start": 20.732,
+"end": 21.007
+},
+{
+"line": 8,
+"word": "\"Great.",
+"start": 21.107,
+"end": 21.357
+},
+{
+"line": 8,
+"word": "We're",
+"start": 21.395,
+"end": 21.57
+},
+{
+"line": 8,
+"word": "switching.\"",
+"start": 21.57,
+"end": 22.14
+},
+{
+"line": 9,
+"word": "So",
+"start": 22.28,
+"end": 22.305
+},
+{
+"line": 9,
+"word": "they",
+"start": 22.305,
+"end": 22.417
+},
+{
+"line": 9,
+"word": "get",
+"start": 22.417,
+"end": 22.617
+},
+{
+"line": 9,
+"word": "four",
+"start": 22.617,
+"end": 22.842
+},
+{
+"line": 9,
+"word": "years",
+"start": 22.842,
+"end": 23.117
+},
+{
+"line": 9,
+"word": "to",
+"start": 23.117,
+"end": 23.217
+},
+{
+"line": 9,
+"word": "prepare.",
+"start": 23.217,
+"end": 23.775
+},
+{
+"line": 10,
+"word": "They",
+"start": 23.915,
+"end": 23.94
+},
+{
+"line": 10,
+"word": "hold",
+"start": 23.94,
+"end": 24.115
+},
+{
+"line": 10,
+"word": "a",
+"start": 24.115,
+"end": 24.178
+},
+{
+"line": 10,
+"word": "contest",
+"start": 24.178,
+"end": 24.678
+},
+{
+"line": 10,
+"word": "for",
+"start": 24.678,
+"end": 24.79
+},
+{
+"line": 10,
+"word": "a",
+"start": 24.79,
+"end": 24.865
+},
+{
+"line": 10,
+"word": "song",
+"start": 24.865,
+"end": 25.115
+},
+{
+"line": 10,
+"word": "about",
+"start": 25.115,
+"end": 25.403
+},
+{
+"line": 10,
+"word": "it.",
+"start": 25.403,
+"end": 25.546
+},
+{
+"line": 11,
+"word": "They",
+"start": 25.686,
+"end": 25.723
+},
+{
+"line": 11,
+"word": "put",
+"start": 25.723,
+"end": 25.86
+},
+{
+"line": 11,
+"word": "the",
+"start": 25.86,
+"end": 25.948
+},
+{
+"line": 11,
+"word": "logo",
+"start": 25.948,
+"end": 26.348
+},
+{
+"line": 11,
+"word": "on",
+"start": 26.348,
+"end": 26.473
+},
+{
+"line": 11,
+"word": "milk",
+"start": 26.473,
+"end": 26.723
+},
+{
+"line": 11,
+"word": "cartons.",
+"start": 26.723,
+"end": 27.354
+},
+{
+"line": 12,
+"word": "They",
+"start": 27.494,
+"end": 27.531
+},
+{
+"line": 12,
+"word": "put",
+"start": 27.531,
+"end": 27.669
+},
+{
+"line": 12,
+"word": "the",
+"start": 27.669,
+"end": 27.756
+},
+{
+"line": 12,
+"word": "logo",
+"start": 27.756,
+"end": 28.181
+},
+{
+"line": 12,
+"word": "on",
+"start": 28.181,
+"end": 28.331
+},
+{
+"line": 12,
+"word": "underwear.",
+"start": 28.331,
+"end": 28.933
+},
+{
+"line": 13,
+"word": "And",
+"start": 29.073,
+"end": 29.13
+},
+{
+"line": 13,
+"word": "in",
+"start": 29.13,
+"end": 29.28
+},
+{
+"line": 13,
+"word": "one",
+"start": 29.28,
+"end": 29.504
+},
+{
+"line": 13,
+"word": "night,",
+"start": 29.504,
+"end": 29.78
+},
+{
+"line": 13,
+"word": "they",
+"start": 29.817,
+"end": 29.967
+},
+{
+"line": 13,
+"word": "change",
+"start": 29.967,
+"end": 30.33
+},
+{
+"line": 13,
+"word": "hundreds",
+"start": 30.33,
+"end": 30.78
+},
+{
+"line": 13,
+"word": "of",
+"start": 30.78,
+"end": 30.917
+},
+{
+"line": 13,
+"word": "thousands",
+"start": 30.917,
+"end": 31.342
+},
+{
+"line": 13,
+"word": "of",
+"start": 31.342,
+"end": 31.442
+},
+{
+"line": 13,
+"word": "signs.",
+"start": 31.442,
+"end": 31.992
+},
+{
+"line": 14,
+"word": "And",
+"start": 32.132,
+"end": 32.182
+},
+{
+"line": 14,
+"word": "then",
+"start": 32.182,
+"end": 32.307
+},
+{
+"line": 14,
+"word": "it's",
+"start": 32.307,
+"end": 32.445
+},
+{
+"line": 14,
+"word": "five",
+"start": 32.445,
+"end": 32.682
+},
+{
+"line": 14,
+"word": "o'clock.",
+"start": 32.682,
+"end": 33.19
+},
+{
+"line": 15,
+"word": "Millions",
+"start": 33.33,
+"end": 33.698
+},
+{
+"line": 15,
+"word": "of",
+"start": 33.698,
+"end": 33.785
+},
+{
+"line": 15,
+"word": "people",
+"start": 33.785,
+"end": 34.16
+},
+{
+"line": 15,
+"word": "are",
+"start": 34.16,
+"end": 34.298
+},
+{
+"line": 15,
+"word": "driving",
+"start": 34.298,
+"end": 34.748
+},
+{
+"line": 15,
+"word": "on",
+"start": 34.748,
+"end": 34.873
+},
+{
+"line": 15,
+"word": "a",
+"start": 34.873,
+"end": 34.973
+},
+{
+"line": 15,
+"word": "side",
+"start": 34.973,
+"end": 35.435
+},
+{
+"line": 15,
+"word": "they've",
+"start": 35.435,
+"end": 35.673
+},
+{
+"line": 15,
+"word": "never",
+"start": 35.673,
+"end": 35.985
+},
+{
+"line": 15,
+"word": "used",
+"start": 35.985,
+"end": 36.31
+},
+{
+"line": 15,
+"word": "before.",
+"start": 36.31,
+"end": 36.873
+},
+{
+"line": 16,
+"word": "Everybody's",
+"start": 37.013,
+"end": 37.536
+},
+{
+"line": 16,
+"word": "waiting",
+"start": 37.536,
+"end": 37.923
+},
+{
+"line": 16,
+"word": "for",
+"start": 37.923,
+"end": 38.036
+},
+{
+"line": 16,
+"word": "the",
+"start": 38.036,
+"end": 38.123
+},
+{
+"line": 16,
+"word": "biggest",
+"start": 38.123,
+"end": 38.423
+},
+{
+"line": 16,
+"word": "crash",
+"start": 38.423,
+"end": 38.786
+},
+{
+"line": 16,
+"word": "in",
+"start": 38.786,
+"end": 38.873
+},
+{
+"line": 16,
+"word": "history.",
+"start": 38.873,
+"end": 39.391
+},
+{
+"line": 17,
+"word": "And",
+"start": 39.531,
+"end": 39.577
+},
+{
+"line": 17,
+"word": "the",
+"start": 39.577,
+"end": 39.702
+},
+{
+"line": 17,
+"word": "accidents",
+"start": 39.702,
+"end": 40.214
+},
+{
+"line": 17,
+"word": "go",
+"start": 40.214,
+"end": 40.389
+},
+{
+"line": 17,
+"word": "down.",
+"start": 40.389,
+"end": 40.714
+},
+{
+"line": 17,
+"word": "How?",
+"start": 40.789,
+"end": 41.141
+},
+{
+"line": 18,
+"word": "Well,",
+"start": 41.281,
+"end": 41.491
+},
+{
+"line": 18,
+"word": "think",
+"start": 41.541,
+"end": 41.729
+},
+{
+"line": 18,
+"word": "of",
+"start": 41.729,
+"end": 41.854
+},
+{
+"line": 18,
+"word": "carrying",
+"start": 41.854,
+"end": 42.279
+},
+{
+"line": 18,
+"word": "a",
+"start": 42.279,
+"end": 42.341
+},
+{
+"line": 18,
+"word": "cup",
+"start": 42.341,
+"end": 42.529
+},
+{
+"line": 18,
+"word": "of",
+"start": 42.529,
+"end": 42.654
+},
+{
+"line": 18,
+"word": "hot",
+"start": 42.654,
+"end": 42.954
+},
+{
+"line": 18,
+"word": "coffee,",
+"start": 42.954,
+"end": 43.441
+},
+{
+"line": 18,
+"word": "filled",
+"start": 43.554,
+"end": 43.841
+},
+{
+"line": 18,
+"word": "right",
+"start": 43.841,
+"end": 44.091
+},
+{
+"line": 18,
+"word": "to",
+"start": 44.091,
+"end": 44.179
+},
+{
+"line": 18,
+"word": "the",
+"start": 44.179,
+"end": 44.266
+},
+{
+"line": 18,
+"word": "top,",
+"start": 44.266,
+"end": 44.591
+},
+{
+"line": 18,
+"word": "across",
+"start": 44.641,
+"end": 45.016
+},
+{
+"line": 18,
+"word": "a",
+"start": 45.016,
+"end": 45.116
+},
+{
+"line": 18,
+"word": "white",
+"start": 45.116,
+"end": 45.391
+},
+{
+"line": 18,
+"word": "carpet.",
+"start": 45.391,
+"end": 45.83
+},
+{
+"line": 19,
+"word": "You",
+"start": 45.97,
+"end": 45.993
+},
+{
+"line": 19,
+"word": "don't",
+"start": 45.993,
+"end": 46.155
+},
+{
+"line": 19,
+"word": "spill",
+"start": 46.155,
+"end": 46.48
+},
+{
+"line": 19,
+"word": "that",
+"start": 46.48,
+"end": 46.73
+},
+{
+"line": 19,
+"word": "one.",
+"start": 46.73,
+"end": 47.102
+},
+{
+"line": 20,
+"word": "You're",
+"start": 47.242,
+"end": 47.305
+},
+{
+"line": 20,
+"word": "staring",
+"start": 47.305,
+"end": 47.705
+},
+{
+"line": 20,
+"word": "at",
+"start": 47.705,
+"end": 47.843
+},
+{
+"line": 20,
+"word": "it.",
+"start": 47.843,
+"end": 48.1
+},
+{
+"line": 21,
+"word": "The",
+"start": 48.24,
+"end": 48.254
+},
+{
+"line": 21,
+"word": "one",
+"start": 48.254,
+"end": 48.404
+},
+{
+"line": 21,
+"word": "you",
+"start": 48.404,
+"end": 48.567
+},
+{
+"line": 21,
+"word": "spill",
+"start": 48.567,
+"end": 49.067
+},
+{
+"line": 21,
+"word": "is",
+"start": 49.067,
+"end": 49.217
+},
+{
+"line": 21,
+"word": "the",
+"start": 49.217,
+"end": 49.304
+},
+{
+"line": 21,
+"word": "one",
+"start": 49.304,
+"end": 49.504
+},
+{
+"line": 21,
+"word": "you're",
+"start": 49.504,
+"end": 49.629
+},
+{
+"line": 21,
+"word": "not",
+"start": 49.629,
+"end": 49.892
+},
+{
+"line": 21,
+"word": "thinking",
+"start": 49.892,
+"end": 50.204
+},
+{
+"line": 21,
+"word": "about.",
+"start": 50.204,
+"end": 50.613
+},
+{
+"line": 22,
+"word": "For",
+"start": 50.753,
+"end": 50.799
+},
+{
+"line": 22,
+"word": "the",
+"start": 50.799,
+"end": 50.899
+},
+{
+"line": 22,
+"word": "first",
+"start": 50.899,
+"end": 51.186
+},
+{
+"line": 22,
+"word": "time",
+"start": 51.186,
+"end": 51.449
+},
+{
+"line": 22,
+"word": "in",
+"start": 51.449,
+"end": 51.561
+},
+{
+"line": 22,
+"word": "years,",
+"start": 51.561,
+"end": 51.986
+},
+{
+"line": 22,
+"word": "everybody's",
+"start": 52.086,
+"end": 52.686
+},
+{
+"line": 22,
+"word": "looking",
+"start": 52.686,
+"end": 52.949
+},
+{
+"line": 22,
+"word": "at",
+"start": 52.949,
+"end": 53.024
+},
+{
+"line": 22,
+"word": "the",
+"start": 53.024,
+"end": 53.111
+},
+{
+"line": 22,
+"word": "road.",
+"start": 53.111,
+"end": 53.568
+},
+{
+"line": 23,
+"word": "And",
+"start": 53.708,
+"end": 53.757
+},
+{
+"line": 23,
+"word": "it",
+"start": 53.757,
+"end": 53.832
+},
+{
+"line": 23,
+"word": "works",
+"start": 53.832,
+"end": 54.095
+},
+{
+"line": 23,
+"word": "perfectly,",
+"start": 54.095,
+"end": 54.645
+},
+{
+"line": 23,
+"word": "for",
+"start": 54.695,
+"end": 54.807
+},
+{
+"line": 23,
+"word": "about",
+"start": 54.807,
+"end": 55.082
+},
+{
+"line": 23,
+"word": "six",
+"start": 55.082,
+"end": 55.395
+},
+{
+"line": 23,
+"word": "weeks.",
+"start": 55.395,
+"end": 55.859
+},
+{
+"line": 24,
+"word": "And",
+"start": 55.999,
+"end": 56.045
+},
+{
+"line": 24,
+"word": "then",
+"start": 56.045,
+"end": 56.22
+},
+{
+"line": 24,
+"word": "everybody",
+"start": 56.22,
+"end": 56.682
+},
+{
+"line": 24,
+"word": "gets",
+"start": 56.682,
+"end": 56.932
+},
+{
+"line": 24,
+"word": "used",
+"start": 56.932,
+"end": 57.182
+},
+{
+"line": 24,
+"word": "to",
+"start": 57.182,
+"end": 57.345
+},
+{
+"line": 24,
+"word": "it,",
+"start": 57.345,
+"end": 57.582
+},
+{
+"line": 24,
+"word": "and",
+"start": 57.657,
+"end": 57.782
+},
+{
+"line": 24,
+"word": "goes",
+"start": 57.782,
+"end": 58.12
+},
+{
+"line": 24,
+"word": "right",
+"start": 58.12,
+"end": 58.382
+},
+{
+"line": 24,
+"word": "back",
+"start": 58.382,
+"end": 58.657
+},
+{
+"line": 24,
+"word": "to",
+"start": 58.657,
+"end": 58.782
+},
+{
+"line": 24,
+"word": "crashing.",
+"start": 58.782,
+"end": 59.388
+}
+]
